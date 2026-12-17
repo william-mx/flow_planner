@@ -1,0 +1,5 @@
+{
+  "euler_constant_velocity_all_requested_steps": true,
+  "normalization_roundtrip": true,
+  "frozen_encoder_deterministic": true
+}

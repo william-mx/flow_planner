@@ -1,0 +1,10 @@
+{
+  "view": "crop",
+  "updates": 7000,
+  "best_validation_ADE_m": 0.11619528383016586,
+  "seed": 61,
+  "initialization": "Convolutions from original train-only PilotNet parent; new Dense128/64, no dropout.",
+  "augmentation": "Intensity gain0.85..1.15, offset+-0.04; no geometric augmentation.",
+  "selection": "Validation generated trajectory ADE",
+  "seconds": 23.892876649973914
+}

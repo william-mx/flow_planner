@@ -1,0 +1,31 @@
+{
+  "model": "Previously selected mixed CP25+CP26 Flow-8; not newly trained ablation heads",
+  "artifacts": [
+    {
+      "path": "models/current/encoder.keras",
+      "source": "experiments/strong_models/cp25_generalization/mixed_cp26_cp25/encoder.keras",
+      "bytes": 7965599,
+      "sha256": "d420b64d63e8881851c14ff780bcbfab28b4d18e56d50ff930db443295d34640"
+    },
+    {
+      "path": "models/current/head.keras",
+      "source": "experiments/strong_models/cp25_generalization/mixed_cp26_cp25/runs/learnedcrop_flow/head.keras",
+      "bytes": 205396,
+      "sha256": "53ca24d85219cce18fc63a8baafd58349b3e06fad79fcf7ef5c1d93ad9149304"
+    },
+    {
+      "path": "models/current/trajectory_basis.npz",
+      "source": "experiments/strong_models/cp25_generalization/mixed_cp26_cp25/trajectory_basis.npz",
+      "bytes": 2938,
+      "sha256": "71ea0658c1e3aff88e877abca4567a3f3cbf8b6af8c34f0c132ac38b3bb324fc"
+    },
+    {
+      "path": "models/current/feature_normalization.npz",
+      "source": "local-only mixed_cp26_cp25/features_learnedcrop.npz",
+      "source_sha256": "b359d21943ee5aa38c2092116502f0554acf597d00cbdbaeab034ff4d4280710",
+      "derivation": "Extract only mean and scale arrays; exclude all per-image features",
+      "bytes": 924,
+      "sha256": "b4ecfd65cf6426f670cff0fe819aba91777fc2489da3b5e32e93d844d811e460"
+    }
+  ]
+}

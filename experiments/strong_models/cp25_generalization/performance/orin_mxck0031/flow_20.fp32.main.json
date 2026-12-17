@@ -1,0 +1,60 @@
+{
+  "steps": 20,
+  "samples": 1,
+  "precision": "fp32",
+  "repeat": "main",
+  "tensorrt": "10.16.2.10",
+  "cuda_runtime": 13020,
+  "preprocessing_check": {
+    "max_platform_pixel_difference": 0.9999999403953552,
+    "max_crop_pixel_difference": 1.0000017881393433,
+    "crop_changed_pixels": 12
+  },
+  "onnx_sha256": "b852be48454400a860fd6e88ca63ce5b7fead634d300968ac8b54c8d977f9af3",
+  "engine_sha256": "03b1b679856038cab7f5a2fa645d72bb42eb43c20ad3adf8fd5eacc7cd37120f",
+  "parity": {
+    "mean_waypoint_difference_m": 1.1014839884637695e-07,
+    "max_waypoint_difference_m": 8.596304041930125e-07,
+    "images": 64
+  },
+  "ordinary": {
+    "median_ms": 1.1150160000852338,
+    "p95_ms": 1.306942600012917,
+    "p99_ms": 1.3177023199887117,
+    "max_ms": 1.3707769999200536,
+    "n": 500,
+    "under_100ms_fraction": 1.0
+  },
+  "cuda_graph": {
+    "median_ms": 0.8196049999469324,
+    "p95_ms": 0.8434390001752945,
+    "p99_ms": 0.8736265699508294,
+    "max_ms": 0.8935299999848212,
+    "n": 500,
+    "under_100ms_fraction": 1.0
+  },
+  "camera_pipeline": {
+    "median_ms": 11.240435499985324,
+    "p95_ms": 11.325234499895487,
+    "p99_ms": 11.43083322004486,
+    "max_ms": 11.569383000050948,
+    "n": 500,
+    "under_100ms_fraction": 1.0
+  },
+  "camera_crop_only": {
+    "median_ms": 7.560946999888074,
+    "p95_ms": 8.769966800105067,
+    "p99_ms": 8.97138137981301,
+    "max_ms": 9.255121000023792,
+    "n": 500,
+    "under_100ms_fraction": 1.0
+  },
+  "gpu_compute_only": {
+    "median_ms": 0.6130560040473938,
+    "p95_ms": 0.616703987121582,
+    "p99_ms": 0.6179535895586014,
+    "max_ms": 0.6236479878425598,
+    "n": 500
+  },
+  "protocol": "100 warmups per mode; synchronous single request; fresh CPU noise per request; camera pipeline includes original PIL/OpenCV preprocessing of cached 640x360 RGB, CPU/GPU transfers, encoder, Euler integration, PCA decode and CPU output. Camera capture/decode, ROS, control and visualization excluded. Default 25W clocks, no other inference workloads."
+}

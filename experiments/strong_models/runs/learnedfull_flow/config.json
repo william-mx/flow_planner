@@ -1,0 +1,15 @@
+{
+  "name": "learnedfull_flow",
+  "method": "flow",
+  "seed": 51,
+  "iterations": 18000,
+  "dimensions": 8,
+  "hidden": [
+    128,
+    128,
+    128
+  ],
+  "validation_mean_ADE_m": 0.14006277918815613,
+  "seconds": 25.159893735079095,
+  "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+}

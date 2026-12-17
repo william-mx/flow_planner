@@ -1,0 +1,54 @@
+[
+    {
+        "Id": "sha256:0a7877afc628a7db17f991a2bb7175e87fd2884ca41431c9c0e0c2632dea29bb",
+        "RepoTags": [
+            "vayro-trajectory-benchmark:20261217"
+        ],
+        "RepoDigests": [
+            "vayro-trajectory-benchmark@sha256:0a7877afc628a7db17f991a2bb7175e87fd2884ca41431c9c0e0c2632dea29bb"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-17T13:07:13.359106095+01:00",
+        "Config": {
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "DEBIAN_FRONTEND=noninteractive",
+                "LD_LIBRARY_PATH=/usr/local/cuda/lib64"
+            ],
+            "Entrypoint": [
+                "/opt/venv/bin/python"
+            ],
+            "Labels": {
+                "org.opencontainers.image.version": "24.04"
+            }
+        },
+        "Architecture": "arm64",
+        "Os": "linux",
+        "Size": 7053278977,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:aa73cd41dfa9a0ae611beb63a869d6a014956ce82ce395d7d6cf83015b185e60",
+                "sha256:750484c0cd5c4ef5a86bf7b39eacc2891e7f79cd2fda58cac3ad9b34c501a614",
+                "sha256:b8ecc035b6cd2c21581e7c8695c426c9a25f174fe0ae7e114c9afe464e421ad6",
+                "sha256:cb717eab568cb7c101235757566ee65927d716f97a8a22b6f89382d298a5b927"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-17T12:07:16.323148816Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:0a7877afc628a7db17f991a2bb7175e87fd2884ca41431c9c0e0c2632dea29bb",
+            "size": 856
+        },
+        "Identity": {
+            "Build": [
+                {
+                    "Ref": "88ufk3oopokiv4j66q8c28bqe",
+                    "CreatedAt": "2026-12-17T13:07:17.65917662+01:00"
+                }
+            ]
+        }
+    }
+]

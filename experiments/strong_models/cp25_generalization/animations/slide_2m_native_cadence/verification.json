@@ -1,0 +1,31 @@
+{
+  "all_video_frames_decoded": {
+    "camera_and_bev": 1246,
+    "camera": 1246,
+    "bev": 1246,
+    "original_camera_15fps": 273
+  },
+  "all_gifs_full_length": {
+    "camera": {
+      "frames": 623,
+      "seconds": 41.54000000000012
+    },
+    "bev": {
+      "frames": 623,
+      "seconds": 41.54000000000012
+    },
+    "camera_and_bev": {
+      "frames": 623,
+      "seconds": 41.54000000000012
+    }
+  },
+  "source_frames_seen_in_exact_order": 273,
+  "source_frame_id_gaps": 0,
+  "uniform_two_output_frames_per_native_driving_frame": true,
+  "skipped_camera_frames": 0,
+  "source_image_unique_count": 273,
+  "decoded_camera_max_mean_pixel_error_from_expected_source": 2.1782573099415203,
+  "nominal_15hz_vs_recorded_total_time_difference_seconds": -0.01602372266666663,
+  "original_slide_files_unchanged": 26,
+  "planning": "Spatial 3 m lookahead, replanning at approximately 2 m. RGB follows native camera cadence, with variable recorded vehicle speed."
+}

@@ -1,0 +1,68 @@
+{
+  "checked_at_utc": "2026-12-17T12:50:14.912038+00:00",
+  "scope": "Repository consolidation; no retraining and no change to imported experiment bytes",
+  "environment": {
+    "host": "Autoware",
+    "python": "3.10.12",
+    "tensorflow": "2.20.0",
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.9",
+    "Pillow": "12.3.0",
+    "nbformat": "5.11.1",
+    "device": "CPU for unit tests and inference smoke test"
+  },
+  "checks": {
+    "unit_tests": {
+      "command": "python -m unittest discover -s tests -v",
+      "passed": 12,
+      "failed": 0
+    },
+    "artifact_hashes": {
+      "command": "python scripts/verify_artifacts.py",
+      "passed": 755
+    },
+    "notebook_schema": {
+      "validated": 9
+    },
+    "python_compilation": "All imported and new Python files passed compileall",
+    "full_ablation": {
+      "command": "python experiments/strong_models/cp25_generalization/representation_ablation/verify.py",
+      "status": "passed",
+      "details": "12 selected checkpoints, source hashes, recording splits, PCA nesting, raw predictions and reported ADE, four runtime exports/engines and timing arrays"
+    },
+    "real_crop_cli": {
+      "command": "python examples/predict.py outputs/test_crop.png --samples 8 --steps 20 --seed 42",
+      "status": "passed",
+      "paths_shape": [
+        1,
+        8,
+        30,
+        2
+      ],
+      "progression_shape": [
+        21,
+        1,
+        8,
+        30,
+        2
+      ],
+      "all_finite": true
+    },
+    "private_dependencies": {
+      "workstation_available": 48,
+      "ignored_and_untracked": 48,
+      "tracked_symlinks": 0
+    },
+    "publication": {
+      "imported_files": 751,
+      "lfs_files": 187,
+      "lfs_unique_objects": 179,
+      "lfs_unique_bytes": 1217324184
+    }
+  },
+  "limits": [
+    "Notebook structure was validated during consolidation; archived executed notebooks retain their earlier execution evidence. Training notebooks were not retrained during packaging.",
+    "The CLI smoke test verifies loading and finite output, not a new quality evaluation.",
+    "Remote GitHub Actions status is separate from these completed local/server checks."
+  ]
+}

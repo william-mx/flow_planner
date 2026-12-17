@@ -1,0 +1,11 @@
+-r requirements.txt
+# Optional notebook execution, raw-recording preparation, video and ONNX export.
+nbformat>=5.10
+nbclient>=0.10
+ipykernel>=6
+mcap>=1.2
+mcap-ros2-support>=0.5
+opencv-python-headless>=4.9
+imageio-ffmpeg>=0.5
+onnx>=1.16
+onnxruntime>=1.18

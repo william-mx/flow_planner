@@ -1,0 +1,15 @@
+{
+  "name": "mobilefull_anchored_flow",
+  "method": "anchored_flow",
+  "seed": 51,
+  "iterations": 12000,
+  "dimensions": 8,
+  "hidden": [
+    128,
+    128,
+    128
+  ],
+  "validation_mean_ADE_m": 0.18685242533683777,
+  "seconds": 17.645501814084128,
+  "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+}

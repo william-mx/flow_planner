@@ -1,0 +1,15 @@
+{
+  "name": "pilot10_endpoint_flow",
+  "method": "endpoint_flow",
+  "seed": 51,
+  "iterations": 16000,
+  "dimensions": 8,
+  "hidden": [
+    128,
+    128,
+    128
+  ],
+  "validation_mean_ADE_m": 0.16915388405323029,
+  "seconds": 13.428752038860694,
+  "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+}

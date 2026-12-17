@@ -1,0 +1,40 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797510722.425760  661422 gpu_device.cc:2020] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 21939 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 4090, pci bus id: 0000:01:00.0, compute capability: 8.9
+WARNING:tensorflow:5 out of the last 13 calls to <function evaluate.<locals>.infer at 0x78294bb02170> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:5 out of the last 13 calls to <function evaluate.<locals>.infer at 0x78294bb00e50> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+60 51 cp25_test ADE 0.1473589986562729
+60 51 cp26_test ADE 0.10177262872457504
+60 51 cp26_additional ADE 0.08204014599323273
+60 73 cp25_test ADE 0.14716024696826935
+60 73 cp26_test ADE 0.10259038954973221
+60 73 cp26_additional ADE 0.08167817443609238
+60 97 cp25_test ADE 0.14702008664608002
+60 97 cp26_test ADE 0.10305573791265488
+60 97 cp26_additional ADE 0.08289583772420883
+16 51 cp25_test ADE 0.14596137404441833
+16 51 cp26_test ADE 0.09802413731813431
+16 51 cp26_additional ADE 0.07784091681241989
+16 73 cp25_test ADE 0.1431778371334076
+16 73 cp26_test ADE 0.09875904023647308
+16 73 cp26_additional ADE 0.0787079706788063
+16 97 cp25_test ADE 0.14374375343322754
+16 97 cp26_test ADE 0.09843675792217255
+16 97 cp26_additional ADE 0.07959065586328506
+8 51 cp25_test ADE 0.1424921452999115
+8 51 cp26_test ADE 0.09880673140287399
+8 51 cp26_additional ADE 0.07774951308965683
+8 73 cp25_test ADE 0.14272117614746094
+8 73 cp26_test ADE 0.09873569011688232
+8 73 cp26_additional ADE 0.07772320508956909
+8 97 cp25_test ADE 0.142581045627594
+8 97 cp26_test ADE 0.09794259816408157
+8 97 cp26_additional ADE 0.07888013869524002
+4 51 cp25_test ADE 0.14256668090820312
+4 51 cp26_test ADE 0.10402314364910126
+4 51 cp26_additional ADE 0.08511333912611008
+4 73 cp25_test ADE 0.14228574931621552
+4 73 cp26_test ADE 0.10395082086324692
+4 73 cp26_additional ADE 0.08454518765211105
+4 97 cp25_test ADE 0.14255474507808685
+4 97 cp26_test ADE 0.10424233973026276
+4 97 cp26_additional ADE 0.08451298624277115

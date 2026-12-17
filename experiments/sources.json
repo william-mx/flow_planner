@@ -1,0 +1,12 @@
+{
+  "07_PilotNet.ipynb": {
+    "source_path": "/home/william/Downloads/07_PilotNet.ipynb",
+    "sha256": "aaceaadba7a1c6bc81abf3f5ab3852badb7543f21ccfdb40e3d23ad5f7624a56",
+    "reuse": "Architecture only. No notebook credentials or unrelated cells copied."
+  },
+  "10_End_to_End_Steering_using_PilotNet_and_TensorFlow.ipynb": {
+    "source_path": "/home/william/Downloads/10_End_to_End_Steering_using_PilotNet_and_TensorFlow.ipynb",
+    "sha256": "4a4f8f367c02a28b3416d29d502c722ff9d5bcdef13f56603dd5d3144bc1d645",
+    "reuse": "Architecture only. No notebook credentials or unrelated cells copied."
+  }
+}

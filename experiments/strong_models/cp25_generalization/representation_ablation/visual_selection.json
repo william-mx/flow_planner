@@ -1,0 +1,33 @@
+{
+  "source": "../road_comparison.json",
+  "frames": [
+    {
+      "recording": "bc_left_III_test",
+      "native_frame": 201,
+      "cp25_row": 2371,
+      "prediction_row": 458
+    },
+    {
+      "recording": "bc_left_vol_I",
+      "native_frame": 414,
+      "cp25_row": 2008,
+      "prediction_row": 95
+    },
+    {
+      "recording": "bc_noise_injection_vol_II",
+      "native_frame": 1044,
+      "cp25_row": 2540,
+      "prediction_row": 627
+    },
+    {
+      "recording": "bc_right_vol_I",
+      "native_frame": 396,
+      "cp25_row": 2226,
+      "prediction_row": 313
+    }
+  ],
+  "training_seed": 51,
+  "noise_samples": 8,
+  "steps": 20,
+  "postprocessing": "None"
+}

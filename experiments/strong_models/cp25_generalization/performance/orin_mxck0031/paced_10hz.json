@@ -1,0 +1,19 @@
+{
+  "median_ms": 12.54274199993688,
+  "p95_ms": 13.032112849941768,
+  "p99_ms": 13.227786010145337,
+  "max_ms": 13.916469999912806,
+  "n": 300,
+  "deadlines_missed": 0,
+  "scheduled_deadlines_missed": 0,
+  "request_rate_hz": 10,
+  "test_seconds": 30,
+  "scheduling_lateness": {
+    "median_ms": 0.088288524239033,
+    "p95_ms": 0.29344485734554837,
+    "p99_ms": 0.3044703080377076,
+    "max_ms": 0.3261670055962895,
+    "n": 300
+  },
+  "protocol": "20-step FP16 CUDA graph, crop-only preprocessing (rounding differences checked separately), fresh noise, transfers and CPU output. 30 warmup requests, 300 measured requests at 10 Hz; normal 25W dynamic clocks; no competing ROS/perception workloads. Capture/ROS/controller excluded."
+}

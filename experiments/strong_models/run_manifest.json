@@ -1,0 +1,1238 @@
+{
+  "scope": "Independent strong_models iteration; original experiments remain historical evidence.",
+  "files": {
+    "README.md": {
+      "bytes": 10124,
+      "sha256": "2c8c3428ba5c6a09b6431c0477091e496fa29df02697ec8e75a010b988890c4f"
+    },
+    "assess.py": {
+      "bytes": 3754,
+      "sha256": "196b30e5a53ae2e93190b872e62c4bfc4dc1919c32b914f6da2460d47f89681d"
+    },
+    "benchmark.py": {
+      "bytes": 2295,
+      "sha256": "8d63077995e0bb65f5db1dd86580e1c0481a5349bbe505dd9f32894001a481b7"
+    },
+    "build_curves.py": {
+      "bytes": 2460,
+      "sha256": "aa583feaa0f4746bbf176e7b183ec54c2370c7e2972a45b5ac83fd9fcde1a053"
+    },
+    "build_visuals.py": {
+      "bytes": 5154,
+      "sha256": "a7639f3f9068827e7cac82bf52f69976fb42d01fe7024764d38d7fc648739a3f"
+    },
+    "bundle_check.json": {
+      "bytes": 294,
+      "sha256": "e7d311c3d2c71f880625adb5a1fb7205e91714f17159da31cf34df4712e30d04"
+    },
+    "check_bundle.py": {
+      "bytes": 1745,
+      "sha256": "ece785d909ba1a539e5e0eae9eb27e3159928dad31027c529ccbc74163e5cd02"
+    },
+    "check_lesson.py": {
+      "bytes": 1704,
+      "sha256": "e9ecf5bf16c81563e42fb5afc4b13f085a17b53acebef0b66c079fc5aeded525"
+    },
+    "efficientfull_encoder.keras": {
+      "bytes": 24629765,
+      "sha256": "0bebfbe707f316bf1e079a31ee1606c10797825f29178ac5df5a873e8b1fd56e"
+    },
+    "efficientnet_encoder.keras": {
+      "bytes": 24632470,
+      "sha256": "bc8a6a8434b0c1ddfd98c6e4ad012b857a9bd57d821153480385a8d9d62adad3"
+    },
+    "encoder_crop/config.json": {
+      "bytes": 383,
+      "sha256": "0c6c58173b83ae8b159cb1f2780b760f65f5028e082d6832825a7848426fc17b"
+    },
+    "encoder_crop/encoder.keras": {
+      "bytes": 7965856,
+      "sha256": "d065f8a6f457b250c1aea8a785c2b10e65eb7710c0b2819babe953654b2f87b8"
+    },
+    "encoder_crop/history.json": {
+      "bytes": 3727,
+      "sha256": "cfeaca8fcbbc534c5069ed31f80afb1fbb285d67808b4bec9ad561ec32a93907"
+    },
+    "encoder_crop/teacher.keras": {
+      "bytes": 7971568,
+      "sha256": "b12a5aa8721fc1628e5d764f257a2925b45f5eab897efb3ef168cfc939db51d2"
+    },
+    "encoder_full/config.json": {
+      "bytes": 383,
+      "sha256": "f184c35b31c3306dee8ff0d7de5f273cbf7b8aa340e1a60a1bb70728ad34effa"
+    },
+    "encoder_full/encoder.keras": {
+      "bytes": 13175974,
+      "sha256": "056c86653a1c2ac5ff034697efdfc3ed948c7880fdeb6837691322fb6c2715fc"
+    },
+    "encoder_full/history.json": {
+      "bytes": 3729,
+      "sha256": "7780a8f8b427e7031109fa3a76256d51b8fa232087f5047126c3b754b3b40304"
+    },
+    "encoder_full/teacher.keras": {
+      "bytes": 13181686,
+      "sha256": "6e469b439a63f17fae581ee0fbf04ab72ea24cedc6312db43ef4488c4d69fad8"
+    },
+    "expanded/encoder_crop/config.json": {
+      "bytes": 383,
+      "sha256": "6c0440c5a32886b4837f7cb52c8edbfb9ad72d0d356812f7e189435857e09301"
+    },
+    "expanded/encoder_crop/encoder.keras": {
+      "bytes": 7965856,
+      "sha256": "48b23acc59124c5fd21bc19a8dbe013e43856a8d52d95cc8ea2f3e89c10ddcbe"
+    },
+    "expanded/encoder_crop/history.json": {
+      "bytes": 5328,
+      "sha256": "3afc33272597306db781a64a39571d4b48105347ea4dae2ea8a164d34feb6af3"
+    },
+    "expanded/encoder_crop/teacher.keras": {
+      "bytes": 7971568,
+      "sha256": "6a790dfdf02bc101be6b2823bbfb00b29694ca4751ec66ea5aecab48899cb0d0"
+    },
+    "expanded/features_learnedcrop.npz": {
+      "bytes": 882811,
+      "sha256": "f68505e5a4035cb42931b07f2644a719ecc247d63e98851e35576b62295c4eae"
+    },
+    "expanded/runs/learnedcrop_anchored_flow/config.json": {
+      "bytes": 352,
+      "sha256": "4a567cc7558b8d25923a7d1c195bd0d386c22b527e0ea3d2d226b063bd71665f"
+    },
+    "expanded/runs/learnedcrop_anchored_flow/head.keras": {
+      "bytes": 205396,
+      "sha256": "d878e9dbef4fac5181d15e3912b86f736b4e7f086328bf18b7b608da0d08f290"
+    },
+    "expanded/runs/learnedcrop_anchored_flow/history.json": {
+      "bytes": 6886,
+      "sha256": "a9cd9635729ef39a522622864100f6bd2e7e7b695aceb604cf3344cd69404b76"
+    },
+    "expanded/runs/learnedcrop_endpoint_flow/config.json": {
+      "bytes": 354,
+      "sha256": "913b2dfae9c1b6316b0d20f611d1959afdd8738b330529ceeae9c949476985df"
+    },
+    "expanded/runs/learnedcrop_endpoint_flow/head.keras": {
+      "bytes": 205396,
+      "sha256": "592b4bba47d4ed17bee6990fafbaa30fe23ca74ece0187811ba3da367974f65f"
+    },
+    "expanded/runs/learnedcrop_endpoint_flow/history.json": {
+      "bytes": 6955,
+      "sha256": "76f3500d186154573c64889a6a085940dce5ae1eb0e772e8db642867bea7f0c0"
+    },
+    "expanded/runs/learnedcrop_flow/config.json": {
+      "bytes": 336,
+      "sha256": "005cd6e619a7afc20951e0a0f9c6266eec531aa4f429c0994810b7e21d06e6c7"
+    },
+    "expanded/runs/learnedcrop_flow/head.keras": {
+      "bytes": 205381,
+      "sha256": "7be915c2badcffa2cfd6360f09d6ab6fec59c6a776f2b2509a850f32b0580b14"
+    },
+    "expanded/runs/learnedcrop_flow/history.json": {
+      "bytes": 6876,
+      "sha256": "cbf5251a137f09373afc929fdd1c43edb50acd79972a6e31b33ba828a90f02e2"
+    },
+    "expanded/runs/learnedcrop_mixture/config.json": {
+      "bytes": 342,
+      "sha256": "bb7b9e07569803f0baa75746ada8aa3f2cd3aad8d4f97fe68f99fbd5dc393810"
+    },
+    "expanded/runs/learnedcrop_mixture/head.keras": {
+      "bytes": 224787,
+      "sha256": "9d75c667845933536d5238050e199815611b38c4059292f69f4152dc36f28c0d"
+    },
+    "expanded/runs/learnedcrop_mixture/history.json": {
+      "bytes": 6867,
+      "sha256": "bcfc47a1dcdd036a8177fc9e9b7eb3b1d1c333a7ed60cd02c187959fa16404fe"
+    },
+    "expanded/runs/learnedcrop_regression/config.json": {
+      "bytes": 348,
+      "sha256": "71767bfc577a3988f538a9f2a7fb716e9c39d81545446c48f2c4bc12c88e46fc"
+    },
+    "expanded/runs/learnedcrop_regression/head.keras": {
+      "bytes": 193814,
+      "sha256": "9cef6951b29afe5f8f881fceb9c121400e8829a49465ebfdc20169cf1e968b0d"
+    },
+    "expanded/runs/learnedcrop_regression/history.json": {
+      "bytes": 5610,
+      "sha256": "3c7d5c7d694635e7492f6eb8ce7300f5af1155f60b5e0cbbab9c0e43e2db76dc"
+    },
+    "expanded/selected_before_test.json": {
+      "bytes": 3425,
+      "sha256": "cdd51bfc8d8ba7cd925bd1a98859bfbe4607dc3d02a2391f957cccc6cb1eb997"
+    },
+    "expanded/selected_metrics.json": {
+      "bytes": 15971,
+      "sha256": "f3c5c133a1d40d9e7f48892b096cf099158e1c204f338bdc41b1b856a7178f77"
+    },
+    "expanded/selected_predictions.npz": {
+      "bytes": 14183298,
+      "sha256": "1642261b2c2f48901b7554a7403f9cff84ab4b429a5a86195970d631e0db6267"
+    },
+    "expanded/trajectory_basis.npz": {
+      "bytes": 2938,
+      "sha256": "71ea0658c1e3aff88e877abca4567a3f3cbf8b6af8c34f0c132ac38b3bb324fc"
+    },
+    "experiments.csv": {
+      "bytes": 8244,
+      "sha256": "356651e4083233b6e0df6b610bd7e0dcc8123939b1c333c8a11a52dceceacbf1"
+    },
+    "extended.npz": {
+      "bytes": 495820651,
+      "sha256": "1f206cccd4a178d12d9db037354b3f8b42dadd325b0474d30fd5d9b2a91899ef"
+    },
+    "extended_manifest.json": {
+      "bytes": 2381,
+      "sha256": "22fe612e28909bbfc96c6e3fc457ee2f28bc53c52799a9fa740013d421c5a1dd"
+    },
+    "features_efficientfull.npz": {
+      "bytes": 64831331,
+      "sha256": "4e0d31548b1bc468667c6a117b9fc212cbff1236151205958b46410f84f84745"
+    },
+    "features_efficientnet.npz": {
+      "bytes": 32408420,
+      "sha256": "7641412b0b6136171ca692820441f1bc03d7b61991c307ff3552cf625b8f338a"
+    },
+    "features_learnedcrop.npz": {
+      "bytes": 540923,
+      "sha256": "6c16a0cee2c1968085a6831e6ac91d80dfe39fd2503e1900681e5badddd67064"
+    },
+    "features_learnedfull.npz": {
+      "bytes": 541000,
+      "sha256": "2c1e1d8bd3403672fb2fc3f1f874f731dbd9acd283531dd4ed4e9a7f7eb05990"
+    },
+    "features_mobilefull.npz": {
+      "bytes": 22927975,
+      "sha256": "1324c91140ce8f0c9f79ad1d9e649c36b8cd51fdb517454a385988b970b5f725"
+    },
+    "features_mobilenet.npz": {
+      "bytes": 12125309,
+      "sha256": "0963ae43ef1eb735f8c8ac8eb2ba0e9c32bd32843fae96748803fd065b767028"
+    },
+    "features_pilot10.npz": {
+      "bytes": 76803,
+      "sha256": "3968313e81fc5a30d6c5e350df83ef1257c63a8ee71ab342b26293913cc48499"
+    },
+    "features_pilot100.npz": {
+      "bytes": 254840,
+      "sha256": "bdb85d847fb787bfa918eb3762e6c2ed5a4f05aff0ad4e142400cc43b7899b5c"
+    },
+    "freeze_results.py": {
+      "bytes": 2922,
+      "sha256": "fc27235a0e2223bc2f3a9dd1aa6c33c8d8bdf1bc9ec01b9dd39edf1a2e41bb88"
+    },
+    "make_lesson.py": {
+      "bytes": 16494,
+      "sha256": "1cfd4e3bda028d116a96c2e32437b30e104750e98a30180ca05f2b44077bb5a7"
+    },
+    "metrics.json": {
+      "bytes": 51392,
+      "sha256": "0a1528160783e8ba4c34e0ffbeee479525b56652b8a454f4d4abe12264980e66"
+    },
+    "mobilefull_encoder.keras": {
+      "bytes": 4321658,
+      "sha256": "b87175c5fdba6a2ce873acf82a604d78ebeed4d4634139d29aa77ac60228855b"
+    },
+    "mobilenet_encoder.keras": {
+      "bytes": 4324357,
+      "sha256": "84f0698088a7d91664d9023d6d443f555a4794c1af70bc3abf64bf75773ff837"
+    },
+    "mode_coverage.py": {
+      "bytes": 1777,
+      "sha256": "53d05afb1b4a8b6f314b72663a1e62e128d8ffc0e912c381d62d617ca9390148"
+    },
+    "package_lessons.py": {
+      "bytes": 1645,
+      "sha256": "aa864dc99c4a9ce941fc105977783db4ffeddf78adf8de97dc90ce17259d9423"
+    },
+    "package_receipt.json": {
+      "bytes": 236,
+      "sha256": "66761660345ab2f614e2aa9c12b2680830ec28790680128eb138971541ca674a"
+    },
+    "predictions.npz": {
+      "bytes": 176622519,
+      "sha256": "a3cda9cc0ac3f8e4ed55947c0d25e7c5807d639b08ce11935290a7a5b87e92a8"
+    },
+    "prepare_more.py": {
+      "bytes": 4292,
+      "sha256": "38b19e2dd8694801a97ea01a6f44fad2ccc53cbd95cada826e6e5145d8b007b6"
+    },
+    "raw_controls/metrics.json": {
+      "bytes": 535,
+      "sha256": "70a956cf600aad688bf6e41b70cf1cbc4762fc378eb1ee496c6443a1bfea426c"
+    },
+    "raw_controls/predictions.npz": {
+      "bytes": 2832264,
+      "sha256": "9d15985c83cfebac79e5f475fcfee589a59a6aaa86cec610255571b054afae68"
+    },
+    "raw_controls/runs/coordinate/config.json": {
+      "bytes": 331,
+      "sha256": "f72dbeedca8e9d88f52f1b87978b5f70502e8806dd60ad86e3783ff843248c4c"
+    },
+    "raw_controls/runs/coordinate/head.keras": {
+      "bytes": 258846,
+      "sha256": "58d7a7bfee8468727535228b00af0557bd08da88d67103c14fbc021e8c78817e"
+    },
+    "raw_controls/runs/coordinate/history.json": {
+      "bytes": 6821,
+      "sha256": "330d6589219ac5dec865273d015aa10208f52c713dd8ca07b416323669dc6e43"
+    },
+    "raw_controls/runs/scalar/config.json": {
+      "bytes": 327,
+      "sha256": "ce568f53e4a3a5e6244209dc2eadcb76de33a7cb6d032462df5b3e2c91705151"
+    },
+    "raw_controls/runs/scalar/head.keras": {
+      "bytes": 258832,
+      "sha256": "3aab11348537336404a9c8f442aea944b44ba16dc38e0ce946cdec98f97835e0"
+    },
+    "raw_controls/runs/scalar/history.json": {
+      "bytes": 6822,
+      "sha256": "0a4c843ddc85f366ba3d8ba2fb5ce9a2b19b0dbf31d82685b5ffe26c63eb94e1"
+    },
+    "raw_controls.py": {
+      "bytes": 1729,
+      "sha256": "7bbc69cdcf43fdc9279033b367a5d36a5bbc0be64b50b6d48c39fda6c4a637a7"
+    },
+    "rectification.json": {
+      "bytes": 13448,
+      "sha256": "ca1cf0a0d3ea84ca8fc629f86f3b57f0f0466b3e76f41922a8f77811df68d06f"
+    },
+    "rectified/encoder_crop/config.json": {
+      "bytes": 384,
+      "sha256": "15c79d37b406491a297e687b4869e94bb41c5009cecf3952f074992d9b3f8f34"
+    },
+    "rectified/encoder_crop/encoder.keras": {
+      "bytes": 7965856,
+      "sha256": "f86c74e8a78511384bed90806bf2d5f9546e6ae9e9e76fe52060d9329fb9f4e1"
+    },
+    "rectified/encoder_crop/history.json": {
+      "bytes": 5330,
+      "sha256": "d5c863c284e335ab9fedc2b605af19d3b3d7b095d11524a98ccb28a7f7231760"
+    },
+    "rectified/encoder_crop/teacher.keras": {
+      "bytes": 7971568,
+      "sha256": "01eab94941f97388617dc819704e35c5dc027e26ea4b42919d0eb5ff6c0bd1c7"
+    },
+    "rectified/features_learnedcrop.npz": {
+      "bytes": 882360,
+      "sha256": "bd82be5a50a9a9cc436a54e5ecf7e7b39baab3012fd489dfc3ed9be57fb7122b"
+    },
+    "rectified/latency.json": {
+      "bytes": 2466,
+      "sha256": "76d278eb33bc950c8a2a53bf937656da3ed1b82b49e4e83a53b88c19ac187ab3"
+    },
+    "rectified/runs/learnedcrop_anchored_flow/config.json": {
+      "bytes": 353,
+      "sha256": "009f295db36a3b7c1ae8541aaba65805848d4bad946106a73aa88b2cc0efd0af"
+    },
+    "rectified/runs/learnedcrop_anchored_flow/head.keras": {
+      "bytes": 205396,
+      "sha256": "873a55e56c4f4e0b1442bd088c6ead8bddea80d0b0a587b6c3e082d1056163cf"
+    },
+    "rectified/runs/learnedcrop_anchored_flow/history.json": {
+      "bytes": 6897,
+      "sha256": "30188a7055471ef844a0d480abdb0bfb672a9ba2d8566e8859a100e2fec59a63"
+    },
+    "rectified/runs/learnedcrop_endpoint_flow/config.json": {
+      "bytes": 353,
+      "sha256": "50104789082722271b824b3b0cefb1730582d0aa304370da2357ac608bd0492e"
+    },
+    "rectified/runs/learnedcrop_endpoint_flow/head.keras": {
+      "bytes": 205396,
+      "sha256": "997a3b6fc306440e427cb612c2ea93e1a74b8527b335381387fdd4b3857340c8"
+    },
+    "rectified/runs/learnedcrop_endpoint_flow/history.json": {
+      "bytes": 5901,
+      "sha256": "f07aba94766637e406e9181d75c75b9d46e93f02f8766daeaae32c64f0214f95"
+    },
+    "rectified/runs/learnedcrop_flow/config.json": {
+      "bytes": 335,
+      "sha256": "398dab8afdd1de1374a7309676ba47de022b559fa71b0971c32f9d073a06d4d3"
+    },
+    "rectified/runs/learnedcrop_flow/head.keras": {
+      "bytes": 205381,
+      "sha256": "9514221d9d4447dff0d5c4e2de59a9d1c51ff001c19db7f080a771e2ee8ce8ab"
+    },
+    "rectified/runs/learnedcrop_flow/history.json": {
+      "bytes": 6876,
+      "sha256": "de50b5ac2b8de090e5fbc5abc7767f2377c0852dde933768962bc19eff3ea90b"
+    },
+    "rectified/runs/learnedcrop_mixture/config.json": {
+      "bytes": 341,
+      "sha256": "baf18f66dc30a4d4c82efa661c2d25b3e324866e7ff96d204b5c9951edf53a68"
+    },
+    "rectified/runs/learnedcrop_mixture/head.keras": {
+      "bytes": 224787,
+      "sha256": "de81ccecec4d0d795f470a238cafa001f22b0df5a2a9eeb48a6dff05b8395caa"
+    },
+    "rectified/runs/learnedcrop_mixture/history.json": {
+      "bytes": 6873,
+      "sha256": "fd07f6edac717dd7a29af3cfa1ccd504a101680fc1ee06e5ab259100e4bc4ce5"
+    },
+    "rectified/runs/learnedcrop_regression/config.json": {
+      "bytes": 348,
+      "sha256": "eee3f6f151159032cdeb3d61e23afbfca27e82060c4f897ab2b3ea8932388899"
+    },
+    "rectified/runs/learnedcrop_regression/head.keras": {
+      "bytes": 193814,
+      "sha256": "e09463e22f11d6fac02e7abc5d66db256f75233cfdaa392662904315a0df88a6"
+    },
+    "rectified/runs/learnedcrop_regression/history.json": {
+      "bytes": 5604,
+      "sha256": "114c75e032bfcfbf5038f28e5a68b8b1051030c49881409255fb0c641cd38f1e"
+    },
+    "rectified/selected_before_test.json": {
+      "bytes": 3439,
+      "sha256": "9c4130597cbf86526d9f97dbc23ef61890c3fec29bc23d653eb94c10375d40f7"
+    },
+    "rectified/selected_metrics.json": {
+      "bytes": 29535,
+      "sha256": "1d4b6753ccd073217b0d3d655cdc6aa4c11b473b3381a7866f5aecd59a6f1703"
+    },
+    "rectified/selected_predictions.npz": {
+      "bytes": 27733375,
+      "sha256": "04fab2499bc9faf9114f23064b28c92157eba065137ddeb831639576583ac695"
+    },
+    "rectified/trajectory_basis.npz": {
+      "bytes": 2938,
+      "sha256": "71ea0658c1e3aff88e877abca4567a3f3cbf8b6af8c34f0c132ac38b3bb324fc"
+    },
+    "rectified_repeat/encoder_crop/config.json": {
+      "bytes": 383,
+      "sha256": "aaaa1403a45ba3c4768ee3aa8e617c68bb4d115d7e226b31a2af3df838d2d5bd"
+    },
+    "rectified_repeat/encoder_crop/encoder.keras": {
+      "bytes": 7965856,
+      "sha256": "9ed35b82fd04f098354a23a436d8caecacb2185ae9a89d540e1a7846570de240"
+    },
+    "rectified_repeat/encoder_crop/history.json": {
+      "bytes": 5331,
+      "sha256": "018877a2c410fc7764bed213ff1bf4d8364d7237b2f5e468cd810c63589d405a"
+    },
+    "rectified_repeat/encoder_crop/teacher.keras": {
+      "bytes": 7971568,
+      "sha256": "f8c3310860afbf3c6058d72172d38085111733b52ca46bb67032b3479b2d5690"
+    },
+    "rectified_repeat/features_learnedcrop.npz": {
+      "bytes": 882203,
+      "sha256": "de35dcf282ea9f88253042f73aeaea4dee9da3820dfc7488a4f486b32a42004b"
+    },
+    "rectified_repeat/runs/learnedcrop_endpoint_flow/head.keras": {
+      "bytes": 205396,
+      "sha256": "3d13bc6f4fdb99519c7f6a12d89f809a9c0dcd386062845f537b75c5a7dab2bf"
+    },
+    "rectified_repeat/runs/learnedcrop_endpoint_flow/history.json": {
+      "bytes": 3459,
+      "sha256": "0f6176958b4fc605dcdbb532b1341c3d47aafab1188282ebdda10f6cc4f5e18c"
+    },
+    "rectified_repeat/runs/learnedcrop_flow/config.json": {
+      "bytes": 335,
+      "sha256": "94ad9e1fc53221405a80746d8d3551ca9bce4eefb661ceda28daabcd2086211f"
+    },
+    "rectified_repeat/runs/learnedcrop_flow/head.keras": {
+      "bytes": 205381,
+      "sha256": "6262207961527b94aa6d58d31b23b3b851578b8ca6319588240223188fbf913d"
+    },
+    "rectified_repeat/runs/learnedcrop_flow/history.json": {
+      "bytes": 6872,
+      "sha256": "e659c642bffcfec7a3e5c96cb89d3aacbce89fc476614f9c96c3d16d7675a252"
+    },
+    "rectified_repeat/runs/learnedcrop_regression/config.json": {
+      "bytes": 348,
+      "sha256": "96bf05ceac9809331ae09d153064601fcfdf9aed47e192a415831df57f0d43d7"
+    },
+    "rectified_repeat/runs/learnedcrop_regression/head.keras": {
+      "bytes": 193814,
+      "sha256": "9921d6a41ed6b427f02a947eded771ea3332f5a500886f14c4b79a4b0d3b72a4"
+    },
+    "rectified_repeat/runs/learnedcrop_regression/history.json": {
+      "bytes": 5596,
+      "sha256": "2ae7c625365d6d5f61aa4a57a9342ab53c072d0e9e0586652aec833b21b1f247"
+    },
+    "rectified_repeat/trajectory_basis.npz": {
+      "bytes": 2938,
+      "sha256": "71ea0658c1e3aff88e877abca4567a3f3cbf8b6af8c34f0c132ac38b3bb324fc"
+    },
+    "rectified_seed73/encoder_crop/config.json": {
+      "bytes": 383,
+      "sha256": "cc0f25cb7a42964b04f2eade061df45322f8bd9738b98048ca4ba4c1e6f57134"
+    },
+    "rectified_seed73/encoder_crop/encoder.keras": {
+      "bytes": 7965856,
+      "sha256": "310f4a2554a47055836542da7aa6c7aaefe1359624f72e2c7903c8be77038f13"
+    },
+    "rectified_seed73/encoder_crop/history.json": {
+      "bytes": 5330,
+      "sha256": "3be3b0f699068016e9fb04f60b7c5ad27414dcdf41f4c4aa7291f134337a1b78"
+    },
+    "rectified_seed73/encoder_crop/teacher.keras": {
+      "bytes": 7971568,
+      "sha256": "1e526546074eeb51c4ec9265d4e45d0ffef1ddad4e95d5e2dc9975ab1833916c"
+    },
+    "rectified_seed73/features_learnedcrop.npz": {
+      "bytes": 882689,
+      "sha256": "242bab27896cce66a9adee4a366dc8d3221d71df7faaf525fc3033ce3b7fb637"
+    },
+    "rectified_seed73/runs/learnedcrop_flow/config.json": {
+      "bytes": 335,
+      "sha256": "110bb148f8750ebca979aacb7bc7f1b3f4bb00ad86679238a4c7d1658e3428f2"
+    },
+    "rectified_seed73/runs/learnedcrop_flow/head.keras": {
+      "bytes": 205381,
+      "sha256": "2abec40f46c52ee81a4a24117a3daec3923300f9794d78db464e6d642108e2b9"
+    },
+    "rectified_seed73/runs/learnedcrop_flow/history.json": {
+      "bytes": 6876,
+      "sha256": "6acf4f9126694f34e085f1f68a55a0b47b66a066b21c21ae0c3b900cbb6fb804"
+    },
+    "rectified_seed73/runs/learnedcrop_regression/config.json": {
+      "bytes": 347,
+      "sha256": "82413f5cafc1de0102523efdfb40e3b5c030ec10ee84889cc105c9a3cbc05b95"
+    },
+    "rectified_seed73/runs/learnedcrop_regression/head.keras": {
+      "bytes": 193814,
+      "sha256": "b7705faaed86a072ecca756e8e79b52c118bf0186bbb8fd28d8e106e5c1476b8"
+    },
+    "rectified_seed73/runs/learnedcrop_regression/history.json": {
+      "bytes": 6602,
+      "sha256": "ab1803b21f7e77bbb788c0311e968ee9597f18c902a0f1c9d75a0532cf5c97dc"
+    },
+    "rectified_seed73/selected_before_test.json": {
+      "bytes": 2414,
+      "sha256": "e57a2f83a68e565d3a6ec3b5a44ec483d64df15908210ef84c3a1497e1bc607e"
+    },
+    "rectified_seed73/selected_metrics.json": {
+      "bytes": 16056,
+      "sha256": "9be9d275c98d284bbfac7f340d350006687ccc70f7d7918db0f101f1db50f3a4"
+    },
+    "rectified_seed73/trajectory_basis.npz": {
+      "bytes": 2938,
+      "sha256": "71ea0658c1e3aff88e877abca4567a3f3cbf8b6af8c34f0c132ac38b3bb324fc"
+    },
+    "rectify_views.py": {
+      "bytes": 2710,
+      "sha256": "093eafd3856b4a984d026576f329d84669cc25729b14838450b9e8183317895f"
+    },
+    "results/multimodal_comparison.png": {
+      "bytes": 109015,
+      "sha256": "232322cc224647adb405623a19f2157551352d246c7852982f082679c93bc1f7"
+    },
+    "results/road_before_after.json": {
+      "bytes": 436,
+      "sha256": "a01cff67ea4e102ccf0dbfd970a6af09edc9cfb3ef333556e35c472d8bac37e7"
+    },
+    "results/road_before_after.png": {
+      "bytes": 1102390,
+      "sha256": "b88ba2104a6d9a1fe913c0a2e6be650c72cde3d1070746ce5dc64c9416d97a14"
+    },
+    "results/synthetic_training.png": {
+      "bytes": 58693,
+      "sha256": "42bdfec48576402ea340256f2d0876a60ac3d7a1d3cc6aa17fa92f5ef963c656"
+    },
+    "results/training_and_steps.png": {
+      "bytes": 153610,
+      "sha256": "319e1f14516099c1636058277aa9d2b13e5bf8aadf55ebe1cf16503744007fcd"
+    },
+    "run.py": {
+      "bytes": 12642,
+      "sha256": "6943a81ac057cce3dfc143c0961102b14ae23cdf0905b209320c3fd7d0af940d"
+    },
+    "runs/efficientfull_anchored_flow/config.json": {
+      "bytes": 356,
+      "sha256": "b08b72d78e19bee2bd03c0c29b1cd76aad05b837832f85eedd2842965d08692d"
+    },
+    "runs/efficientfull_anchored_flow/head.keras": {
+      "bytes": 4104798,
+      "sha256": "d2b154a2fddb3cf1ea3fe0766c1c4bd4ad28f2a895aef9ac9f448801eaf02985"
+    },
+    "runs/efficientfull_anchored_flow/history.json": {
+      "bytes": 4104,
+      "sha256": "db4cf3de096250c661938b9d242787b1e0e846a590d87581435ec74f6170adf0"
+    },
+    "runs/efficientfull_endpoint_flow/config.json": {
+      "bytes": 355,
+      "sha256": "0c39d1880a0fbad1214f0212c3367d3e0cc8f73eaf77314e34e34dba7c8eb5fa"
+    },
+    "runs/efficientfull_endpoint_flow/head.keras": {
+      "bytes": 4104798,
+      "sha256": "a4f38ad683538a562ff4449c6a5c5d28617d6373c13b6baa01c064c8b1e68066"
+    },
+    "runs/efficientfull_endpoint_flow/history.json": {
+      "bytes": 5541,
+      "sha256": "29cb46c44d47039e8b34826021f01543575cb1d8ee91ae261e373d3b2659230f"
+    },
+    "runs/efficientfull_flow/config.json": {
+      "bytes": 337,
+      "sha256": "87baac9634e1ff8b713731dc653854e33358e8bb217a23a158d4300625261aaa"
+    },
+    "runs/efficientfull_flow/head.keras": {
+      "bytes": 4104798,
+      "sha256": "ea09166ee335fb8f6ccc7dfbd3c61cc40299284d314cb37969233b421a5c06ad"
+    },
+    "runs/efficientfull_flow/history.json": {
+      "bytes": 5451,
+      "sha256": "9c7793adc9a3233dbe04f9e7215e5bcc2b9176c75b7c44a342290ba4ad7161ff"
+    },
+    "runs/efficientfull_mixture/config.json": {
+      "bytes": 343,
+      "sha256": "bccb9ec1a03d4e93ecdc68ddcc853e679a0ed654a1e01c703681840e023cbbb4"
+    },
+    "runs/efficientfull_mixture/head.keras": {
+      "bytes": 4124185,
+      "sha256": "0b23f59756e40c84cc8a7f8ca663631a3354da39c92f6047348ffca2f9c8c719"
+    },
+    "runs/efficientfull_mixture/history.json": {
+      "bytes": 5460,
+      "sha256": "5466c62a3116ceae88541997b9d4df638647198720b71a87318de03a757a2970"
+    },
+    "runs/efficientfull_regression/config.json": {
+      "bytes": 350,
+      "sha256": "f64aee32e58c8b7bb8d3da84f56734512a94fa2b0331c6284e88bbcd9613d52f"
+    },
+    "runs/efficientfull_regression/head.keras": {
+      "bytes": 4093224,
+      "sha256": "9ede5a78e2ab1c371a61b018a2217553c808755d1ddc87afb476e3629a55e726"
+    },
+    "runs/efficientfull_regression/history.json": {
+      "bytes": 5256,
+      "sha256": "78b301bd7b84b2abcecdad7e8c433c965c7259b8891c586ce6f7dbf6430f1208"
+    },
+    "runs/efficientnet_anchored_flow/config.json": {
+      "bytes": 353,
+      "sha256": "858a6c64cad3d750b9b190486c14d46d9abbcfcf09b458be4967c400a4a273d5"
+    },
+    "runs/efficientnet_anchored_flow/head.keras": {
+      "bytes": 2138719,
+      "sha256": "450a7b69f17fb7d078f0b97bd333bf4765c83e3310b54b54f4facc84a7f62bb0"
+    },
+    "runs/efficientnet_anchored_flow/history.json": {
+      "bytes": 4793,
+      "sha256": "c9d99cd4cc95a209e4a7f588321835f7e236757edd6ec89ee37f16467fd3d654"
+    },
+    "runs/efficientnet_endpoint_flow/config.json": {
+      "bytes": 354,
+      "sha256": "b258f045c5d81120c0c0f25cd7599c975ac86b236640ead573c328e0ae0a2246"
+    },
+    "runs/efficientnet_endpoint_flow/head.keras": {
+      "bytes": 2138718,
+      "sha256": "1c5509cf5fa4013d9b1d103f853c91e87c43b2809d75e3ecf8e36aaf906da9cb"
+    },
+    "runs/efficientnet_endpoint_flow/history.json": {
+      "bytes": 5535,
+      "sha256": "f437a63d49aeb52ef8d848d77624f51c38f14c4287ae26631006fda3d66423d9"
+    },
+    "runs/efficientnet_flow/config.json": {
+      "bytes": 336,
+      "sha256": "80ef13a3130dc6d86c8abe4743c808dd7bd5418f1f71aae8ba1c7d4461f7383e"
+    },
+    "runs/efficientnet_flow/head.keras": {
+      "bytes": 2138719,
+      "sha256": "0fa9a710c392c3e9574514d6e389beda0ea9096b625025ff229c4dc6ae73ed8f"
+    },
+    "runs/efficientnet_flow/history.json": {
+      "bytes": 4789,
+      "sha256": "49b1e9451aee7757c0b8877d58dce8520d5da3ea659306437349e117403fd44e"
+    },
+    "runs/efficientnet_mixture/config.json": {
+      "bytes": 340,
+      "sha256": "f43f2e786845dc029ad6ab63a2958fe397f6cbfc5fbae7226673bef3a12529bc"
+    },
+    "runs/efficientnet_mixture/head.keras": {
+      "bytes": 2158106,
+      "sha256": "432e9edbed554e006519771af23737bcdac9541591b30dd8728aeea04e3891dc"
+    },
+    "runs/efficientnet_mixture/history.json": {
+      "bytes": 5480,
+      "sha256": "9bfff9be861ede97468b69752f62c694fb46d4c50065d3f2dac4c80c14ccfb2e"
+    },
+    "runs/efficientnet_regression/config.json": {
+      "bytes": 349,
+      "sha256": "9d3840e155131aba81138852ff364dd4c93837db3d27d201a15cb5176d00d6bc"
+    },
+    "runs/efficientnet_regression/head.keras": {
+      "bytes": 2127145,
+      "sha256": "18e83d29bd0a232a246cb382a83a9e23203756946ec2dfa94fd89fae0ea4007c"
+    },
+    "runs/efficientnet_regression/history.json": {
+      "bytes": 5265,
+      "sha256": "810c5e86e41382c94b48c31eadbe1736229553a76dce1dd1e6301f891f7d9a9c"
+    },
+    "runs/learnedcrop_anchored_flow/config.json": {
+      "bytes": 354,
+      "sha256": "07919c8ea5e633c500bc2fd8da0496fe561cdffb8d48d3c9a6c5ee417548cd2a"
+    },
+    "runs/learnedcrop_anchored_flow/head.keras": {
+      "bytes": 205396,
+      "sha256": "d5d7d5374f56e8e6533dab1aae8a1be34457724ce49131b8ff541c65db98fd8e"
+    },
+    "runs/learnedcrop_anchored_flow/history.json": {
+      "bytes": 6890,
+      "sha256": "e61663b44b63327d00acf2545b78139dd6da5f1529b74b9ba76144b4445dba95"
+    },
+    "runs/learnedcrop_endpoint_flow/config.json": {
+      "bytes": 354,
+      "sha256": "851eaf6eee982425a213fbee8515548c166f68259a9b648c85cc59f61e2ee4a3"
+    },
+    "runs/learnedcrop_endpoint_flow/head.keras": {
+      "bytes": 205396,
+      "sha256": "c0ffb4c4aea97044b752c9ed6665adb0aad18a748d456bbbaf68a2f4078449d0"
+    },
+    "runs/learnedcrop_endpoint_flow/history.json": {
+      "bytes": 6948,
+      "sha256": "afd4f4758b48f07b87313e7f90da14efd768122272c5ea5c4b693f015c31d7f0"
+    },
+    "runs/learnedcrop_flow/config.json": {
+      "bytes": 336,
+      "sha256": "7a95e98e2252cdb86e84f1f2e8d712ed63d9b7ac426967811b00c969189a4b20"
+    },
+    "runs/learnedcrop_flow/head.keras": {
+      "bytes": 205381,
+      "sha256": "19d152e4da884c66bf1f5e383b551ca0494e872de0c1d15f4f25100e3a0f57bc"
+    },
+    "runs/learnedcrop_flow/history.json": {
+      "bytes": 6192,
+      "sha256": "6e4f9a9b0cc03040f7f01bf6f1dee3a6481e656f11bede8282413e40bb4e35c6"
+    },
+    "runs/learnedcrop_mixture/config.json": {
+      "bytes": 341,
+      "sha256": "eadf5db680b3ed29e90b57ac989806f086f07a6603f39df15ca7f24617454c1f"
+    },
+    "runs/learnedcrop_mixture/head.keras": {
+      "bytes": 224787,
+      "sha256": "997654145df049bc27b9b20c9a179c8e25ab013eefb8577225810e091978f71a"
+    },
+    "runs/learnedcrop_mixture/history.json": {
+      "bytes": 6873,
+      "sha256": "58143efb5996c615d671653df8df50f6cbaf398e7c912d2157a1c727e57a776f"
+    },
+    "runs/learnedcrop_regression/config.json": {
+      "bytes": 348,
+      "sha256": "fa14287325cf8c9f9c61a368bebfb150178f006bc0f101bb90b8ac769f2b9914"
+    },
+    "runs/learnedcrop_regression/head.keras": {
+      "bytes": 193814,
+      "sha256": "f6af50163da0375626c874da87a123b1fd86c7f293dde7a7112a5981d137c9dc"
+    },
+    "runs/learnedcrop_regression/history.json": {
+      "bytes": 6248,
+      "sha256": "cda5e85a826ec0e2d9293f91bf3695ab67c2143e3e22db7c246cdaf3d52dad9d"
+    },
+    "runs/learnedfull_anchored_flow/config.json": {
+      "bytes": 353,
+      "sha256": "60cbb4781921dfcbb2089a035c28b9b4c60abf8e06351280acbb73d22151ef1c"
+    },
+    "runs/learnedfull_anchored_flow/head.keras": {
+      "bytes": 205396,
+      "sha256": "3f0801e1cd669ac8c6f230f21fb0ba468a3885e6a918565103a921b89d06d077"
+    },
+    "runs/learnedfull_anchored_flow/history.json": {
+      "bytes": 6178,
+      "sha256": "01cf072abe8d6cf49523f059300e4a721c0d235de548b57783b12d32206dc50e"
+    },
+    "runs/learnedfull_endpoint_flow/config.json": {
+      "bytes": 354,
+      "sha256": "817c2a878c2ec8e2dda4649d16f5eb2aac8731b93cc29a9823599d7fee81b772"
+    },
+    "runs/learnedfull_endpoint_flow/head.keras": {
+      "bytes": 205396,
+      "sha256": "72e726a62d565296afc72bd39eb83fd0dc477696ebe41f0b63e9ada939205fb7"
+    },
+    "runs/learnedfull_endpoint_flow/history.json": {
+      "bytes": 5897,
+      "sha256": "22a319ce6bb9ae60677a1b890ebcb1d50eac1574224e055fa436b0ca1c4d932d"
+    },
+    "runs/learnedfull_flow/config.json": {
+      "bytes": 336,
+      "sha256": "fee8f14397425f837e6a94d03c7a98291272af8f14ac3e396c680f36443a78c5"
+    },
+    "runs/learnedfull_flow/head.keras": {
+      "bytes": 205381,
+      "sha256": "b62f6fcffe32f64c703655f34aec5abe56271aea4d69bff9c9216ea1c69a3dce"
+    },
+    "runs/learnedfull_flow/history.json": {
+      "bytes": 6176,
+      "sha256": "2878967ab773b331e6ff226874dad169e80b37f072597a9916e09200bc47c2cf"
+    },
+    "runs/learnedfull_mixture/config.json": {
+      "bytes": 342,
+      "sha256": "eb0010f4440fd604793c9438a2007ab606995eb3627ce9f2c240abc03c50749d"
+    },
+    "runs/learnedfull_mixture/head.keras": {
+      "bytes": 224787,
+      "sha256": "8ab55d8d674b9beefa168cd99769f416aad02bf041cc5a1e02563d52c03f17d1"
+    },
+    "runs/learnedfull_mixture/history.json": {
+      "bytes": 6862,
+      "sha256": "dcb3afe42dcd9f7d2d6ba21cdcf19537a8c70a2d382187c74eb10c7e3e0a5df7"
+    },
+    "runs/learnedfull_regression/config.json": {
+      "bytes": 347,
+      "sha256": "864457a534e63a2a1b314da991bf44cb85d22412fc3087974bb36684c3c28829"
+    },
+    "runs/learnedfull_regression/head.keras": {
+      "bytes": 193814,
+      "sha256": "9eba625e571859fce9faa043025a88d7f6e5055a84c644f179eda2f706976b45"
+    },
+    "runs/learnedfull_regression/history.json": {
+      "bytes": 5264,
+      "sha256": "3a3fa83a98eef211e62b0d42a70b5e203af6bc0cb859558d2fa63a647ea5c6db"
+    },
+    "runs/mobilefull_anchored_flow/config.json": {
+      "bytes": 353,
+      "sha256": "d2ef63d81895f5e64af2f4f55c06c212ce18fac5af8445269a65eac05a5da230"
+    },
+    "runs/mobilefull_anchored_flow/head.keras": {
+      "bytes": 1942104,
+      "sha256": "3a7cce932534d8a0616a1788bfce463112607cd4a1700c8dc3824b97ff634041"
+    },
+    "runs/mobilefull_anchored_flow/history.json": {
+      "bytes": 4096,
+      "sha256": "2405ad3a7ca46f11c1c8f32954784eef85676c207da883bdfa6b7622b1212957"
+    },
+    "runs/mobilefull_endpoint_flow/config.json": {
+      "bytes": 352,
+      "sha256": "bdfe718d883589d32bbc230bb97d1595e819b8b3b3509641898f2a2a7da8b97b"
+    },
+    "runs/mobilefull_endpoint_flow/head.keras": {
+      "bytes": 1942110,
+      "sha256": "91ecd6ede5d6729670e60e8b519c59e7689fabe9a40f92f9877e2571e7822ca8"
+    },
+    "runs/mobilefull_endpoint_flow/history.json": {
+      "bytes": 5528,
+      "sha256": "87ca285e26355f565c8fb23a6158889903f80a0c2564b03aa6e63fc7901d8c0f"
+    },
+    "runs/mobilefull_flow/config.json": {
+      "bytes": 334,
+      "sha256": "53902904dc5f54d267557908066cbda7ff9da050c78caa9874eb8a99bda6398f"
+    },
+    "runs/mobilefull_flow/head.keras": {
+      "bytes": 1942092,
+      "sha256": "2e1ed28c6be391e6c70fc430dc09460cdaafc1464cea38326d3275568a691729"
+    },
+    "runs/mobilefull_flow/history.json": {
+      "bytes": 5465,
+      "sha256": "ac1e1aeac12300f7caf02404f20500684435d0e0c33343b3c81ef37d1aa051b5"
+    },
+    "runs/mobilefull_mixture/config.json": {
+      "bytes": 339,
+      "sha256": "700aad81126eab5502d6262f479ef4125fa93db7e8f439e78add4c149020a44c"
+    },
+    "runs/mobilefull_mixture/head.keras": {
+      "bytes": 1961497,
+      "sha256": "e23bacf175d29e27bbf7c332461e33eccd65fb8b46116352b706da94a844a261"
+    },
+    "runs/mobilefull_mixture/history.json": {
+      "bytes": 5476,
+      "sha256": "8073cd1478a0c6841ec23a935ca9ca24204ff62eb03561e0cc052b07a254673a"
+    },
+    "runs/mobilefull_regression/config.json": {
+      "bytes": 345,
+      "sha256": "ded7111bcf06fefe5a5cb3ad0411051db3b93c7dc2a3583c4a274da8ce14236c"
+    },
+    "runs/mobilefull_regression/head.keras": {
+      "bytes": 1930516,
+      "sha256": "dbf66d2bb51c379d9d03fda5630f054773ed4087540c9c2a02ef584b78dc65c5"
+    },
+    "runs/mobilefull_regression/history.json": {
+      "bytes": 5250,
+      "sha256": "acceb12c2485cc2b25d1816f8c663d62d5af60d8dfee01e001e0e32e2c4fd3b9"
+    },
+    "runs/mobilenet_anchored_flow/config.json": {
+      "bytes": 351,
+      "sha256": "4e453de82ebee6c3bfa57df418baf4439a06adf2cf99512b1e40812c528c6ce3"
+    },
+    "runs/mobilenet_anchored_flow/head.keras": {
+      "bytes": 1057375,
+      "sha256": "99296b5525496a9b1f07b95e3aac8aa86d5a7292e85da5b9706836416e88d8c2"
+    },
+    "runs/mobilenet_anchored_flow/history.json": {
+      "bytes": 3414,
+      "sha256": "cd2a9e1fa61b8a60422916e3dd14984c4a546bc9863e059808ac233232ced56e"
+    },
+    "runs/mobilenet_endpoint_flow/config.json": {
+      "bytes": 352,
+      "sha256": "fb0f5661d77320fd69cea02dc3267f2abadd02c60798342d89841f21048d156c"
+    },
+    "runs/mobilenet_endpoint_flow/head.keras": {
+      "bytes": 1057368,
+      "sha256": "03c20b23a4386b0abb56fb3cae19fa97f8039c1a82e5e2f2111fcc9eac21f720"
+    },
+    "runs/mobilenet_endpoint_flow/history.json": {
+      "bytes": 5530,
+      "sha256": "77142c88229cfcfa71a5140ebdc9f4d8d8321657862e790362e8971b18268f98"
+    },
+    "runs/mobilenet_flow/config.json": {
+      "bytes": 333,
+      "sha256": "cb1da9ab30c0d86191466d59adb5ec66974e28a08900bfc7e6fc40bd0619bf37"
+    },
+    "runs/mobilenet_flow/head.keras": {
+      "bytes": 1057374,
+      "sha256": "2ba974b934cb45422ca6773802ef22b45fdc75e2f49d3a62e9d39ed3bf09a784"
+    },
+    "runs/mobilenet_flow/history.json": {
+      "bytes": 4766,
+      "sha256": "2672512dc3cecc2e15253735cab8b827545a97db0c7734f0d4c5df457b1933cb"
+    },
+    "runs/mobilenet_mixture/config.json": {
+      "bytes": 340,
+      "sha256": "3c20a53dc624049dc27521eff0bdcbbec30e8044302943c08587f49d443c4078"
+    },
+    "runs/mobilenet_mixture/head.keras": {
+      "bytes": 1076762,
+      "sha256": "a0fcb5d7f74b4c88cf73ab1fe0758eb27ed2f1a5efe216bf9f31dd8f4068fb54"
+    },
+    "runs/mobilenet_mixture/history.json": {
+      "bytes": 5454,
+      "sha256": "a3d933d5553f597f28d6ea356e85a345b5547af583e4a5ccd5f57356a9649ee7"
+    },
+    "runs/mobilenet_regression/config.json": {
+      "bytes": 346,
+      "sha256": "beb2d2746cd34c33d786280b88a9efdb20d243bd190184491fa7ca6779e4f51a"
+    },
+    "runs/mobilenet_regression/head.keras": {
+      "bytes": 1045800,
+      "sha256": "11bc0874aeaa73ea2eee022164d1b832152636792185a3893555b95332c7c302"
+    },
+    "runs/mobilenet_regression/history.json": {
+      "bytes": 5247,
+      "sha256": "cdb3a3d319879a30d0c811b620abc1abc607bb7be10961723f190e325c9d2a3c"
+    },
+    "runs/pilot100_anchored_flow/config.json": {
+      "bytes": 351,
+      "sha256": "ff6c58aa99eb0fff12ebc5d94e0d54892cd5757dd03cc320b68a44eb304d5533"
+    },
+    "runs/pilot100_anchored_flow/head.keras": {
+      "bytes": 223833,
+      "sha256": "f87ad699ef48c00f5a425b7bda0de4fd1720ea5b71269a2b72ecc2b1a6571187"
+    },
+    "runs/pilot100_anchored_flow/history.json": {
+      "bytes": 5481,
+      "sha256": "156776d332625ef67f2c8f8d47f839fe1b056f9cbdb7f166ae9355925bf8e5c5"
+    },
+    "runs/pilot100_endpoint_flow/config.json": {
+      "bytes": 351,
+      "sha256": "3977a8e48795bd00931815f978f99b4a3a95e319f2c4007b62f51159331e47f6"
+    },
+    "runs/pilot100_endpoint_flow/head.keras": {
+      "bytes": 223821,
+      "sha256": "b467e92f821996eb5f31bb1fd1dd2bcd199c13fa875019c216f055baad8f6626"
+    },
+    "runs/pilot100_endpoint_flow/history.json": {
+      "bytes": 5484,
+      "sha256": "008c034e4b91783d12dde2f8058f6fa786052ba69caea7940fb13b4d834177cb"
+    },
+    "runs/pilot100_flow/config.json": {
+      "bytes": 331,
+      "sha256": "da649cbc81ee9b5e599243a578188952414bcabd7f1100bdb45df7325ff52ecf"
+    },
+    "runs/pilot100_flow/head.keras": {
+      "bytes": 223833,
+      "sha256": "fd5309c33aa5618ec8a16b57fd7a2a5aa0aa0647ceb632aaa6019afb165a6cae"
+    },
+    "runs/pilot100_flow/history.json": {
+      "bytes": 5457,
+      "sha256": "17aedca0c25dd1f44ae6f1e53cb018d2fae27cdc8a94215a362543dac3101085"
+    },
+    "runs/pilot100_mixture/config.json": {
+      "bytes": 338,
+      "sha256": "a8d6002f2dfef1b4951d46584ec98eeb8ca49122da2a303fb43bb2c0a89d7c42"
+    },
+    "runs/pilot100_mixture/head.keras": {
+      "bytes": 243222,
+      "sha256": "d6830ed7a20ff04521fc9f41ca63b01ff5557f44eaa4bdd6afb022c40d6449d1"
+    },
+    "runs/pilot100_mixture/history.json": {
+      "bytes": 5468,
+      "sha256": "0348268399c51da74308f358b957e2dc50249f277c80858d77a423187a977f30"
+    },
+    "runs/pilot100_regression/config.json": {
+      "bytes": 345,
+      "sha256": "fd0f05d7750987a387cc4e7b27421e58b41300e363611d6b55dcb451dbdba2f2"
+    },
+    "runs/pilot100_regression/head.keras": {
+      "bytes": 212261,
+      "sha256": "de6af05ff88fa75e973e9847ee61373623e772dc557323a4d5f5b043bb0452a0"
+    },
+    "runs/pilot100_regression/history.json": {
+      "bytes": 5225,
+      "sha256": "c70177573b1b66e176e6b81135eff431df420448ac870bf34d8b402d4a949c0f"
+    },
+    "runs/pilot10_anchored_flow/config.json": {
+      "bytes": 349,
+      "sha256": "b5bbdc4163305f9b43def8cb4176c92cf6d22adb1f9862c0c1bbffce8568d711"
+    },
+    "runs/pilot10_anchored_flow/head.keras": {
+      "bytes": 177742,
+      "sha256": "33aa2517aafb1121c4bc2c55bf63a1597d800df2ae38dc83cc66aa2d9a62fe2a"
+    },
+    "runs/pilot10_anchored_flow/history.json": {
+      "bytes": 5474,
+      "sha256": "542dbb20e199014ba64543d0772b7f82d80c9a55a6b0fa914fe429132e1f7297"
+    },
+    "runs/pilot10_endpoint_flow/config.json": {
+      "bytes": 350,
+      "sha256": "8f389dd140c77cfae09f082a06ffd1f3e2437922d2819ec4173082f810510b64"
+    },
+    "runs/pilot10_endpoint_flow/head.keras": {
+      "bytes": 177722,
+      "sha256": "4e4cb460c152be8303b8bb7b109d8029a88c4fa91212946c8a6d4135f5acd3b7"
+    },
+    "runs/pilot10_endpoint_flow/history.json": {
+      "bytes": 5475,
+      "sha256": "7dffc30ad5469fd71ba0bb2333820f29a534b42fae0a80ce8d13d98e39067a85"
+    },
+    "runs/pilot10_flow/config.json": {
+      "bytes": 331,
+      "sha256": "6b377b84647c2e3907ad0408dbef70721b0a1241304f2c8dc0fb21763a31c6c3"
+    },
+    "runs/pilot10_flow/head.keras": {
+      "bytes": 177730,
+      "sha256": "c00ddb5eb01cad817adbcf6a4cc7470cc51fcba31a54ca5eb02c423079abb13b"
+    },
+    "runs/pilot10_flow/history.json": {
+      "bytes": 5469,
+      "sha256": "6e006e1e3e3d7e0122252867d0f00d4de291d39bb1b87f729f1794753722b8b6"
+    },
+    "runs/pilot10_mixture/config.json": {
+      "bytes": 338,
+      "sha256": "d0e3f9cb80452afcfe2d669622d3c0dcff50175958776ab098288fbf86142a63"
+    },
+    "runs/pilot10_mixture/head.keras": {
+      "bytes": 197139,
+      "sha256": "59afa527e00d3a4bf8502695e0c37e1d3e93b6b7ff7296277a1cf7f73ca1cc28"
+    },
+    "runs/pilot10_mixture/history.json": {
+      "bytes": 3736,
+      "sha256": "b190644a9081953ca73d35e98185cad07a6a141f19a900635aceb160c525041a"
+    },
+    "runs/pilot10_regression/config.json": {
+      "bytes": 344,
+      "sha256": "e04ae40611ee794fc09976b1a505dfae64ed92d03b47c7425ed0936ed48d3374"
+    },
+    "runs/pilot10_regression/head.keras": {
+      "bytes": 166158,
+      "sha256": "d28bae821b9fb8b5f083dcbaee6ab44d42b2d1d6337820e303b22b9618cd151a"
+    },
+    "runs/pilot10_regression/history.json": {
+      "bytes": 5238,
+      "sha256": "7a82f70136926bfa40388d4dbc15b40379059413882883baa1e4a362f20f916f"
+    },
+    "scope.json": {
+      "bytes": 7091,
+      "sha256": "e73b37977fe4840a3b93a2d13dcfa718992ab37e2741dfb9ef3305ce6242f3d3"
+    },
+    "selected_before_test.json": {
+      "bytes": 17674,
+      "sha256": "da0dc9a8e9d83255cbb7faae770b937cb1c73662d15026c868976d0762fc41f3"
+    },
+    "selected_metrics.json": {
+      "bytes": 8013,
+      "sha256": "b2dcc9814a86768f45be7946cd396c9c18b036b78953379e844d181124b66299"
+    },
+    "selected_predictions.npz": {
+      "bytes": 7103563,
+      "sha256": "4a5b5f1a0a717956aea1fff641364aa48cc9c586949280c1168b186cc9e72738"
+    },
+    "selection.json": {
+      "bytes": 2845,
+      "sha256": "98d5bffec7bd10d52f535319ecc8cf4f2132927d51f1cf828dd5965b2a37829b"
+    },
+    "student_demo/README.md": {
+      "bytes": 1558,
+      "sha256": "4c1b5847eb52b2311b9eb83420f0100e2c7558b7a275880bcc7b65e373387550"
+    },
+    "student_demo/bundle_manifest.json": {
+      "bytes": 2939,
+      "sha256": "fee7d81bc5677cf40ba1315bb67da3ccd0424056c782319d9f8d0bfb8c0e2c13"
+    },
+    "student_demo/check_preview.json": {
+      "bytes": 290,
+      "sha256": "f315a1fd9fb566aef430486c57411266a5e16182263467de8292f253b02e9d6c"
+    },
+    "student_demo/check_training.json": {
+      "bytes": 292,
+      "sha256": "3e17c98e23c16f0df7cd0696865ea7f1fc1db1e509be386215b7d45d972a46cf"
+    },
+    "student_demo/data.npz": {
+      "bytes": 29697318,
+      "sha256": "286ddc67c07fb8f74b4f777f8efb77fd90f6c5a140a1d69105f39d8aa2efd6b1"
+    },
+    "student_demo/executed_preview.ipynb": {
+      "bytes": 2355842,
+      "sha256": "4163e9676cb33e4fe27490a8b404bf1e0c0956be6107624de8c56bafb9defac5"
+    },
+    "student_demo/executed_training.ipynb": {
+      "bytes": 2392672,
+      "sha256": "13f11b8bd6589a1e8fa1acf6292c429a45dcff8e05e5dec8c166e743670686df"
+    },
+    "student_demo/feature_normalization.npz": {
+      "bytes": 1016,
+      "sha256": "021cc127e35c803f6ff6042a98b9fd915911e4ea6e63b20a5a26e4ff84ff3833"
+    },
+    "student_demo/flow.keras": {
+      "bytes": 205381,
+      "sha256": "9514221d9d4447dff0d5c4e2de59a9d1c51ff001c19db7f080a771e2ee8ce8ab"
+    },
+    "student_demo/image_encoder.keras": {
+      "bytes": 7965856,
+      "sha256": "f86c74e8a78511384bed90806bf2d5f9546e6ae9e9e76fe52060d9329fb9f4e1"
+    },
+    "student_demo/latency.json": {
+      "bytes": 2466,
+      "sha256": "76d278eb33bc950c8a2a53bf937656da3ed1b82b49e4e83a53b88c19ac187ab3"
+    },
+    "student_demo/measured_metrics.json": {
+      "bytes": 29535,
+      "sha256": "1d4b6753ccd073217b0d3d655cdc6aa4c11b473b3381a7866f5aecd59a6f1703"
+    },
+    "student_demo/multimodal_comparison.png": {
+      "bytes": 109015,
+      "sha256": "232322cc224647adb405623a19f2157551352d246c7852982f082679c93bc1f7"
+    },
+    "student_demo/regression.keras": {
+      "bytes": 193814,
+      "sha256": "e09463e22f11d6fac02e7abc5d66db256f75233cfdaa392662904315a0df88a6"
+    },
+    "student_demo/road_before_after.png": {
+      "bytes": 1102390,
+      "sha256": "b88ba2104a6d9a1fe913c0a2e6be650c72cde3d1070746ce5dc64c9416d97a14"
+    },
+    "student_demo/structured_trajectory_flow.ipynb": {
+      "bytes": 16057,
+      "sha256": "7eca26622a57ad9e5657f49355bcf0d6af7fde6ee7c30345dc3bf5d44bdf9a3d"
+    },
+    "student_demo/synthetic_basis.npz": {
+      "bytes": 2938,
+      "sha256": "2d3721b45db02d00f2b1a7a3cb0ea9650e8fbc3a08d261376901e5a06d77c4c3"
+    },
+    "student_demo/synthetic_data.npz": {
+      "bytes": 747487,
+      "sha256": "2ea3e00de6c904114d3457dab50b9250034c64feff31e3c33c1f5b5f7e0590a6"
+    },
+    "student_demo/synthetic_flow.keras": {
+      "bytes": 174143,
+      "sha256": "e0661e36f93c235aeca73233b40a45d9ae84f4ec6c7b6529ebad2875c2006d53"
+    },
+    "student_demo/synthetic_metrics.json": {
+      "bytes": 6050,
+      "sha256": "c2dc6afbfc079231c8f143a1765568933963d9bc20fa5ebfb9e499f75d485f80"
+    },
+    "student_demo/synthetic_mixture.keras": {
+      "bytes": 193552,
+      "sha256": "ae370283ab590a974a25403b9f00a7c9d1e3e58506ee5673dcf62887c6df134e"
+    },
+    "student_demo/synthetic_training.png": {
+      "bytes": 58693,
+      "sha256": "42bdfec48576402ea340256f2d0876a60ac3d7a1d3cc6aa17fa92f5ef963c656"
+    },
+    "student_demo/training_and_steps.png": {
+      "bytes": 153610,
+      "sha256": "319e1f14516099c1636058277aa9d2b13e5bf8aadf55ebe1cf16503744007fcd"
+    },
+    "student_demo/trajectory_basis.npz": {
+      "bytes": 2938,
+      "sha256": "71ea0658c1e3aff88e877abca4567a3f3cbf8b6af8c34f0c132ac38b3bb324fc"
+    },
+    "synthetic/metrics.json": {
+      "bytes": 6050,
+      "sha256": "c2dc6afbfc079231c8f143a1765568933963d9bc20fa5ebfb9e499f75d485f80"
+    },
+    "synthetic/predictions.npz": {
+      "bytes": 15614111,
+      "sha256": "b91c52056cbc5792f20a6ce2ca27cdd6a5a30fd30bcf28d7299d99b9c82dec5a"
+    },
+    "synthetic/runs/endpoint_flow/config.json": {
+      "bytes": 341,
+      "sha256": "cea287e17e280a2770ae5fee99b5953065ae40ce7bc6d351c2447f53d3156ee9"
+    },
+    "synthetic/runs/endpoint_flow/head.keras": {
+      "bytes": 174155,
+      "sha256": "f7db0f79d1ba940b0f0986dcea5346b364ed0ceeb92c72a6b24289a5b7f408e8"
+    },
+    "synthetic/runs/endpoint_flow/history.json": {
+      "bytes": 8294,
+      "sha256": "9cd4fe902881858fdf48ca0f9564e443f3cbc3e22c0add32fe1e1fbb90a6356e"
+    },
+    "synthetic/runs/flow/config.json": {
+      "bytes": 325,
+      "sha256": "dba9e01b91a0802d7cc4f4bb3a7fd080b70171a4fb6b71f5a57795d178cffbf5"
+    },
+    "synthetic/runs/flow/head.keras": {
+      "bytes": 174143,
+      "sha256": "e0661e36f93c235aeca73233b40a45d9ae84f4ec6c7b6529ebad2875c2006d53"
+    },
+    "synthetic/runs/flow/history.json": {
+      "bytes": 8300,
+      "sha256": "74338b103891dbab3ee7843d1d616ca0e58526c83393b8c8e9c186c5be765216"
+    },
+    "synthetic/runs/mixture/config.json": {
+      "bytes": 332,
+      "sha256": "b7e9ebefe8265b717a6384fa1c33345e76c08821f2ff63fcc8c9af814ae3f1d0"
+    },
+    "synthetic/runs/mixture/head.keras": {
+      "bytes": 193552,
+      "sha256": "ae370283ab590a974a25403b9f00a7c9d1e3e58506ee5673dcf62887c6df134e"
+    },
+    "synthetic/runs/mixture/history.json": {
+      "bytes": 8350,
+      "sha256": "c977651edc01147ee77e4ba6cd871fd4229c1e232a5fddc391ec540e8ca46a52"
+    },
+    "synthetic/runs/regression/config.json": {
+      "bytes": 335,
+      "sha256": "89b58681057f4d8525d297e9aba3c594671fd9526ad8a273d22e24d908f26323"
+    },
+    "synthetic/runs/regression/head.keras": {
+      "bytes": 162571,
+      "sha256": "46009fea6848482946045bf08a6ddac605d2060fc77573925a8bea4a85cb83c2"
+    },
+    "synthetic/runs/regression/history.json": {
+      "bytes": 2925,
+      "sha256": "0ed4e353389c4378f78b1367a5806e31b362089a96e4ab6e0c55134f85f908eb"
+    },
+    "synthetic/trajectory_basis.npz": {
+      "bytes": 2938,
+      "sha256": "2d3721b45db02d00f2b1a7a3cb0ea9650e8fbc3a08d261376901e5a06d77c4c3"
+    },
+    "synthetic_check.py": {
+      "bytes": 2578,
+      "sha256": "25c696285d19d58c3970dcee47d3ace546c8ef8776d7dba68970094e029afb74"
+    },
+    "train_encoder.py": {
+      "bytes": 5692,
+      "sha256": "fe35eedf75de0497dcc60513eeacc6d7148da3a8f118bc478113adfa8a870ff0"
+    },
+    "trajectory_basis.npz": {
+      "bytes": 2938,
+      "sha256": "254d490187923db497a0c57c7541a34a79053a6d3e4b1d7b44ace38d5e2e31bd"
+    },
+    "verification.json": {
+      "bytes": 463,
+      "sha256": "d9f45c1ec8167c86e0e1ef315e18b6d03dbc574ceb0932e0826e2b57d19bf6aa"
+    },
+    "verify.py": {
+      "bytes": 3778,
+      "sha256": "78f834b5e1f307671438c52bd454245959209c9862856187210c553a17d53d07"
+    }
+  },
+  "original_frozen_files_verified": 75,
+  "parent_initialization_lineage": {
+    "parent_encoder_sha256": "c3960ed4ce958d2aa8e24114e6938891e19c4f2cfc9f72ba6e9fdd672efb0060",
+    "purpose": "New PilotNet centreline warm-up; not a recovered steering checkpoint",
+    "training_recordings": [
+      "bc_left_cp26_1",
+      "bc_left_cp26_5",
+      "bc_right_cp26_1",
+      "bc_right_cp26_5"
+    ],
+    "validation_recordings": [
+      "bc_left_cp26_2",
+      "bc_right_cp26_2"
+    ],
+    "held_out_test_recordings": [
+      "bc_left_cp26_3",
+      "bc_right_cp26_3"
+    ],
+    "data_sha256": "df5717aa7c12490fc7021055a72ae75ba445d11388db522b96ef4573cee47649",
+    "validation_use": "Checkpoint selection only; no gradient updates. Test not used during training.",
+    "navigation": "Unavailable: no inferred command from future route."
+  },
+  "selected_data_sha256": "f89fcd888dd006315da3326cb375fe435bb2baf906e7abce9d869691264aa51b",
+  "selected_data_remote_path": "/home/konoha/training/generative_trajectory_planning/strong_models/rectified.npz",
+  "original_test_and_additional_drives_status": "Revisited exploratory evidence, not untouched confirmation."
+}

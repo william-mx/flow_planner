@@ -1,0 +1,15 @@
+{
+  "name": "efficientnet_anchored_flow",
+  "method": "anchored_flow",
+  "seed": 51,
+  "iterations": 14000,
+  "dimensions": 8,
+  "hidden": [
+    128,
+    128,
+    128
+  ],
+  "validation_mean_ADE_m": 0.1536884754896164,
+  "seconds": 16.00157783785835,
+  "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+}

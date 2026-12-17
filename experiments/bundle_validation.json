@@ -1,0 +1,10 @@
+{
+  "bundle_sha256": "45fa60ef5f8f1cdb618308e86f1241cce26b7f4b97159c050ab34394d6cebc2c",
+  "bundle_bytes": 363930259,
+  "manifest_files_verified": 75,
+  "notebooks": {
+    "01_synthetic_multimodal_flow.ipynb": true,
+    "02_pilotnet_camera_trajectories.ipynb": true
+  },
+  "isolated_extraction": true
+}

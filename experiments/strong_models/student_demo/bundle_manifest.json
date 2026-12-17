@@ -1,0 +1,90 @@
+{
+  "README.md": {
+    "bytes": 1558,
+    "sha256": "4c1b5847eb52b2311b9eb83420f0100e2c7558b7a275880bcc7b65e373387550"
+  },
+  "check_preview.json": {
+    "bytes": 290,
+    "sha256": "f315a1fd9fb566aef430486c57411266a5e16182263467de8292f253b02e9d6c"
+  },
+  "check_training.json": {
+    "bytes": 292,
+    "sha256": "3e17c98e23c16f0df7cd0696865ea7f1fc1db1e509be386215b7d45d972a46cf"
+  },
+  "data.npz": {
+    "bytes": 29697318,
+    "sha256": "286ddc67c07fb8f74b4f777f8efb77fd90f6c5a140a1d69105f39d8aa2efd6b1"
+  },
+  "executed_preview.ipynb": {
+    "bytes": 2355842,
+    "sha256": "4163e9676cb33e4fe27490a8b404bf1e0c0956be6107624de8c56bafb9defac5"
+  },
+  "feature_normalization.npz": {
+    "bytes": 1016,
+    "sha256": "021cc127e35c803f6ff6042a98b9fd915911e4ea6e63b20a5a26e4ff84ff3833"
+  },
+  "flow.keras": {
+    "bytes": 205381,
+    "sha256": "9514221d9d4447dff0d5c4e2de59a9d1c51ff001c19db7f080a771e2ee8ce8ab"
+  },
+  "image_encoder.keras": {
+    "bytes": 7965856,
+    "sha256": "f86c74e8a78511384bed90806bf2d5f9546e6ae9e9e76fe52060d9329fb9f4e1"
+  },
+  "latency.json": {
+    "bytes": 2466,
+    "sha256": "76d278eb33bc950c8a2a53bf937656da3ed1b82b49e4e83a53b88c19ac187ab3"
+  },
+  "measured_metrics.json": {
+    "bytes": 29535,
+    "sha256": "1d4b6753ccd073217b0d3d655cdc6aa4c11b473b3381a7866f5aecd59a6f1703"
+  },
+  "multimodal_comparison.png": {
+    "bytes": 109015,
+    "sha256": "232322cc224647adb405623a19f2157551352d246c7852982f082679c93bc1f7"
+  },
+  "regression.keras": {
+    "bytes": 193814,
+    "sha256": "e09463e22f11d6fac02e7abc5d66db256f75233cfdaa392662904315a0df88a6"
+  },
+  "road_before_after.png": {
+    "bytes": 1102390,
+    "sha256": "b88ba2104a6d9a1fe913c0a2e6be650c72cde3d1070746ce5dc64c9416d97a14"
+  },
+  "structured_trajectory_flow.ipynb": {
+    "bytes": 16057,
+    "sha256": "7eca26622a57ad9e5657f49355bcf0d6af7fde6ee7c30345dc3bf5d44bdf9a3d"
+  },
+  "synthetic_basis.npz": {
+    "bytes": 2938,
+    "sha256": "2d3721b45db02d00f2b1a7a3cb0ea9650e8fbc3a08d261376901e5a06d77c4c3"
+  },
+  "synthetic_data.npz": {
+    "bytes": 747487,
+    "sha256": "2ea3e00de6c904114d3457dab50b9250034c64feff31e3c33c1f5b5f7e0590a6"
+  },
+  "synthetic_flow.keras": {
+    "bytes": 174143,
+    "sha256": "e0661e36f93c235aeca73233b40a45d9ae84f4ec6c7b6529ebad2875c2006d53"
+  },
+  "synthetic_metrics.json": {
+    "bytes": 6050,
+    "sha256": "c2dc6afbfc079231c8f143a1765568933963d9bc20fa5ebfb9e499f75d485f80"
+  },
+  "synthetic_mixture.keras": {
+    "bytes": 193552,
+    "sha256": "ae370283ab590a974a25403b9f00a7c9d1e3e58506ee5673dcf62887c6df134e"
+  },
+  "synthetic_training.png": {
+    "bytes": 58693,
+    "sha256": "42bdfec48576402ea340256f2d0876a60ac3d7a1d3cc6aa17fa92f5ef963c656"
+  },
+  "training_and_steps.png": {
+    "bytes": 153610,
+    "sha256": "319e1f14516099c1636058277aa9d2b13e5bf8aadf55ebe1cf16503744007fcd"
+  },
+  "trajectory_basis.npz": {
+    "bytes": 2938,
+    "sha256": "71ea0658c1e3aff88e877abca4567a3f3cbf8b6af8c34f0c132ac38b3bb324fc"
+  }
+}

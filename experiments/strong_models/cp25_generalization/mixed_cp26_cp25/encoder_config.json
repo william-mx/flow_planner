@@ -1,0 +1,39 @@
+{
+  "condition": "mixed_cp26_cp25",
+  "encoder_updates": 10000,
+  "head_updates": 20000,
+  "encoder_seed": 61,
+  "head_seed": 51,
+  "parent_teacher_sha256": "01eab94941f97388617dc819704e35c5dc027e26ea4b42919d0eb5ff6c0bd1c7",
+  "parent_encoder_sha256": "f86c74e8a78511384bed90806bf2d5f9546e6ae9e9e76fe52060d9329fb9f4e1",
+  "training_recordings": [
+    "bc_acc_left",
+    "bc_acc_left_cp26_1",
+    "bc_acc_left_lidar",
+    "bc_acc_right",
+    "bc_acc_right_cp26_1",
+    "bc_acc_right_lidar",
+    "bc_fork",
+    "bc_left_cp26_1",
+    "bc_left_cp26_5",
+    "bc_left_cp26_7",
+    "bc_left_vol_II",
+    "bc_left_vol_IV",
+    "bc_right_cp26_1",
+    "bc_right_cp26_4",
+    "bc_right_cp26_5",
+    "bc_right_cp26_9",
+    "bc_right_vol_II",
+    "bc_right_vol_IV"
+  ],
+  "validation_recordings": [
+    "bc_left_cp26_2",
+    "bc_left_vol_III",
+    "bc_noise_injection",
+    "bc_right_cp26_2",
+    "bc_right_vol_III"
+  ],
+  "best_encoder_validation_ADE_m": 0.08317375183105469,
+  "encoder_seconds": 31.303012890042737,
+  "selection": "Identical pooled CP26+CP25 validation set in both conditions; no test selection."
+}

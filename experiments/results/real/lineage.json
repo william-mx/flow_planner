@@ -1,0 +1,21 @@
+{
+  "parent_encoder_sha256": "c3960ed4ce958d2aa8e24114e6938891e19c4f2cfc9f72ba6e9fdd672efb0060",
+  "purpose": "New PilotNet centreline warm-up; not a recovered steering checkpoint",
+  "training_recordings": [
+    "bc_left_cp26_1",
+    "bc_left_cp26_5",
+    "bc_right_cp26_1",
+    "bc_right_cp26_5"
+  ],
+  "validation_recordings": [
+    "bc_left_cp26_2",
+    "bc_right_cp26_2"
+  ],
+  "held_out_test_recordings": [
+    "bc_left_cp26_3",
+    "bc_right_cp26_3"
+  ],
+  "data_sha256": "df5717aa7c12490fc7021055a72ae75ba445d11388db522b96ef4573cee47649",
+  "validation_use": "Checkpoint selection only; no gradient updates. Test not used during training.",
+  "navigation": "Unavailable: no inferred command from future route."
+}

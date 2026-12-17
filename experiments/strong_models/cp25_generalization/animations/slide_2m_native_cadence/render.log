@@ -1,0 +1,111 @@
+Rendered 1/7: 180 frames
+Rendered 2/7: 342 frames
+Rendered 3/7: 510 frames
+Rendered 4/7: 684 frames
+Rendered 5/7: 858 frames
+Rendered 6/7: 1038 frames
+Rendered 7/7: 1216 frames
+{
+  "fps": 30,
+  "camera_cadence_fps": 15,
+  "gif_fps": 15,
+  "video_frames": 1246,
+  "duration_seconds": 41.53333333333333,
+  "native_frames": 273,
+  "native_duration_seconds": 18.149357056,
+  "native_interval_ms": {
+    "minimum": 66.65497599999998,
+    "median": 66.69670400000084,
+    "maximum": 66.9002239999994
+  },
+  "nominal_drive_seconds": 18.133333333333333,
+  "drive_timing_difference_seconds": -0.01602372266666663,
+  "native_frame_id_gaps": 0,
+  "phases": [
+    {
+      "plan": 1,
+      "generation_start_frame": 0,
+      "drive_start_frame": 96,
+      "end_frame": 180,
+      "source_start_index": 0,
+      "source_end_index": 42,
+      "travelled_m": 1.9728309909895083,
+      "recorded_drive_seconds": 2.8016768,
+      "displayed_drive_seconds": 2.8
+    },
+    {
+      "plan": 2,
+      "generation_start_frame": 180,
+      "drive_start_frame": 276,
+      "end_frame": 342,
+      "source_start_index": 42,
+      "source_end_index": 75,
+      "travelled_m": 1.9079909431253732,
+      "recorded_drive_seconds": 2.2006305279999996,
+      "displayed_drive_seconds": 2.2
+    },
+    {
+      "plan": 3,
+      "generation_start_frame": 342,
+      "drive_start_frame": 438,
+      "end_frame": 510,
+      "source_start_index": 75,
+      "source_end_index": 111,
+      "travelled_m": 1.9513030588881914,
+      "recorded_drive_seconds": 2.400478208,
+      "displayed_drive_seconds": 2.4
+    },
+    {
+      "plan": 4,
+      "generation_start_frame": 510,
+      "drive_start_frame": 606,
+      "end_frame": 684,
+      "source_start_index": 111,
+      "source_end_index": 150,
+      "travelled_m": 2.0241726519303374,
+      "recorded_drive_seconds": 2.6025715199999997,
+      "displayed_drive_seconds": 2.6
+    },
+    {
+      "plan": 5,
+      "generation_start_frame": 684,
+      "drive_start_frame": 780,
+      "end_frame": 858,
+      "source_start_index": 150,
+      "source_end_index": 189,
+      "travelled_m": 2.0740342770584546,
+      "recorded_drive_seconds": 2.601254912,
+      "displayed_drive_seconds": 2.6
+    },
+    {
+      "plan": 6,
+      "generation_start_frame": 858,
+      "drive_start_frame": 954,
+      "end_frame": 1038,
+      "source_start_index": 189,
+      "source_end_index": 231,
+      "travelled_m": 1.9891324686226106,
+      "recorded_drive_seconds": 2.8055690240000004,
+      "displayed_drive_seconds": 2.8
+    },
+    {
+      "plan": 7,
+      "generation_start_frame": 1038,
+      "drive_start_frame": 1134,
+      "end_frame": 1216,
+      "source_start_index": 231,
+      "source_end_index": 272,
+      "travelled_m": 2.023939639035543,
+      "recorded_drive_seconds": 2.737176064,
+      "displayed_drive_seconds": 2.7333333333333334
+    }
+  ],
+  "correction": "All real camera frames in order; each is shown twice in a 30 fps container. Native 15 Hz cadence, no pose-based time warping.",
+  "rgb_interpolation": false,
+  "camera_frames_skipped": false,
+  "speed_forced_to_1m_per_second": false,
+  "intentional_generation_pause_seconds": 3.2,
+  "replanning_interval_m": "1.91\u20132.07",
+  "trajectory_overlay": "Same idealised, vehicle-aligned, map-corrected illustration as slide_2m; no ground-truth curve.",
+  "no_new_model_inference_or_training": true
+}

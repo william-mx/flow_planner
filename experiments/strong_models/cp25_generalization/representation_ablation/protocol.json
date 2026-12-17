@@ -1,0 +1,100 @@
+{
+  "dimensions": [
+    60,
+    16,
+    8,
+    4
+  ],
+  "training_seeds": [
+    51,
+    73,
+    97
+  ],
+  "frozen_encoder": true,
+  "hidden": [
+    128,
+    128,
+    128
+  ],
+  "max_updates": 20000,
+  "batch_size": 128,
+  "optimizer": "Adam, cosine 1e-3 to 5e-5, clipnorm 5",
+  "early_stopping": "8 stale validation checks, every 1000 updates; minimum generated validation ADE",
+  "validation_samples": 8,
+  "validation_steps": 20,
+  "evaluation_samples": 32,
+  "evaluation_steps": [
+    1,
+    2,
+    5,
+    10,
+    20
+  ],
+  "primary_steps": 20,
+  "representation_fit": "Original CP26 training rows only, preserving exact current Flow-8 basis/scale",
+  "flow60": "Direct centered XY coordinates, coordinate std floor 0.01 m; identity decoder, no PCA",
+  "pca_scale_floor": 0.05,
+  "recording_splits": {
+    "train": [
+      "bc_acc_left",
+      "bc_acc_left_cp26_1",
+      "bc_acc_left_lidar",
+      "bc_acc_right",
+      "bc_acc_right_cp26_1",
+      "bc_acc_right_lidar",
+      "bc_fork",
+      "bc_left_cp26_1",
+      "bc_left_cp26_5",
+      "bc_left_cp26_7",
+      "bc_left_vol_II",
+      "bc_left_vol_IV",
+      "bc_right_cp26_1",
+      "bc_right_cp26_4",
+      "bc_right_cp26_5",
+      "bc_right_cp26_9",
+      "bc_right_vol_II",
+      "bc_right_vol_IV"
+    ],
+    "val": [
+      "bc_left_cp26_2",
+      "bc_left_vol_III",
+      "bc_noise_injection",
+      "bc_right_cp26_2",
+      "bc_right_vol_III"
+    ],
+    "test": [
+      "bc_left_III_test",
+      "bc_left_cp26_3",
+      "bc_left_vol_I",
+      "bc_noise_injection_vol_II",
+      "bc_right_cp26_3",
+      "bc_right_vol_I"
+    ],
+    "fresh": [
+      "bc_left_cp26_6",
+      "bc_right_cp26_8"
+    ]
+  },
+  "split_counts": {
+    "train": 3983,
+    "val": 912,
+    "test": 1236,
+    "fresh": 269
+  },
+  "source_hashes": {
+    "strong_models/student_demo/data.npz": "286ddc67c07fb8f74b4f777f8efb77fd90f6c5a140a1d69105f39d8aa2efd6b1",
+    "strong_models/cp25_generalization/cp25.npz": "4d1bc0a2e07edbc2fa9722d151b3a0cd859498526117c25702531e6b2a6a5a57",
+    "strong_models/cp25_generalization/mixed_cp26_cp25/encoder.keras": "d420b64d63e8881851c14ff780bcbfab28b4d18e56d50ff930db443295d34640",
+    "strong_models/cp25_generalization/mixed_cp26_cp25/features_learnedcrop.npz": "b359d21943ee5aa38c2092116502f0554acf597d00cbdbaeab034ff4d4280710",
+    "strong_models/cp25_generalization/mixed_cp26_cp25/trajectory_basis.npz": "71ea0658c1e3aff88e877abca4567a3f3cbf8b6af8c34f0c132ac38b3bb324fc",
+    "strong_models/cp25_generalization/mixed_cp26_cp25/runs/learnedcrop_flow/head.keras": "53ca24d85219cce18fc63a8baafd58349b3e06fad79fcf7ef5c1d93ad9149304",
+    "strong_models/run.py": "6943a81ac057cce3dfc143c0961102b14ae23cdf0905b209320c3fd7d0af940d",
+    "evaluate.py": "0c2d8cb4aaf0df53aabbc9955fd15ab038266254b5c97eeec9deb7b97afca1cc"
+  },
+  "scope": "Previously inspected test recordings: exploratory matched comparison, no unseen-map claim.",
+  "inherited_encoder": "Encoder learned via an 8D regression teacher; frozen across all arms. This isolates output-head representation conditional on that encoder.",
+  "randomization": "Same training seed list and trainer; dimension changes RNG consumption and initial layer shapes, so minibatches are not identical between dimensions.",
+  "evaluation_noise": "One 60D Gaussian array per group, shared prefixes across dimensions; fixed independently of training seed.",
+  "postprocessing": "None: no smoothing, centering, map snapping, collision rejection, or sample selection.",
+  "code_sha256": "865a1bc1590036551bad21218dec80a02ae6fad6770c8fb0abb9d51a90c80e31"
+}

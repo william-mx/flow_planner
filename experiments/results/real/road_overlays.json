@@ -1,0 +1,60 @@
+{
+  "predictions_sha256": "c2fe98d2a2203306e1491a66acf77ffaf82cf27fb508e399bc565906ca1add73",
+  "selection": "Median candidate in three reference-geometry categories, independent of prediction errors.",
+  "models": [
+    "frozen_regression",
+    "frozen_flow_20_steps"
+  ],
+  "flow_seed_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "projection": "Inverse per-image flat-ground homography. Raw paths, linearly subdivided then clipped to floor ROI. No brightness mask or smoothing.",
+  "sources": [
+    {
+      "recording": "bc_left_cp26_3",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp26/bc_left_cp26_3.mcap",
+      "sha256": "306ff714cf9b23ed9b5535f070d8f851f05d788daee3a711bfa21298c395cb8f"
+    },
+    {
+      "recording": "bc_right_cp26_3",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp26/bc_right_cp26_3.mcap",
+      "sha256": "17c83704c9f8bcc9d745d011601ca4efc1a172029b99d1954de558a25195ff10"
+    }
+  ],
+  "examples": [
+    {
+      "category": "Left curve",
+      "recording": "bc_left_cp26_3",
+      "frame": 303,
+      "prediction_index": 36,
+      "data_row": 1880,
+      "regression_ADE_m": 0.09474238008260727,
+      "shown_flow_mean_ADE_m": 0.11569222062826157
+    },
+    {
+      "category": "Straight",
+      "recording": "bc_right_cp26_3",
+      "frame": 27,
+      "prediction_index": 103,
+      "data_row": 2042,
+      "regression_ADE_m": 0.07835246622562408,
+      "shown_flow_mean_ADE_m": 0.11139966547489166
+    },
+    {
+      "category": "Right curve",
+      "recording": "bc_right_cp26_3",
+      "frame": 390,
+      "prediction_index": 148,
+      "data_row": 2150,
+      "regression_ADE_m": 0.16196517646312714,
+      "shown_flow_mean_ADE_m": 0.1698860228061676
+    }
+  ]
+}

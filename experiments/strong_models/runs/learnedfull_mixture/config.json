@@ -1,0 +1,15 @@
+{
+  "name": "learnedfull_mixture",
+  "method": "mixture",
+  "seed": 51,
+  "iterations": 20000,
+  "dimensions": 8,
+  "hidden": [
+    128,
+    128,
+    128
+  ],
+  "validation_mean_ADE_m": 0.13269278407096863,
+  "seconds": 17.847698892932385,
+  "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+}

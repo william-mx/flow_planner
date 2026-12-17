@@ -1,0 +1,15 @@
+{
+  "name": "mobilenet_mixture",
+  "method": "mixture",
+  "seed": 51,
+  "iterations": 16000,
+  "dimensions": 8,
+  "hidden": [
+    128,
+    128,
+    128
+  ],
+  "validation_mean_ADE_m": 0.21243023872375488,
+  "seconds": 16.262525445083156,
+  "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+}

@@ -1,0 +1,27 @@
+{
+  "1": {
+    "mean_waypoint_difference_to_20_steps_m": 0.037788111716508865,
+    "p95_waypoint_difference_m": 0.13334518671035767,
+    "max_waypoint_difference_m": 0.33376768231391907
+  },
+  "2": {
+    "mean_waypoint_difference_to_20_steps_m": 0.016994362697005272,
+    "p95_waypoint_difference_m": 0.058298781514167786,
+    "max_waypoint_difference_m": 0.13746465742588043
+  },
+  "5": {
+    "mean_waypoint_difference_to_20_steps_m": 0.011336074210703373,
+    "p95_waypoint_difference_m": 0.03793731704354286,
+    "max_waypoint_difference_m": 0.14731791615486145
+  },
+  "10": {
+    "mean_waypoint_difference_to_20_steps_m": 0.006103598978370428,
+    "p95_waypoint_difference_m": 0.022527853026986122,
+    "max_waypoint_difference_m": 0.07558181881904602
+  },
+  "20": {
+    "mean_waypoint_difference_to_20_steps_m": 0.0,
+    "p95_waypoint_difference_m": 0.0,
+    "max_waypoint_difference_m": 0.0
+  }
+}

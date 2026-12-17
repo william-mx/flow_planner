@@ -1,0 +1,150 @@
+{
+  "60": {
+    "1": {
+      "median_ms": 0.4440994234755635,
+      "p95_ms": 0.5666885175742208,
+      "n": 500,
+      "head_parameters": 56892,
+      "encoder_parameters": 1981732
+    },
+    "2": {
+      "median_ms": 0.4718174459412694,
+      "p95_ms": 0.5580350756645203,
+      "n": 500,
+      "head_parameters": 56892,
+      "encoder_parameters": 1981732
+    },
+    "5": {
+      "median_ms": 0.5597884301096201,
+      "p95_ms": 0.6742100114934143,
+      "n": 500,
+      "head_parameters": 56892,
+      "encoder_parameters": 1981732
+    },
+    "10": {
+      "median_ms": 1.1099365074187517,
+      "p95_ms": 3.525750187691301,
+      "n": 500,
+      "head_parameters": 56892,
+      "encoder_parameters": 1981732
+    },
+    "20": {
+      "median_ms": 1.6107844421640038,
+      "p95_ms": 5.552486772648989,
+      "n": 500,
+      "head_parameters": 56892,
+      "encoder_parameters": 1981732
+    }
+  },
+  "16": {
+    "1": {
+      "median_ms": 0.42078050319105387,
+      "p95_ms": 0.47108106082305296,
+      "n": 500,
+      "head_parameters": 45584,
+      "encoder_parameters": 1981732
+    },
+    "2": {
+      "median_ms": 0.4866219824180007,
+      "p95_ms": 0.7174974307417867,
+      "n": 500,
+      "head_parameters": 45584,
+      "encoder_parameters": 1981732
+    },
+    "5": {
+      "median_ms": 0.5881894612684846,
+      "p95_ms": 0.6261113798245785,
+      "n": 500,
+      "head_parameters": 45584,
+      "encoder_parameters": 1981732
+    },
+    "10": {
+      "median_ms": 0.8062610868364573,
+      "p95_ms": 1.0039717191830277,
+      "n": 500,
+      "head_parameters": 45584,
+      "encoder_parameters": 1981732
+    },
+    "20": {
+      "median_ms": 1.2337600346654654,
+      "p95_ms": 1.32413295796141,
+      "n": 500,
+      "head_parameters": 45584,
+      "encoder_parameters": 1981732
+    }
+  },
+  "8": {
+    "1": {
+      "median_ms": 0.427479506470263,
+      "p95_ms": 0.45829673763364476,
+      "n": 500,
+      "head_parameters": 43528,
+      "encoder_parameters": 1981732
+    },
+    "2": {
+      "median_ms": 0.4711445653811097,
+      "p95_ms": 0.5556616000831127,
+      "n": 500,
+      "head_parameters": 43528,
+      "encoder_parameters": 1981732
+    },
+    "5": {
+      "median_ms": 0.6772909546270967,
+      "p95_ms": 1.3247408322058614,
+      "n": 500,
+      "head_parameters": 43528,
+      "encoder_parameters": 1981732
+    },
+    "10": {
+      "median_ms": 0.8047949522733688,
+      "p95_ms": 0.9116116911172867,
+      "n": 500,
+      "head_parameters": 43528,
+      "encoder_parameters": 1981732
+    },
+    "20": {
+      "median_ms": 1.232693437486887,
+      "p95_ms": 1.3235440943390129,
+      "n": 500,
+      "head_parameters": 43528,
+      "encoder_parameters": 1981732
+    }
+  },
+  "4": {
+    "1": {
+      "median_ms": 0.42978208512067795,
+      "p95_ms": 0.5950920516625046,
+      "n": 500,
+      "head_parameters": 42500,
+      "encoder_parameters": 1981732
+    },
+    "2": {
+      "median_ms": 0.45638601295650005,
+      "p95_ms": 0.5215885234065354,
+      "n": 500,
+      "head_parameters": 42500,
+      "encoder_parameters": 1981732
+    },
+    "5": {
+      "median_ms": 0.5809745052829385,
+      "p95_ms": 0.6398880505003034,
+      "n": 500,
+      "head_parameters": 42500,
+      "encoder_parameters": 1981732
+    },
+    "10": {
+      "median_ms": 0.8075103396549821,
+      "p95_ms": 0.9138508699834346,
+      "n": 500,
+      "head_parameters": 42500,
+      "encoder_parameters": 1981732
+    },
+    "20": {
+      "median_ms": 1.1997140245512128,
+      "p95_ms": 1.328337925951928,
+      "n": 500,
+      "head_parameters": 42500,
+      "encoder_parameters": 1981732
+    }
+  }
+}

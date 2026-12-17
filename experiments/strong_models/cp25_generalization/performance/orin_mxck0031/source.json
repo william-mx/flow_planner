@@ -1,0 +1,10 @@
+{
+  "tensorflow": "2.20.0",
+  "source": {
+    "encoder.keras": "d420b64d63e8881851c14ff780bcbfab28b4d18e56d50ff930db443295d34640",
+    "runs/learnedcrop_flow/head.keras": "53ca24d85219cce18fc63a8baafd58349b3e06fad79fcf7ef5c1d93ad9149304",
+    "trajectory_basis.npz": "71ea0658c1e3aff88e877abca4567a3f3cbf8b6af8c34f0c132ac38b3bb324fc",
+    "features_learnedcrop.npz": "b359d21943ee5aa38c2092116502f0554acf597d00cbdbaeab034ff4d4280710"
+  },
+  "scope": "Exact raw mixed CP26/CP25 predictor; no presentation centering or map correction."
+}

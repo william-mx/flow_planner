@@ -1,0 +1,27 @@
+{
+  "1": {
+    "mean_waypoint_difference_m": 2.092443622814244e-07,
+    "max_waypoint_difference_m": 1.8039638689515414e-06,
+    "images": 64
+  },
+  "2": {
+    "mean_waypoint_difference_m": 1.4232065836949914e-07,
+    "max_waypoint_difference_m": 1.3953089137430652e-06,
+    "images": 64
+  },
+  "5": {
+    "mean_waypoint_difference_m": 9.388888599914935e-08,
+    "max_waypoint_difference_m": 7.539457556049456e-07,
+    "images": 64
+  },
+  "10": {
+    "mean_waypoint_difference_m": 9.232352482513306e-08,
+    "max_waypoint_difference_m": 7.251218221426825e-07,
+    "images": 64
+  },
+  "20": {
+    "mean_waypoint_difference_m": 9.870574046999536e-08,
+    "max_waypoint_difference_m": 7.251218221426825e-07,
+    "images": 64
+  }
+}

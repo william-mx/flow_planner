@@ -1,0 +1,9 @@
+{
+  "frozen_source_hashes": "unchanged",
+  "recording_separation": "passed",
+  "PCA_nesting_and_Flow8_decoder": "passed",
+  "checkpoints": "12 selected by validation only; hashes match pre-evaluation selection",
+  "raw_predictions": "finite shapes, full recording groups and saved ADE agree for all 12 models",
+  "limitation": "Encoder inherited an 8D teacher. Existing research test recordings are not newly unseen.",
+  "runtime": "All four ONNX/engine hashes, dimension metadata, FP16 parity and 500-request timing arrays verified."
+}

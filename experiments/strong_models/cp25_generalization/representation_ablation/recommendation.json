@@ -1,0 +1,10 @@
+{
+  "validation_ADE_by_dimension": {
+    "60": 0.08739011238018672,
+    "16": 0.08358325312534969,
+    "8": 0.08327016234397888,
+    "4": 0.08947767317295074
+  },
+  "lowest_validation_ADE_dimension": "8",
+  "selection": "Mean best-checkpoint validation ADE over three training seeds"
+}

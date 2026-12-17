@@ -1,0 +1,24 @@
+{
+  "images": 64,
+  "input_pixels": "exactly equal",
+  "max_normalized_feature_difference": 0.0030279159545898438,
+  "note": "Cached features were extracted on GPU; export reference runs on CPU. Record decoded path effect rather than assume byte equivalence.",
+  "path_effect": {
+    "60": {
+      "mean_waypoint_difference_m": 8.358699415111914e-05,
+      "max_waypoint_difference_m": 0.0007414981373585761
+    },
+    "16": {
+      "mean_waypoint_difference_m": 8.601554145570844e-05,
+      "max_waypoint_difference_m": 0.0006860197754576802
+    },
+    "8": {
+      "mean_waypoint_difference_m": 8.166255429387093e-05,
+      "max_waypoint_difference_m": 0.0005940695991739631
+    },
+    "4": {
+      "mean_waypoint_difference_m": 7.075921166688204e-05,
+      "max_waypoint_difference_m": 0.0006669990834780037
+    }
+  }
+}

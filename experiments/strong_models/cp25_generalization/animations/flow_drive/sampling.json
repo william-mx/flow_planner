@@ -1,0 +1,14 @@
+{
+  "head_sha256": "53ca24d85219cce18fc63a8baafd58349b3e06fad79fcf7ef5c1d93ad9149304",
+  "encoder_sha256": "d420b64d63e8881851c14ff780bcbfab28b4d18e56d50ff930db443295d34640",
+  "basis_sha256": "71ea0658c1e3aff88e877abca4567a3f3cbf8b6af8c34f0c132ac38b3bb324fc",
+  "generator": "Conditional velocity flow matching,20 explicit Euler steps,8D PCA coefficients ->30 waypoints.",
+  "seed": 2026,
+  "samples_per_view": 6,
+  "highlighted_sample": 0,
+  "endpoint_matches_ordinary_inference": true,
+  "network_inputs": "Calibrated grayscale camera image,Gaussian coefficient noise,flow time. No target,pose or map inputs.",
+  "display": "Linear interpolation between actual Euler states for frame animation; no smoothing or rejection of generated paths.",
+  "model_weights_fixed": true,
+  "training_performed": false
+}

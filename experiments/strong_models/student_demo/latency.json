@@ -1,0 +1,87 @@
+{
+  "regression_1_steps_K1": {
+    "median_ms": 0.5383294774219394,
+    "p95_ms": 0.6711089867167175
+  },
+  "flow_1_steps_K1": {
+    "median_ms": 0.3143629292026162,
+    "p95_ms": 0.37657765205949545
+  },
+  "flow_2_steps_K1": {
+    "median_ms": 0.3526429645717144,
+    "p95_ms": 0.41660245042294264
+  },
+  "flow_5_steps_K1": {
+    "median_ms": 0.45479799155145884,
+    "p95_ms": 0.5542137660086155
+  },
+  "flow_10_steps_K1": {
+    "median_ms": 0.6677400087937713,
+    "p95_ms": 0.8697834913618855
+  },
+  "flow_20_steps_K1": {
+    "median_ms": 1.0725179454311728,
+    "p95_ms": 1.189459371380508
+  },
+  "flow_1_steps_K32": {
+    "median_ms": 0.3221059450879693,
+    "p95_ms": 0.3444322734139859
+  },
+  "flow_2_steps_K32": {
+    "median_ms": 0.3694810438901186,
+    "p95_ms": 0.4842324065975845
+  },
+  "flow_5_steps_K32": {
+    "median_ms": 0.489324564114213,
+    "p95_ms": 0.5873174639418721
+  },
+  "flow_10_steps_K32": {
+    "median_ms": 0.7739844731986523,
+    "p95_ms": 0.9178793407045305
+  },
+  "flow_20_steps_K32": {
+    "median_ms": 1.2115850113332272,
+    "p95_ms": 1.316056726500392
+  },
+  "endpoint_flow_1_steps_K1": {
+    "median_ms": 0.2918149111792445,
+    "p95_ms": 0.30189475510269403
+  },
+  "endpoint_flow_2_steps_K1": {
+    "median_ms": 0.32166263554245234,
+    "p95_ms": 0.33131230156868685
+  },
+  "endpoint_flow_5_steps_K1": {
+    "median_ms": 0.6396734388545156,
+    "p95_ms": 0.7962225237861276
+  },
+  "endpoint_flow_10_steps_K1": {
+    "median_ms": 1.5558889135718346,
+    "p95_ms": 2.5463917409069836
+  },
+  "endpoint_flow_20_steps_K1": {
+    "median_ms": 1.1310684494674206,
+    "p95_ms": 1.271149714011699
+  },
+  "endpoint_flow_1_steps_K32": {
+    "median_ms": 0.3096155123785138,
+    "p95_ms": 0.3196714795194566
+  },
+  "endpoint_flow_2_steps_K32": {
+    "median_ms": 0.37245103158056736,
+    "p95_ms": 0.5171610973775387
+  },
+  "endpoint_flow_5_steps_K32": {
+    "median_ms": 0.4989819135516882,
+    "p95_ms": 0.5996319465339184
+  },
+  "endpoint_flow_10_steps_K32": {
+    "median_ms": 0.7382244803011417,
+    "p95_ms": 0.8464133483357728
+  },
+  "endpoint_flow_20_steps_K32": {
+    "median_ms": 1.2204294325783849,
+    "p95_ms": 1.3718468835577369
+  },
+  "protocol": "RTX4090, no concurrent training, batch-one observation. Includes encoder, feature normalization, fresh RNG, integration, PCA decode and .numpy GPU synchronization. Excludes camera decode, calibration warp, crop/resize and data transfer of input. 20warm-up,100timed calls."
+}

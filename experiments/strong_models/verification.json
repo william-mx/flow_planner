@@ -1,0 +1,12 @@
+{
+  "rectification_keeps_targets_poses_and_splits_unchanged": true,
+  "recordings_disjoint": true,
+  "native_joins_unique": true,
+  "PCA_fitted_on_train_only": true,
+  "PCA_orthogonal": true,
+  "validation_representation_ADE_m": 0.004526690114289522,
+  "calibrated_ground_roundtrip": true,
+  "cached_and_live_predictions_match_within_1mm": true,
+  "maximum_cached_live_prediction_delta_m": 0.00038014535675756633,
+  "frozen_first_experiment_files_unchanged": 75
+}

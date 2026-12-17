@@ -1,0 +1,15 @@
+{
+  "name": "learnedcrop_endpoint_flow",
+  "method": "endpoint_flow",
+  "seed": 51,
+  "iterations": 17000,
+  "dimensions": 8,
+  "hidden": [
+    128,
+    128,
+    128
+  ],
+  "validation_mean_ADE_m": 0.0812799409031868,
+  "seconds": 13.996441971044987,
+  "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+}

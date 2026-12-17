@@ -1,0 +1,4 @@
+tensorflow>=2.16,<2.21
+numpy>=1.26
+matplotlib>=3.8
+Pillow>=10

@@ -1,0 +1,121 @@
+{
+  "scope": "Illustrative flow-matching generation and continuous real-camera replay; no training or closed-loop control.",
+  "parent_experiment_manifest_sha256": "b95d1244445cf077cd85095de4a8cb0444c4c20e1bea9587adaffcb45b4e6d90",
+  "selected_model": {
+    "head_sha256": "53ca24d85219cce18fc63a8baafd58349b3e06fad79fcf7ef5c1d93ad9149304",
+    "encoder_sha256": "d420b64d63e8881851c14ff780bcbfab28b4d18e56d50ff930db443295d34640",
+    "basis_sha256": "71ea0658c1e3aff88e877abca4567a3f3cbf8b6af8c34f0c132ac38b3bb324fc",
+    "generator": "Conditional velocity flow matching,20 explicit Euler steps,8D PCA coefficients ->30 waypoints.",
+    "seed": 2026,
+    "samples_per_view": 6,
+    "highlighted_sample": 0,
+    "endpoint_matches_ordinary_inference": true,
+    "network_inputs": "Calibrated grayscale camera image,Gaussian coefficient noise,flow time. No target,pose or map inputs.",
+    "display": "Linear interpolation between actual Euler states for frame animation; no smoothing or rejection of generated paths.",
+    "model_weights_fixed": true,
+    "training_performed": false
+  },
+  "verification": {
+    "full_video_decoded": true,
+    "frames": 1032,
+    "duration_seconds": 34.4,
+    "generation_endpoints_equal_ordinary_model_inference": true,
+    "actual_states_shape": [
+      5,
+      21,
+      6,
+      30,
+      2
+    ],
+    "paused_camera_mean_absolute_pixel_changes": [
+      0.017533769063180826,
+      0.9554771241830066,
+      0.6463877995642702,
+      0.1502570806100218,
+      0.05903267973856209
+    ],
+    "driving_camera_pixel_changes": [
+      95.88131590413943,
+      73.06125490196078,
+      73.52713725490196,
+      70.62176906318082,
+      63.83376034858388
+    ],
+    "replan_camera_boundary_pixel_changes": [
+      0.0002091503267973856,
+      0.030326797385620916,
+      0.05043137254901961,
+      0.0009847494553376906
+    ],
+    "continuous_recorded_camera_replay": true,
+    "road_anchored_projection_roundtrip": true,
+    "gif_duration_seconds": 11.999999999999973,
+    "original_CP25_experiment_files_unchanged": 63
+  },
+  "files": {
+    "README.md": {
+      "bytes": 4367,
+      "sha256": "a70040c1e2e88790c880be710e89d58c549f4b1e644648fbaef2fe32bf6b3d69"
+    },
+    "check.py": {
+      "bytes": 3908,
+      "sha256": "9e46ba58d620bdc5e5aed59bb5ce6cee608d4e2cddc61aa86f9609017e58ef8a"
+    },
+    "convergence_contact_sheet.png": {
+      "bytes": 925427,
+      "sha256": "385bd6095daf47db159264a7bfa81b66e5a07955bab9acf0ba4072c2655141e1"
+    },
+    "flow_drive.mp4": {
+      "bytes": 12645128,
+      "sha256": "d6b4e6a65f7b286778ebf1579b983eb8e5bbe502e887f0387c9acf9850110d96"
+    },
+    "flow_states.npz": {
+      "bytes": 159470,
+      "sha256": "3616b638f62aae2872b457a2c044cae2c6234d1f8e4bbe0a6fbb4b7b2cb191a4"
+    },
+    "poster.png": {
+      "bytes": 619674,
+      "sha256": "163a7d4a017d6cc8c5366b71fc3e8cfad196832808fa2955cba0241d05933e4f"
+    },
+    "prepare.py": {
+      "bytes": 4781,
+      "sha256": "c2bfda8ebf3401e7787dd1e6fb9994d799b4bf59c5e227a6ff02b3cb1b1d2e44"
+    },
+    "preview.gif": {
+      "bytes": 4774351,
+      "sha256": "42bec2af42b3bcb22c70062ac469d19c005271d6993ea853ef04af3b9f4f87f8"
+    },
+    "render.log": {
+      "bytes": 347,
+      "sha256": "6f33f9ac3b07732f7daad2a290a418ccf8561150c3e933dd36eb0b126785b285"
+    },
+    "render.py": {
+      "bytes": 13462,
+      "sha256": "e9e43b55c5436b8dfdebd9f610d17ad98fa7ae7e62190fc115ce65c4ed582f53"
+    },
+    "rendering.json": {
+      "bytes": 1455,
+      "sha256": "ef15dad6f6c461235e0005406fdd216c55e33b77d98171c719aa66b45d927509"
+    },
+    "replay.json": {
+      "bytes": 1073,
+      "sha256": "c254e077a104cb9e9a3b241a67df5cc0bdf6d812c4a8aa4611f7a80b8b6cbdd5"
+    },
+    "replay.npz": {
+      "bytes": 104670455,
+      "sha256": "173a7d934f952dc38873c02d46e0bf831d57ec43f2b4b74fb47961bb7ce0694d"
+    },
+    "sample.py": {
+      "bytes": 3108,
+      "sha256": "c755faa7a9e99373f62e0244c3c6954ffdf5fa51e7a62008ea3b98ed21a80521"
+    },
+    "sampling.json": {
+      "bytes": 808,
+      "sha256": "450500a67c82917b85e776f5608d2da82049aff75e9586c8c658e345e8b4b77a"
+    },
+    "verification.json": {
+      "bytes": 880,
+      "sha256": "161953f4ee7cf3b616eca039bcf1b64ca1a87633fd1bf6cb7a0b74da397b63da"
+    }
+  }
+}

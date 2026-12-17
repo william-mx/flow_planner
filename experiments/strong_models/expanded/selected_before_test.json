@@ -1,0 +1,126 @@
+{
+  "policy": "Ranked only by validation generated mean ADE before evaluating test/fresh.",
+  "best_velocity_flow": {
+    "name": "learnedcrop_flow",
+    "method": "flow",
+    "seed": 51,
+    "iterations": 20000,
+    "dimensions": 8,
+    "hidden": [
+      128,
+      128,
+      128
+    ],
+    "validation_mean_ADE_m": 0.09730830043554306,
+    "seconds": 16.529038349865004,
+    "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+  },
+  "best_generative": {
+    "name": "learnedcrop_flow",
+    "method": "flow",
+    "seed": 51,
+    "iterations": 20000,
+    "dimensions": 8,
+    "hidden": [
+      128,
+      128,
+      128
+    ],
+    "validation_mean_ADE_m": 0.09730830043554306,
+    "seconds": 16.529038349865004,
+    "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+  },
+  "best_regression": {
+    "name": "learnedcrop_regression",
+    "method": "regression",
+    "seed": 51,
+    "iterations": 17000,
+    "dimensions": 8,
+    "hidden": [
+      128,
+      128,
+      128
+    ],
+    "validation_mean_ADE_m": 0.09546782821416855,
+    "seconds": 16.056775559904054,
+    "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+  },
+  "all_configurations": [
+    {
+      "name": "learnedcrop_regression",
+      "method": "regression",
+      "seed": 51,
+      "iterations": 17000,
+      "dimensions": 8,
+      "hidden": [
+        128,
+        128,
+        128
+      ],
+      "validation_mean_ADE_m": 0.09546782821416855,
+      "seconds": 16.056775559904054,
+      "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+    },
+    {
+      "name": "learnedcrop_mixture",
+      "method": "mixture",
+      "seed": 51,
+      "iterations": 20000,
+      "dimensions": 8,
+      "hidden": [
+        128,
+        128,
+        128
+      ],
+      "validation_mean_ADE_m": 0.09672386199235916,
+      "seconds": 23.793745052069426,
+      "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+    },
+    {
+      "name": "learnedcrop_flow",
+      "method": "flow",
+      "seed": 51,
+      "iterations": 20000,
+      "dimensions": 8,
+      "hidden": [
+        128,
+        128,
+        128
+      ],
+      "validation_mean_ADE_m": 0.09730830043554306,
+      "seconds": 16.529038349865004,
+      "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+    },
+    {
+      "name": "learnedcrop_anchored_flow",
+      "method": "anchored_flow",
+      "seed": 51,
+      "iterations": 20000,
+      "dimensions": 8,
+      "hidden": [
+        128,
+        128,
+        128
+      ],
+      "validation_mean_ADE_m": 0.0974474549293518,
+      "seconds": 42.91208038595505,
+      "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+    },
+    {
+      "name": "learnedcrop_endpoint_flow",
+      "method": "endpoint_flow",
+      "seed": 51,
+      "iterations": 20000,
+      "dimensions": 8,
+      "hidden": [
+        128,
+        128,
+        128
+      ],
+      "validation_mean_ADE_m": 0.09813282638788223,
+      "seconds": 16.320828432915732,
+      "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+    }
+  ],
+  "data_sha256": "1f206cccd4a178d12d9db037354b3f8b42dadd325b0474d30fd5d9b2a91899ef"
+}

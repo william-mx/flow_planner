@@ -1,0 +1,15 @@
+{
+  "name": "seed_97",
+  "method": "flow",
+  "seed": 97,
+  "iterations": 20000,
+  "dimensions": 16,
+  "hidden": [
+    128,
+    128,
+    128
+  ],
+  "validation_mean_ADE_m": 0.08409485220909119,
+  "seconds": 16.25536821782589,
+  "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+}

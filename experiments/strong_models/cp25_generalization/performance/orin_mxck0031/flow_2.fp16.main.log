@@ -1,0 +1,65 @@
+Built flow_2.fp16.engine in 7.6s
+ordinary {'median_ms': 0.42639349987894093, 'p95_ms': 0.7357009999964246, 'p99_ms': 0.8301095500382871, 'max_ms': 0.8711250000033033, 'n': 500, 'under_100ms_fraction': 1.0}
+cuda_graph {'median_ms': 0.3781829998388275, 'p95_ms': 0.5483450499809803, 'p99_ms': 0.6752243700589132, 'max_ms': 0.7691020000493154, 'n': 500, 'under_100ms_fraction': 1.0}
+camera_pipeline {'median_ms': 10.181030500007182, 'p95_ms': 10.302263549920099, 'p99_ms': 10.440412409905093, 'max_ms': 10.574331000043458, 'n': 500, 'under_100ms_fraction': 1.0}
+camera_crop_only {'median_ms': 6.5048530001377, 'p95_ms': 6.567819300130395, 'p99_ms': 6.671611169892913, 'max_ms': 6.838489000074333, 'n': 500, 'under_100ms_fraction': 1.0}
+{
+  "steps": 2,
+  "samples": 1,
+  "precision": "fp16",
+  "repeat": "main",
+  "tensorrt": "10.16.2.10",
+  "cuda_runtime": 13020,
+  "preprocessing_check": {
+    "max_platform_pixel_difference": 0.9999999403953552,
+    "max_crop_pixel_difference": 1.0000017881393433,
+    "crop_changed_pixels": 12
+  },
+  "onnx_sha256": "5a70da7c1d42efe363a8e2bfb043e2fa7e704190a36f34e4bc3c6edd1cae5b60",
+  "engine_sha256": "737b211260262e43f291906016f45512af022925c8d1e48015ebe9658ca8820d",
+  "parity": {
+    "mean_waypoint_difference_m": 0.0005936140660196543,
+    "max_waypoint_difference_m": 0.0035803506616503,
+    "images": 64
+  },
+  "ordinary": {
+    "median_ms": 0.42639349987894093,
+    "p95_ms": 0.7357009999964246,
+    "p99_ms": 0.8301095500382871,
+    "max_ms": 0.8711250000033033,
+    "n": 500,
+    "under_100ms_fraction": 1.0
+  },
+  "cuda_graph": {
+    "median_ms": 0.3781829998388275,
+    "p95_ms": 0.5483450499809803,
+    "p99_ms": 0.6752243700589132,
+    "max_ms": 0.7691020000493154,
+    "n": 500,
+    "under_100ms_fraction": 1.0
+  },
+  "camera_pipeline": {
+    "median_ms": 10.181030500007182,
+    "p95_ms": 10.302263549920099,
+    "p99_ms": 10.440412409905093,
+    "max_ms": 10.574331000043458,
+    "n": 500,
+    "under_100ms_fraction": 1.0
+  },
+  "camera_crop_only": {
+    "median_ms": 6.5048530001377,
+    "p95_ms": 6.567819300130395,
+    "p99_ms": 6.671611169892913,
+    "max_ms": 6.838489000074333,
+    "n": 500,
+    "under_100ms_fraction": 1.0
+  },
+  "gpu_compute_only": {
+    "median_ms": 0.17505600303411484,
+    "p95_ms": 0.17773759737610817,
+    "p99_ms": 0.17961728423833848,
+    "max_ms": 0.18540799617767334,
+    "n": 500
+  },
+  "protocol": "100 warmups per mode; synchronous single request; fresh CPU noise per request; camera pipeline includes original PIL/OpenCV preprocessing of cached 640x360 RGB, CPU/GPU transfers, encoder, Euler integration, PCA decode and CPU output. Camera capture/decode, ROS, control and visualization excluded. Default 25W clocks, no other inference workloads."
+}

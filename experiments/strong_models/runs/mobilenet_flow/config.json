@@ -1,0 +1,15 @@
+{
+  "name": "mobilenet_flow",
+  "method": "flow",
+  "seed": 51,
+  "iterations": 14000,
+  "dimensions": 8,
+  "hidden": [
+    128,
+    128,
+    128
+  ],
+  "validation_mean_ADE_m": 0.2250521183013916,
+  "seconds": 11.517950027948245,
+  "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+}

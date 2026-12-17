@@ -1,0 +1,96 @@
+{
+  "scope": "Fix RGB cadence only: spatial 3 m lookahead, approximately 2 m replanning, native 15 Hz camera motion with variable recorded speed.",
+  "created_utc": "2026-12-16T09:06:20.036633+00:00",
+  "parent_folder": "/home/william/PhDWorkspace/DriverGaze360-X/generative_trajectory_planning/strong_models/cp25_generalization/animations/slide_2m",
+  "parent_manifest_sha256": "c8d0fb26059fd5a4bbf2db6056c2e62dafc09ca987c833504b5c07a2056ea322",
+  "parent_renderer_sha256": "350f39e514d4343dd701d4467b2d318196a81aabf0713fe87c1270b2c017fcf0",
+  "verification": {
+    "all_video_frames_decoded": {
+      "camera_and_bev": 1246,
+      "camera": 1246,
+      "bev": 1246,
+      "original_camera_15fps": 273
+    },
+    "all_gifs_full_length": {
+      "camera": {
+        "frames": 623,
+        "seconds": 41.54000000000012
+      },
+      "bev": {
+        "frames": 623,
+        "seconds": 41.54000000000012
+      },
+      "camera_and_bev": {
+        "frames": 623,
+        "seconds": 41.54000000000012
+      }
+    },
+    "source_frames_seen_in_exact_order": 273,
+    "source_frame_id_gaps": 0,
+    "uniform_two_output_frames_per_native_driving_frame": true,
+    "skipped_camera_frames": 0,
+    "source_image_unique_count": 273,
+    "decoded_camera_max_mean_pixel_error_from_expected_source": 2.1782573099415203,
+    "nominal_15hz_vs_recorded_total_time_difference_seconds": -0.01602372266666663,
+    "original_slide_files_unchanged": 26,
+    "planning": "Spatial 3 m lookahead, replanning at approximately 2 m. RGB follows native camera cadence, with variable recorded vehicle speed."
+  },
+  "files": {
+    "README.md": {
+      "bytes": 2802,
+      "sha256": "34e383b691eacdf3ec283a0dac39a3a606cde235aa37fe8ff4f975e94c14f0a1"
+    },
+    "bev.gif": {
+      "bytes": 2445073,
+      "sha256": "e7df02fa1e6dc101a608037efb35835c4d3a993ea4b36bcb38725796f03e39c9"
+    },
+    "bev.mp4": {
+      "bytes": 1183245,
+      "sha256": "84ab3ad442ae8bdde92c78709ccdd0b4ffe1504565f9cde28e5a0a2dbf3eb3b0"
+    },
+    "camera.gif": {
+      "bytes": 32054661,
+      "sha256": "5c2a2cee5e98547ecf5f8fd22cd9b845ef97dbfc0f9dcf9b2ea135d7a42b2811"
+    },
+    "camera.mp4": {
+      "bytes": 11711650,
+      "sha256": "b5b560d8e6198978529b30361a1668cb5070ca38119562530d5262ae9e045bd0"
+    },
+    "camera_and_bev.gif": {
+      "bytes": 34139989,
+      "sha256": "16b36f0704b5c0e5db13a2ea176d50d4fd53aba266706303218e2fbaf58563b7"
+    },
+    "camera_and_bev.mp4": {
+      "bytes": 17679524,
+      "sha256": "2301a819179536310fa0e4a876aef1ef1e6d57b9cf60bfd8d9226ae6f7b90942"
+    },
+    "camera_timeline.npz": {
+      "bytes": 779,
+      "sha256": "250d9861e1dbc4c6714cd6bec7acd3c1c034af1468182587c92a38bf2977a4c4"
+    },
+    "check.py": {
+      "bytes": 4000,
+      "sha256": "2aadb5c988d27911fbc7bad8642e39b79b17a33991af30696da7154c724e547b"
+    },
+    "original_camera_15fps.mp4": {
+      "bytes": 9466370,
+      "sha256": "0856665257bf7b19bb362086fd087d76658ca69fcf3af952382f6c86ed0d43bd"
+    },
+    "render.log": {
+      "bytes": 3363,
+      "sha256": "f013aed0ff5d48d324538ac93a321af6fd9af35d14142637314fa5dc03db7ba9"
+    },
+    "render_native.py": {
+      "bytes": 5391,
+      "sha256": "50fc1f1da6008732269b3fb80b40282473f267d3032e79de9ae37351a5f4b1b0"
+    },
+    "rendering.json": {
+      "bytes": 3185,
+      "sha256": "bfa5ba50b7bdd8ff22c6df278a71859f21441e64bbb2bbfcef91465011c34913"
+    },
+    "verification.json": {
+      "bytes": 962,
+      "sha256": "fb19c1fa68255af6c6d3fe2aa2d38438d27fd0f2c53cf8eb269a02bdf5cbb1a5"
+    }
+  }
+}

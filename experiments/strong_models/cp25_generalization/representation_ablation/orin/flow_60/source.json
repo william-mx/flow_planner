@@ -1,0 +1,8 @@
+{
+  "dimensions": 60,
+  "training_seed": 51,
+  "steps": 20,
+  "encoder_sha256": "d420b64d63e8881851c14ff780bcbfab28b4d18e56d50ff930db443295d34640",
+  "head_sha256": "2568f96b94ee4a5174af9836dc502a970ebb67646dbccf0cd707839eb694b94b",
+  "decoder_sha256": "38ec5798747cf6acf5c2d3024ae7242b2df6fd686a275e35e44f2e856e43373b"
+}

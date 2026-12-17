@@ -1,0 +1,18 @@
+{
+  "01_synthetic_multimodal_flow.ipynb": {
+    "passed": true,
+    "executed_code_cells": 11
+  },
+  "02_pilotnet_camera_trajectories.ipynb": {
+    "passed": true,
+    "executed_code_cells": 11
+  },
+  "trained_02_pilotnet_camera_trajectories.ipynb": {
+    "passed": true,
+    "executed_code_cells": 11
+  },
+  "trained_01_synthetic_multimodal_flow.ipynb": {
+    "passed": true,
+    "executed_code_cells": 11
+  }
+}

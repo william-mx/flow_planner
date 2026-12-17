@@ -1,0 +1,34 @@
+{
+  "recording": "bc_left_vol_I",
+  "split": "CP25 held-out test recording",
+  "native_planning_frames": [
+    129,
+    171,
+    204,
+    240,
+    279,
+    318,
+    360
+  ],
+  "native_start_frame": 129,
+  "native_end_frame": 401,
+  "segment_distances_m": [
+    1.9728309909895083,
+    1.9079909431253732,
+    1.9513030588881914,
+    2.0241726519303374,
+    2.0740342770584546,
+    1.9891324686226106,
+    2.023939639035543
+  ],
+  "horizon_m": 3.0,
+  "anchor_selection": "Same continuous clip as the earlier animation; retained images nearest each next 2 m, within 0.1 m. No model-error selection.",
+  "camera": "Actual recorded images, retimed by recorded arc to 1 m/s; paused during the slowed generation illustration.",
+  "display": "Map-centred, vehicle-aligned illustration. This corrects raw model predictions; it is not an accuracy demonstration or closed-loop drive.",
+  "map_direction": 1,
+  "map_pose_offset_max_m": 0.24751822963191025,
+  "map_progress_min_step_m": 0.026365592378372327,
+  "source_replay_sha256": "173a7d934f952dc38873c02d46e0bf831d57ec43f2b4b74fb47961bb7ce0694d",
+  "source_map_sha256": "e561f4ab22a90c14bb9a7c43401a559b8a906532de1f4c4c4a5e2e8d09298a82",
+  "reference_slide_sha256": "4d705290de1d9d715f1a55cc7c773e7946ae7e952752a81ea67557fb4c809cb1"
+}

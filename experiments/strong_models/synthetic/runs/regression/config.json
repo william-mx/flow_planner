@@ -1,0 +1,15 @@
+{
+  "name": "regression",
+  "method": "regression",
+  "seed": 51,
+  "iterations": 9000,
+  "dimensions": 8,
+  "hidden": [
+    128,
+    128,
+    128
+  ],
+  "validation_mean_ADE_m": 0.22018492221832275,
+  "seconds": 14.031600300921127,
+  "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+}

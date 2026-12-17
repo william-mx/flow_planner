@@ -1,0 +1,14 @@
+{
+  "frozen_cp26": {
+    "regression": "e09463e22f11d6fac02e7abc5d66db256f75233cfdaa392662904315a0df88a6",
+    "flow": "9514221d9d4447dff0d5c4e2de59a9d1c51ff001c19db7f080a771e2ee8ce8ab"
+  },
+  "continued_cp26": {
+    "regression": "313ad3d057b8d12cf8ab556058fc5fde45eb91c9d58d6517fbd303c1e8ee108e",
+    "flow": "3338df5f85aa6b2b5ae8502cd9bd47129ba82e6fa797ab2a07968086312c0191"
+  },
+  "mixed_cp26_cp25": {
+    "regression": "96d25f9deadd7bb3078c97cb9780fb779bdc93980f778bbd20a422e71ccfdc43",
+    "flow": "53ca24d85219cce18fc63a8baafd58349b3e06fad79fcf7ef5c1d93ad9149304"
+  }
+}

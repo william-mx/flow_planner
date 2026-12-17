@@ -1,0 +1,6 @@
+{
+  "camera_frames_source": "performance/orin_mxck0031/camera_frames.npz",
+  "camera_frames_sha256": "d264d1e78030b8a91e79780fdb0811be5ce4fc27960bdb69676eac2464241843",
+  "models": "training seed 51 for each representation",
+  "protocol": "Existing 25 W dynamic clocks; no competing inference containers or actuator processes; target-built FP16 engines, 100 warmups and 500 synchronous requests per mode"
+}

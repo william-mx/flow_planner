@@ -1,0 +1,163 @@
+{
+  "recordings": [
+    {
+      "recording": "bc_left_cp26_1",
+      "split": "train",
+      "accepted": 296,
+      "source_pose_rows": 918,
+      "pose_file": "/home/william/backups/ava-audit-20261214/vayro-all-bc-trajectory-v1/results/bc_left_cp26_1.npz",
+      "pose_sha256": "5b326c2b079f759cfc0cb75f3a9bd3b5a8847b7f17490729f6301329e28c2873",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp26/bc_left_cp26_1.mcap",
+      "bag_sha256": "565adb966387abbf01577444bc2bb75746d3732fb311063b1a4ba819352a34ec",
+      "max_receipt_join_error_ns": 112,
+      "max_acquisition_join_error_ns": 227
+    },
+    {
+      "recording": "bc_right_cp26_1",
+      "split": "train",
+      "accepted": 339,
+      "source_pose_rows": 1048,
+      "pose_file": "/home/william/backups/ava-audit-20261214/vayro-all-bc-trajectory-v1/results/bc_right_cp26_1.npz",
+      "pose_sha256": "591aa7106b36401686c214fe029f44a5930bc852ee07500ce8a383a7e285edc9",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp26/bc_right_cp26_1.mcap",
+      "bag_sha256": "578db99a2ffb97657936fd1ef1f6f64db5e1c81713e3bcf1822ef5546ae51cab",
+      "max_receipt_join_error_ns": 112,
+      "max_acquisition_join_error_ns": 235
+    },
+    {
+      "recording": "bc_left_cp26_5",
+      "split": "train",
+      "accepted": 306,
+      "source_pose_rows": 988,
+      "pose_file": "/home/william/backups/ava-audit-20261214/vayro-all-bc-trajectory-v1/results/bc_left_cp26_5.npz",
+      "pose_sha256": "8f1983a783ca63fb5f2a80acef4488fd44a18af7ef51aef36d63e82744f428bd",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp26/bc_left_cp26_5.mcap",
+      "bag_sha256": "c3016f14db0157611ce13992103832400c745a368f5e356cc65d3eb7017363ee",
+      "max_receipt_join_error_ns": 128,
+      "max_acquisition_join_error_ns": 235
+    },
+    {
+      "recording": "bc_right_cp26_5",
+      "split": "train",
+      "accepted": 355,
+      "source_pose_rows": 1106,
+      "pose_file": "/home/william/backups/ava-audit-20261214/vayro-all-bc-trajectory-v1/results/bc_right_cp26_5.npz",
+      "pose_sha256": "d0d6ccdbe545c40118643a1ca1bc7c14f0b13353c47afe96390677194ea5dd8d",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp26/bc_right_cp26_5.mcap",
+      "bag_sha256": "5256d961e133d1477357734c3e0e120206213fa847f164c772c47f2629784710",
+      "max_receipt_join_error_ns": 128,
+      "max_acquisition_join_error_ns": 230
+    },
+    {
+      "recording": "bc_left_cp26_2",
+      "split": "val",
+      "accepted": 236,
+      "source_pose_rows": 886,
+      "pose_file": "/home/william/backups/ava-audit-20261214/vayro-all-bc-trajectory-v1/results/bc_left_cp26_2.npz",
+      "pose_sha256": "c8e6354d20b87781bdcc10cb4585c2945fca6f6d15d95ca35a35720a3b9c8d82",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp26/bc_left_cp26_2.mcap",
+      "bag_sha256": "14cc32e0001d700b5c346a3954233668424a628a9957eab9e55492cf4fd0746b",
+      "max_receipt_join_error_ns": 125,
+      "max_acquisition_join_error_ns": 213
+    },
+    {
+      "recording": "bc_right_cp26_2",
+      "split": "val",
+      "accepted": 262,
+      "source_pose_rows": 891,
+      "pose_file": "/home/william/backups/ava-audit-20261214/vayro-all-bc-trajectory-v1/results/bc_right_cp26_2.npz",
+      "pose_sha256": "9e201d14f3034b9355a7880061d33fd35ea1238a62877a4f080e9d36bb38cef5",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp26/bc_right_cp26_2.mcap",
+      "bag_sha256": "20be521fad1d3216b5825e379bcb020579dc45a59ad2306f8e9f42ca1f2233f9",
+      "max_receipt_join_error_ns": 127,
+      "max_acquisition_join_error_ns": 231
+    },
+    {
+      "recording": "bc_left_cp26_3",
+      "split": "test",
+      "accepted": 239,
+      "source_pose_rows": 844,
+      "pose_file": "/home/william/backups/ava-audit-20261214/vayro-all-bc-trajectory-v1/results/bc_left_cp26_3.npz",
+      "pose_sha256": "fb4224fd9099780cf4db460ffdea235f3ed1ba892c41551dca8cec4586ff6ede",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp26/bc_left_cp26_3.mcap",
+      "bag_sha256": "306ff714cf9b23ed9b5535f070d8f851f05d788daee3a711bfa21298c395cb8f",
+      "max_receipt_join_error_ns": 128,
+      "max_acquisition_join_error_ns": 246
+    },
+    {
+      "recording": "bc_right_cp26_3",
+      "split": "test",
+      "accepted": 242,
+      "source_pose_rows": 822,
+      "pose_file": "/home/william/backups/ava-audit-20261214/vayro-all-bc-trajectory-v1/results/bc_right_cp26_3.npz",
+      "pose_sha256": "5ee08ba58ff80bc6ffd9a0074a400f2c13226896d78b3bbc2edf425fd86fc3d6",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp26/bc_right_cp26_3.mcap",
+      "bag_sha256": "17c83704c9f8bcc9d745d011601ca4efc1a172029b99d1954de558a25195ff10",
+      "max_receipt_join_error_ns": 128,
+      "max_acquisition_join_error_ns": 242
+    }
+  ],
+  "groups": {
+    "train": [
+      "bc_left_cp26_1",
+      "bc_right_cp26_1",
+      "bc_left_cp26_5",
+      "bc_right_cp26_5"
+    ],
+    "val": [
+      "bc_left_cp26_2",
+      "bc_right_cp26_2"
+    ],
+    "test": [
+      "bc_left_cp26_3",
+      "bc_right_cp26_3"
+    ]
+  },
+  "map_file": "/home/william/backups/ava-audit-20261214/vayro-all-bc-trajectory-v1/inputs/cp26-map.npz",
+  "map_sha256": "5c853275435a5ebb7a7cd2b9e0311a6e6a93d3bbc3f48661f9aee37b9f8942b0",
+  "map_route_rows": [
+    0,
+    2375
+  ],
+  "closed_loop_length_m": 23.977596833336822,
+  "distance_m": [
+    0.1,
+    0.2,
+    0.30000000000000004,
+    0.4,
+    0.5,
+    0.6000000000000001,
+    0.7000000000000001,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2000000000000002,
+    1.3,
+    1.4000000000000001,
+    1.5,
+    1.6,
+    1.7000000000000002,
+    1.8,
+    1.9000000000000001,
+    2.0,
+    2.1,
+    2.2,
+    2.3000000000000003,
+    2.4000000000000004,
+    2.5,
+    2.6,
+    2.7,
+    2.8000000000000003,
+    2.9000000000000004,
+    3.0
+  ],
+  "assumed_speed_m_s": 1.0,
+  "coordinates": "Approximate rear axle, x forward/y left. Nearest point on fixed closed outer centreline; preserve actual pose offset.",
+  "sampling": "0.1..3.0 metres measured along the map polyline, wrapping the established closed loop. Reverse arc direction when heading is opposite.",
+  "eligibility": "Experimental derivative only. Existing coarse_position_supported screen, center distance <0.30 m, absolute heading cosine >0.90, native frame%3==0. Original global_training_candidate is unchanged and remains false.",
+  "navigation": "No synchronized navigation command found in these CP26 sources; omitted. Recording name and target geometry are NEVER model inputs.",
+  "limitations": "Offline pseudo-labels with unverified absolute pose/map/calibration accuracy. Recording split prevents frame leakage, but the same physical layout is shared across splits. Not generalization to an unseen map. No metric obstacle truth.",
+  "image_preprocessing": "RGB native640x360 -> crop x0:640,y160:270 -> grayscale -> bilinear200x66 -> /255. No augmentation in this initial matched pilot.",
+  "note": "Historical matched-phase specification. Five training recordings and two additional drives were later added; see extended_manifest.json and rectification.json. Additional drives were inspected before camera-alignment correction, so they are now revisited diagnostics, not untouched confirmation."
+}

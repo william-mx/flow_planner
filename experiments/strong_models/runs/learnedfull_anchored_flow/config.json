@@ -1,0 +1,15 @@
+{
+  "name": "learnedfull_anchored_flow",
+  "method": "anchored_flow",
+  "seed": 51,
+  "iterations": 18000,
+  "dimensions": 8,
+  "hidden": [
+    128,
+    128,
+    128
+  ],
+  "validation_mean_ADE_m": 0.14383915066719055,
+  "seconds": 14.71646983618848,
+  "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+}

@@ -1,0 +1,393 @@
+{
+  "schema": 1,
+  "local_roots": [
+    "/home/william/PhDWorkspace/DriverGaze360-X/generative_trajectory_planning",
+    "/home/william/data/flow_planner"
+  ],
+  "artifacts": [
+    {
+      "path": "experiments/datasets/real.npz",
+      "source": "workstation",
+      "source_path": "datasets/real.npz",
+      "bytes": 303836566,
+      "sha256": "df5717aa7c12490fc7021055a72ae75ba445d11388db522b96ef4573cee47649",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/datasets/synthetic.npz",
+      "source": "workstation",
+      "source_path": "datasets/synthetic.npz",
+      "bytes": 747487,
+      "sha256": "2ea3e00de6c904114d3457dab50b9250034c64feff31e3c33c1f5b5f7e0590a6",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/generative_trajectory_planning_teaching.zip",
+      "source": "workstation",
+      "source_path": "generative_trajectory_planning_teaching.zip",
+      "bytes": 363930259,
+      "sha256": "45fa60ef5f8f1cdb618308e86f1241cce26b7f4b97159c050ab34394d6cebc2c",
+      "reason": "Packaged dataset/notebook archive; unpacked code and results published separately"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/animations/flow_drive/replay.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/animations/flow_drive/replay.npz",
+      "bytes": 104670455,
+      "sha256": "173a7d934f952dc38873c02d46e0bf831d57ec43f2b4b74fb47961bb7ce0694d",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/animations/slide_2m/planning_images.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/animations/slide_2m/planning_images.npz",
+      "bytes": 58366,
+      "sha256": "b766ab5cd0101dc4f344cbe54b5d60de75303252a850cea7c98cb31cd0c26ff6",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/animations/slide_2m/replay.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/animations/slide_2m/replay.npz",
+      "bytes": 96026235,
+      "sha256": "6e74b2741183928c099771256fc5d9d5dca15fb0fb741cd63ac0a568bf00fdad",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/continued_cp26/features_learnedcrop.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/continued_cp26/features_learnedcrop.npz",
+      "bytes": 1511123,
+      "sha256": "40060ef009adcd855f32ad9ab03b9f59590c5535087f7a0aaf7d5f89de4166da",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/cp25.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/cp25.npz",
+      "bytes": 353794705,
+      "sha256": "4d1bc0a2e07edbc2fa9722d151b3a0cd859498526117c25702531e6b2a6a5a57",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/exclusions/bc_acc_left.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/exclusions/bc_acc_left.npz",
+      "bytes": 3938,
+      "sha256": "d898d74cdd5b57120c896013e8ef44d892a055847065f748d7c26dc977e7ce8c",
+      "reason": "Per-frame dataset eligibility arrays"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/exclusions/bc_acc_left_lidar.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/exclusions/bc_acc_left_lidar.npz",
+      "bytes": 4461,
+      "sha256": "a044824de6cac69a6cea52346caa56e60ed5ea9d2277110401e1abd0ba708c21",
+      "reason": "Per-frame dataset eligibility arrays"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/exclusions/bc_acc_right.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/exclusions/bc_acc_right.npz",
+      "bytes": 4626,
+      "sha256": "2a145bd577fe998b66c93b90a452c96664affac1ac2ba962b6ab1a7f51aa9315",
+      "reason": "Per-frame dataset eligibility arrays"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/exclusions/bc_acc_right_lidar.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/exclusions/bc_acc_right_lidar.npz",
+      "bytes": 3470,
+      "sha256": "d4b757a8e7dcb0c9db782f0fa57bc5c880443c48bfce3ddd26a732f50efda328",
+      "reason": "Per-frame dataset eligibility arrays"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/exclusions/bc_fork.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/exclusions/bc_fork.npz",
+      "bytes": 6901,
+      "sha256": "f3a40a371dbe9f113807944e458fc1f42401737f16c28c227d95084bedeb182a",
+      "reason": "Per-frame dataset eligibility arrays"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/exclusions/bc_left_III_test.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/exclusions/bc_left_III_test.npz",
+      "bytes": 2663,
+      "sha256": "e434af7733783b950d50073ce55564d7a1b5ed4d00e9dfecd2c7fc8fe5635d7b",
+      "reason": "Per-frame dataset eligibility arrays"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/exclusions/bc_left_vol_I.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/exclusions/bc_left_vol_I.npz",
+      "bytes": 4114,
+      "sha256": "81b75501311ef5bd2b0bbed5156c000823b33d12f2a457026e0caa58fcc162cd",
+      "reason": "Per-frame dataset eligibility arrays"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/exclusions/bc_left_vol_II.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/exclusions/bc_left_vol_II.npz",
+      "bytes": 3185,
+      "sha256": "846894122adf459475146fd1064dfa3c54964cc1dc29aa9d2181d369f7f95ddb",
+      "reason": "Per-frame dataset eligibility arrays"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/exclusions/bc_left_vol_III.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/exclusions/bc_left_vol_III.npz",
+      "bytes": 3684,
+      "sha256": "efa9abea7dbb8aefeb343b82662e84c0fe839e434459c01b04d1e124a857fd97",
+      "reason": "Per-frame dataset eligibility arrays"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/exclusions/bc_left_vol_IV.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/exclusions/bc_left_vol_IV.npz",
+      "bytes": 3557,
+      "sha256": "917b7db2e97a3c777fc07bf55bfa15cb8d50d254456806e2e1b4763587bcccf8",
+      "reason": "Per-frame dataset eligibility arrays"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/exclusions/bc_noise_injection.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/exclusions/bc_noise_injection.npz",
+      "bytes": 5562,
+      "sha256": "5a1852ccb04ad75e05ffe37af0dce37b1bdb0c368d0701120d5cf24c6bc7007a",
+      "reason": "Per-frame dataset eligibility arrays"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/exclusions/bc_noise_injection_vol_II.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/exclusions/bc_noise_injection_vol_II.npz",
+      "bytes": 8103,
+      "sha256": "83ee50e439f96ed174f5588b1e3367a55a97f11a7c5f7212f0f956fe8d273062",
+      "reason": "Per-frame dataset eligibility arrays"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/exclusions/bc_right_vol_I.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/exclusions/bc_right_vol_I.npz",
+      "bytes": 4206,
+      "sha256": "0270632a27ee21352a7aa0018300ee45566777f38903728d353cb0efab8c2da3",
+      "reason": "Per-frame dataset eligibility arrays"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/exclusions/bc_right_vol_II.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/exclusions/bc_right_vol_II.npz",
+      "bytes": 3467,
+      "sha256": "59e597ed54ebc05f1d87b6f3a0bd4dcd82956fced589204650bf8c8105f4bf9b",
+      "reason": "Per-frame dataset eligibility arrays"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/exclusions/bc_right_vol_III.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/exclusions/bc_right_vol_III.npz",
+      "bytes": 4509,
+      "sha256": "f1a8a576212ebeee916c293fe4007237d8f82684e08444bfc841208fc1d72193",
+      "reason": "Per-frame dataset eligibility arrays"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/exclusions/bc_right_vol_IV.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/exclusions/bc_right_vol_IV.npz",
+      "bytes": 3202,
+      "sha256": "a6d6e4921cabb611b4c556cf96544e0ff5dccea2d40943c9fd778f63229dc661",
+      "reason": "Per-frame dataset eligibility arrays"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/mixed_cp26_cp25/features_learnedcrop.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/mixed_cp26_cp25/features_learnedcrop.npz",
+      "bytes": 1509162,
+      "sha256": "b359d21943ee5aa38c2092116502f0554acf597d00cbdbaeab034ff4d4280710",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/performance/orin_mxck0031/camera_frames.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/performance/orin_mxck0031/camera_frames.npz",
+      "bytes": 23037196,
+      "sha256": "d264d1e78030b8a91e79780fdb0811be5ce4fc27960bdb69676eac2464241843",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/performance/orin_mxck0031/reference.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/performance/orin_mxck0031/reference.npz",
+      "bytes": 3460558,
+      "sha256": "c0cc5566b715262aa97112ce3cc39bb66d400d4324d76657ef19cdb0f7d3c54c",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/representation_ablation/orin/flow_16/reference.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/representation_ablation/orin/flow_16/reference.npz",
+      "bytes": 3399412,
+      "sha256": "cd1200e029aafb66ffc403c776a6656c40613c066793758cf39d8d5c4882c390",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/representation_ablation/orin/flow_4/reference.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/representation_ablation/orin/flow_4/reference.npz",
+      "bytes": 3396340,
+      "sha256": "7643491fbbcfdc4d470549c7ec8851408487156b5f1a17abe91374170cbd9e71",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/representation_ablation/orin/flow_60/reference.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/representation_ablation/orin/flow_60/reference.npz",
+      "bytes": 3410676,
+      "sha256": "a37ee03ed2445518ff95c88ddebce45b70f578b55a4f01b6d0f57a5ecc62d0f4",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/cp25_generalization/representation_ablation/orin/flow_8/reference.npz",
+      "source": "workstation",
+      "source_path": "strong_models/cp25_generalization/representation_ablation/orin/flow_8/reference.npz",
+      "bytes": 3397364,
+      "sha256": "72bbcd3cd2b1979a7c528c326f1126388f56db08569d9b13b24969b400825355",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/expanded/features_learnedcrop.npz",
+      "source": "workstation",
+      "source_path": "strong_models/expanded/features_learnedcrop.npz",
+      "bytes": 882811,
+      "sha256": "f68505e5a4035cb42931b07f2644a719ecc247d63e98851e35576b62295c4eae",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/extended.npz",
+      "source": "workstation",
+      "source_path": "strong_models/extended.npz",
+      "bytes": 495820651,
+      "sha256": "1f206cccd4a178d12d9db037354b3f8b42dadd325b0474d30fd5d9b2a91899ef",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/features_efficientfull.npz",
+      "source": "workstation",
+      "source_path": "strong_models/features_efficientfull.npz",
+      "bytes": 64831331,
+      "sha256": "4e0d31548b1bc468667c6a117b9fc212cbff1236151205958b46410f84f84745",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/features_efficientnet.npz",
+      "source": "workstation",
+      "source_path": "strong_models/features_efficientnet.npz",
+      "bytes": 32408420,
+      "sha256": "7641412b0b6136171ca692820441f1bc03d7b61991c307ff3552cf625b8f338a",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/features_learnedcrop.npz",
+      "source": "workstation",
+      "source_path": "strong_models/features_learnedcrop.npz",
+      "bytes": 540923,
+      "sha256": "6c16a0cee2c1968085a6831e6ac91d80dfe39fd2503e1900681e5badddd67064",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/features_learnedfull.npz",
+      "source": "workstation",
+      "source_path": "strong_models/features_learnedfull.npz",
+      "bytes": 541000,
+      "sha256": "2c1e1d8bd3403672fb2fc3f1f874f731dbd9acd283531dd4ed4e9a7f7eb05990",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/features_mobilefull.npz",
+      "source": "workstation",
+      "source_path": "strong_models/features_mobilefull.npz",
+      "bytes": 22927975,
+      "sha256": "1324c91140ce8f0c9f79ad1d9e649c36b8cd51fdb517454a385988b970b5f725",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/features_mobilenet.npz",
+      "source": "workstation",
+      "source_path": "strong_models/features_mobilenet.npz",
+      "bytes": 12125309,
+      "sha256": "0963ae43ef1eb735f8c8ac8eb2ba0e9c32bd32843fae96748803fd065b767028",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/features_pilot10.npz",
+      "source": "workstation",
+      "source_path": "strong_models/features_pilot10.npz",
+      "bytes": 76803,
+      "sha256": "3968313e81fc5a30d6c5e350df83ef1257c63a8ee71ab342b26293913cc48499",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/features_pilot100.npz",
+      "source": "workstation",
+      "source_path": "strong_models/features_pilot100.npz",
+      "bytes": 254840,
+      "sha256": "bdb85d847fb787bfa918eb3762e6c2ed5a4f05aff0ad4e142400cc43b7899b5c",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/rectified/features_learnedcrop.npz",
+      "source": "workstation",
+      "source_path": "strong_models/rectified/features_learnedcrop.npz",
+      "bytes": 882360,
+      "sha256": "bd82be5a50a9a9cc436a54e5ecf7e7b39baab3012fd489dfc3ed9be57fb7122b",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/rectified_repeat/features_learnedcrop.npz",
+      "source": "workstation",
+      "source_path": "strong_models/rectified_repeat/features_learnedcrop.npz",
+      "bytes": 882203,
+      "sha256": "de35dcf282ea9f88253042f73aeaea4dee9da3820dfc7488a4f486b32a42004b",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/rectified_seed73/features_learnedcrop.npz",
+      "source": "workstation",
+      "source_path": "strong_models/rectified_seed73/features_learnedcrop.npz",
+      "bytes": 882689,
+      "sha256": "242bab27896cce66a9adee4a366dc8d3221d71df7faaf525fc3033ce3b7fb637",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/structured_trajectory_teaching.zip",
+      "source": "workstation",
+      "source_path": "strong_models/structured_trajectory_teaching.zip",
+      "bytes": 41532401,
+      "sha256": "9ca218e95d108089c374a82cd79c257573d0b8537d4e83e3d7a8058a4a4cbf4c",
+      "reason": "Packaged dataset/notebook archive; unpacked code and results published separately"
+    },
+    {
+      "path": "experiments/strong_models/student_demo/data.npz",
+      "source": "workstation",
+      "source_path": "strong_models/student_demo/data.npz",
+      "bytes": 29697318,
+      "sha256": "286ddc67c07fb8f74b4f777f8efb77fd90f6c5a140a1d69105f39d8aa2efd6b1",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/student_demo/synthetic_data.npz",
+      "source": "workstation",
+      "source_path": "strong_models/student_demo/synthetic_data.npz",
+      "bytes": 747487,
+      "sha256": "2ea3e00de6c904114d3457dab50b9250034c64feff31e3c33c1f5b5f7e0590a6",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    },
+    {
+      "path": "experiments/strong_models/rectified.npz",
+      "source": "autoware",
+      "source_path": "strong_models/rectified.npz",
+      "bytes": 493427811,
+      "sha256": "f89fcd888dd006315da3326cb375fe435bb2baf906e7abce9d869691264aa51b",
+      "reason": "Dataset, camera frames or per-example feature cache"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "recording": "bc_acc_left_lidar",
+    "frame": 582,
+    "row": 531,
+    "selection": "Middle eligible frame of each fixed training recording; no model-error selection."
+  },
+  {
+    "recording": "bc_left_vol_II",
+    "frame": 366,
+    "row": 901,
+    "selection": "Middle eligible frame of each fixed training recording; no model-error selection."
+  },
+  {
+    "recording": "bc_acc_right",
+    "frame": 417,
+    "row": 318,
+    "selection": "Middle eligible frame of each fixed training recording; no model-error selection."
+  },
+  {
+    "recording": "bc_fork",
+    "frame": 972,
+    "row": 772,
+    "selection": "Middle eligible frame of each fixed training recording; no model-error selection."
+  }
+]

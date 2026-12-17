@@ -1,0 +1,161 @@
+{
+  "regression": {
+    "mean_ADE_m": 0.22871187329292297,
+    "minADE_K_m": 0.22871187329292297,
+    "mean_FDE_m": 0.0320231057703495,
+    "acceleration_RMS_m_s2": 0.592799723148346,
+    "spacing_MAE_m": 0.010794097557663918,
+    "diversity_m": 0.0,
+    "collision_rate": 1.0,
+    "left_fraction": 0.71,
+    "both_safe_modes_covered_K": 0.0,
+    "latency_one_sample": {
+      "median_ms": 0.14763895887881517,
+      "p95_ms": 0.1745778368785977,
+      "samples": 1,
+      "iterations": 100,
+      "ten_Hz_compute_budget": true
+    },
+    "K": 1
+  },
+  "flow_1_steps": {
+    "mean_ADE_m": 0.22867892682552338,
+    "minADE_K_m": 0.15908609330654144,
+    "mean_FDE_m": 0.12196490913629532,
+    "acceleration_RMS_m_s2": 36.537410736083984,
+    "spacing_MAE_m": 0.11525170505046844,
+    "diversity_m": 0.21930399537086487,
+    "collision_rate": 0.991875,
+    "left_fraction": 0.48296875,
+    "both_safe_modes_covered_K": 0.0,
+    "latency_one_sample": {
+      "median_ms": 0.16770604997873306,
+      "p95_ms": 0.3437800449319183,
+      "samples": 1,
+      "iterations": 100,
+      "ten_Hz_compute_budget": true
+    },
+    "latency_32_samples": {
+      "median_ms": 0.16799906734377146,
+      "p95_ms": 0.21700196666643023,
+      "samples": 32,
+      "iterations": 100,
+      "ten_Hz_compute_budget": true
+    },
+    "K": 32
+  },
+  "flow_2_steps": {
+    "mean_ADE_m": 0.08398027718067169,
+    "minADE_K_m": 0.03645333647727966,
+    "mean_FDE_m": 0.0400361493229866,
+    "acceleration_RMS_m_s2": 11.637635231018066,
+    "spacing_MAE_m": 0.03488931432366371,
+    "diversity_m": 0.238520085811615,
+    "collision_rate": 0.22359375,
+    "left_fraction": 0.44921875,
+    "both_safe_modes_covered_K": 1.0,
+    "latency_one_sample": {
+      "median_ms": 0.19864109344780445,
+      "p95_ms": 0.22759834537282586,
+      "samples": 1,
+      "iterations": 100,
+      "ten_Hz_compute_budget": true
+    },
+    "latency_32_samples": {
+      "median_ms": 0.2176525304093957,
+      "p95_ms": 0.2765598241239786,
+      "samples": 32,
+      "iterations": 100,
+      "ten_Hz_compute_budget": true
+    },
+    "K": 32
+  },
+  "flow_5_steps": {
+    "mean_ADE_m": 0.05014710873365402,
+    "minADE_K_m": 0.019840911030769348,
+    "mean_FDE_m": 0.028992317616939545,
+    "acceleration_RMS_m_s2": 5.987150192260742,
+    "spacing_MAE_m": 0.018763860687613487,
+    "diversity_m": 0.24340596795082092,
+    "collision_rate": 0.02875,
+    "left_fraction": 0.4959375,
+    "both_safe_modes_covered_K": 1.0,
+    "latency_one_sample": {
+      "median_ms": 0.3226575208827853,
+      "p95_ms": 0.3871779306791722,
+      "samples": 1,
+      "iterations": 100,
+      "ten_Hz_compute_budget": true
+    },
+    "latency_32_samples": {
+      "median_ms": 0.3560206387192011,
+      "p95_ms": 0.4460723139345646,
+      "samples": 32,
+      "iterations": 100,
+      "ten_Hz_compute_budget": true
+    },
+    "K": 32
+  },
+  "flow_10_steps": {
+    "mean_ADE_m": 0.043606530874967575,
+    "minADE_K_m": 0.015139955095946789,
+    "mean_FDE_m": 0.02227640710771084,
+    "acceleration_RMS_m_s2": 3.976731061935425,
+    "spacing_MAE_m": 0.012326275929808617,
+    "diversity_m": 0.24180547893047333,
+    "collision_rate": 0.00890625,
+    "left_fraction": 0.50984375,
+    "both_safe_modes_covered_K": 1.0,
+    "latency_one_sample": {
+      "median_ms": 0.6252884631976485,
+      "p95_ms": 0.9103786782361566,
+      "samples": 1,
+      "iterations": 100,
+      "ten_Hz_compute_budget": true
+    },
+    "latency_32_samples": {
+      "median_ms": 0.8717118762433529,
+      "p95_ms": 1.6729934606701133,
+      "samples": 32,
+      "iterations": 100,
+      "ten_Hz_compute_budget": true
+    },
+    "K": 32
+  },
+  "flow_20_steps": {
+    "mean_ADE_m": 0.0464964434504509,
+    "minADE_K_m": 0.020337941125035286,
+    "mean_FDE_m": 0.024570439010858536,
+    "acceleration_RMS_m_s2": 5.715154647827148,
+    "spacing_MAE_m": 0.01806977018713951,
+    "diversity_m": 0.248213991522789,
+    "collision_rate": 0.0046875,
+    "left_fraction": 0.51796875,
+    "both_safe_modes_covered_K": 1.0,
+    "latency_one_sample": {
+      "median_ms": 1.4375760219991207,
+      "p95_ms": 2.1450887084938586,
+      "samples": 1,
+      "iterations": 100,
+      "ten_Hz_compute_budget": true
+    },
+    "latency_32_samples": {
+      "median_ms": 1.2052016099914908,
+      "p95_ms": 1.9132846966385813,
+      "samples": 32,
+      "iterations": 100,
+      "ten_Hz_compute_budget": true
+    },
+    "K": 32
+  },
+  "evaluation": {
+    "scenes": 200,
+    "seed": 2026,
+    "samples_per_flow_scene": 32,
+    "raw_paths": true,
+    "smoothing": "None",
+    "latency": "RTX 4090, batch-one observation, warmed tf.function, RNG and encoder included, .numpy synchronization; excludes camera I/O, decode, resize and control.",
+    "real_error_interpretation": "Distance to the single map-centreline pseudo-label, not evidence that other trajectories are invalid.",
+    "synthetic_collision": "Continuous line-segment intersection with obstacle disc inflated by 0.10 m toy vehicle radius."
+  }
+}

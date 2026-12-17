@@ -1,0 +1,61 @@
+{
+  "steps": 20,
+  "samples": 1,
+  "precision": "fp16",
+  "repeat": "main",
+  "dimensions": 4,
+  "tensorrt": "10.16.2.10",
+  "cuda_runtime": 13020,
+  "preprocessing_check": {
+    "max_platform_pixel_difference": 0.9999999403953552,
+    "max_crop_pixel_difference": 1.0000017881393433,
+    "crop_changed_pixels": 12
+  },
+  "onnx_sha256": "c42a50052d343397f61e0e01faa42acb2f3b5e667118ec06d7b96d915dce3d9b",
+  "engine_sha256": "a7f02b7caf1d46267300340bfbc42eb7906003a957ec5a9cfadcb5cc71491870",
+  "parity": {
+    "mean_waypoint_difference_m": 0.0005550181958824396,
+    "max_waypoint_difference_m": 0.003885233076289296,
+    "images": 64
+  },
+  "ordinary": {
+    "median_ms": 0.8488490000218007,
+    "p95_ms": 0.9063085996103837,
+    "p99_ms": 1.0073308401615577,
+    "max_ms": 1.0325839998586162,
+    "n": 500,
+    "under_100ms_fraction": 1.0
+  },
+  "cuda_graph": {
+    "median_ms": 0.5725500002426998,
+    "p95_ms": 0.5898165998132754,
+    "p99_ms": 0.610693430135143,
+    "max_ms": 0.6205680001585279,
+    "n": 500,
+    "under_100ms_fraction": 1.0
+  },
+  "camera_pipeline": {
+    "median_ms": 10.794161499688926,
+    "p95_ms": 10.939515149993895,
+    "p99_ms": 11.108010159769037,
+    "max_ms": 13.2637770002475,
+    "n": 500,
+    "under_100ms_fraction": 1.0
+  },
+  "camera_crop_only": {
+    "median_ms": 7.093746999998984,
+    "p95_ms": 7.597927749975493,
+    "p99_ms": 8.072526130190454,
+    "max_ms": 9.651028999996925,
+    "n": 500,
+    "under_100ms_fraction": 1.0
+  },
+  "gpu_compute_only": {
+    "median_ms": 0.3651520013809204,
+    "p95_ms": 0.3670096009969711,
+    "p99_ms": 0.37082367241382597,
+    "max_ms": 0.37968000769615173,
+    "n": 500
+  },
+  "protocol": "100 warmups per mode; synchronous single request; fresh CPU noise per request; camera pipeline includes original PIL/OpenCV preprocessing of cached 640x360 RGB, CPU/GPU transfers, encoder, Euler integration, PCA decode and CPU output. Camera capture/decode, ROS, control and visualization excluded. Default 25W clocks, no other inference workloads."
+}

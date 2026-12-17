@@ -1,0 +1,15 @@
+{
+  "name": "learnedcrop_mixture",
+  "method": "mixture",
+  "seed": 51,
+  "iterations": 20000,
+  "dimensions": 8,
+  "hidden": [
+    128,
+    128,
+    128
+  ],
+  "validation_mean_ADE_m": 0.11405621469020844,
+  "seconds": 17.88630737294443,
+  "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+}

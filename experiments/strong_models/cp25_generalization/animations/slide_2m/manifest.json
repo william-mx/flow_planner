@@ -1,0 +1,203 @@
+{
+  "scope": "Idealised slide illustration; no ground-truth curve, approximately 2 m replanning; raw flow states preserved separately.",
+  "created_utc": "2026-12-16T08:53:19.714879+00:00",
+  "parent_manifest_sha256": "b95d1244445cf077cd85095de4a8cb0444c4c20e1bea9587adaffcb45b4e6d90",
+  "selected_model": {
+    "head_sha256": "53ca24d85219cce18fc63a8baafd58349b3e06fad79fcf7ef5c1d93ad9149304",
+    "encoder_sha256": "d420b64d63e8881851c14ff780bcbfab28b4d18e56d50ff930db443295d34640",
+    "basis_sha256": "71ea0658c1e3aff88e877abca4567a3f3cbf8b6af8c34f0c132ac38b3bb324fc",
+    "generator": "Conditional velocity flow matching,20 explicit Euler steps,8D PCA coefficients ->30 waypoints.",
+    "seed": 2026,
+    "samples_per_view": 6,
+    "highlighted_sample": 0,
+    "endpoint_matches_ordinary_inference": true,
+    "network_inputs": "Calibrated grayscale camera image,Gaussian coefficient noise,flow time. No target,pose or map inputs.",
+    "display": "These are untouched model states. The slide renderer separately applies the requested map-centred, vehicle-aligned illustration correction.",
+    "model_weights_fixed": true,
+    "training_performed": false
+  },
+  "verification": {
+    "all_mp4_frames_decoded": {
+      "camera_and_bev": 1121,
+      "camera": 1121,
+      "bev": 1121
+    },
+    "duration_seconds": 37.36666666666667,
+    "all_gifs_full_length_and_looping": {
+      "camera_and_bev": {
+        "frames": 448,
+        "seconds": 37.32999999999977,
+        "size": [
+          972,
+          360
+        ]
+      },
+      "camera": {
+        "frames": 448,
+        "seconds": 37.32999999999977,
+        "size": [
+          640,
+          360
+        ]
+      },
+      "bev": {
+        "frames": 448,
+        "seconds": 37.32999999999977,
+        "size": [
+          320,
+          360
+        ]
+      }
+    },
+    "raw_model_endpoint_matches_ordinary_inference": true,
+    "planning_distances_m": [
+      1.9728309909895083,
+      1.9079909431253732,
+      1.9513030588881914,
+      2.0241726519303374,
+      2.0740342770584546,
+      1.9891324686226106,
+      2.023939639035543
+    ],
+    "exact_vehicle_origin_and_initial_forward_tangent": true,
+    "conservative_bonnet_region_contains_no_trajectory_pixels": true,
+    "idealised_center_error_after_135cm_m": 9.155133597044475e-16,
+    "paused_camera_mean_absolute_pixel_changes": [
+      0.013017543859649122,
+      0.558046783625731,
+      0.04041520467836257,
+      0.6297017543859649,
+      0.14695906432748537,
+      0.024555555555555556,
+      0.7563099415204678
+    ],
+    "driving_camera_pixel_changes": [
+      92.40427485380117,
+      82.29801169590644,
+      76.81135087719298,
+      84.38336842105264,
+      71.02071929824561,
+      94.38619298245614,
+      83.45877192982456
+    ],
+    "replan_camera_boundary_pixel_changes": [
+      0.00010526315789473685,
+      0.019994152046783627,
+      0.015596491228070176,
+      0.0,
+      0.0024970760233918128,
+      0.00019298245614035088
+    ],
+    "frozen_parent_files_unchanged": {
+      "CP25 experiment": 63,
+      "previous animation": 16
+    },
+    "note": "Centring verification concerns the deliberately corrected illustration, not raw model accuracy."
+  },
+  "files": {
+    "README.md": {
+      "bytes": 4331,
+      "sha256": "a0f5e1f3e11ab34b1dfd9b6a685b1bb7f6cc2463bd7cee946b375bd6ddadbbc4"
+    },
+    "bev.gif": {
+      "bytes": 1965934,
+      "sha256": "fdfdb305f2ca0f379b366d88802374f977d1f63f52b047ae645bed3cb6527f8a"
+    },
+    "bev.mp4": {
+      "bytes": 1162609,
+      "sha256": "51a84f6f6e3795f3e60f8d497a42391fe3193c4778808e969bdcd1af970d98ed"
+    },
+    "bev_poster.png": {
+      "bytes": 13074,
+      "sha256": "8ffdd7f872d27bc5596ff47811ff66243a4e1fd718d99dd81b6d24e673e3fbb4"
+    },
+    "camera.gif": {
+      "bytes": 20445748,
+      "sha256": "964fe2a0648469a664cf9db3af4877a30da9a1c804728e6205341a2bb971085f"
+    },
+    "camera.mp4": {
+      "bytes": 10477365,
+      "sha256": "38a84276ceed99faa18fc1c8790cc381c65406606374100036bb55cce3b29a9a"
+    },
+    "camera_and_bev.gif": {
+      "bytes": 21851329,
+      "sha256": "7092934d6aea8529ed17ee5862e3fe5cc2b9f3cf7c20807ee4b1b38b1415eac8"
+    },
+    "camera_and_bev.mp4": {
+      "bytes": 16146950,
+      "sha256": "d0d37a6028c5df0dfd3961afe45f3409bd3ba1c1d776e76d126a43ee918b49e4"
+    },
+    "camera_poster.png": {
+      "bytes": 760594,
+      "sha256": "12bfa061b9da993dbf6dd9729b3afb29034b19e0fa13be7ed75ad7b2522ecbf1"
+    },
+    "check.py": {
+      "bytes": 6457,
+      "sha256": "c9d06114984f4ad43079bd76194488763623b7d4788577d69d9a41b7b1cf4c79"
+    },
+    "convergence.png": {
+      "bytes": 1034309,
+      "sha256": "21b1b586bd0c17cc5cd8f93578235f6eee7be21d709bbd89759f508e0a1c863c"
+    },
+    "flow_states.npz": {
+      "bytes": 222877,
+      "sha256": "241d49cc0f8e03f0d0ed605d0f3ba6873c867e59058b0cf2f2bf862b4ce22e44"
+    },
+    "motion_contact_sheet.png": {
+      "bytes": 1235446,
+      "sha256": "401fdac10030360a8c31750ed83895a10376694ba983c7a61e1d7e232dc94a3d"
+    },
+    "planning_images.npz": {
+      "bytes": 58366,
+      "sha256": "b766ab5cd0101dc4f344cbe54b5d60de75303252a850cea7c98cb31cd0c26ff6"
+    },
+    "poster.png": {
+      "bytes": 795635,
+      "sha256": "ccd64fa65f50fa46207954ff530ae8c8ca19dd1fb240beb7da811c54425b4d10"
+    },
+    "prepare.py": {
+      "bytes": 4364,
+      "sha256": "dac5762a6fe0215a016607edbe7978d4fd4f0918ba2ed651e8b808793cfbc829"
+    },
+    "presentation_states.npz": {
+      "bytes": 1759412,
+      "sha256": "305eae6adcaf21ac01cb648e0669acac16288998afec9fac86d8b6a7fb97b824"
+    },
+    "render.log": {
+      "bytes": 2561,
+      "sha256": "4d20c029975f3ef1f403c059a1cdb8789f4933108830d7ecca819e79c817b43d"
+    },
+    "render.py": {
+      "bytes": 12222,
+      "sha256": "350f39e514d4343dd701d4467b2d318196a81aabf0713fe87c1270b2c017fcf0"
+    },
+    "rendering.json": {
+      "bytes": 2384,
+      "sha256": "867edc62918eb1e4a163960cc46b1451783596519d31e21d8f1fd0f0561bfa45"
+    },
+    "replay.json": {
+      "bytes": 1278,
+      "sha256": "c3f25582d8775cd9766d70f0818b4dd3ce0f13b4dcfe1369a9c80e4e5f9cc103"
+    },
+    "replay.npz": {
+      "bytes": 96026235,
+      "sha256": "6e74b2741183928c099771256fc5d9d5dca15fb0fb741cd63ac0a568bf00fdad"
+    },
+    "road_positions.png": {
+      "bytes": 2053000,
+      "sha256": "e4761ebdfbd9cb02632559c74fa547653a9ac1df7c6f6fb2b32cbb283ad38b86"
+    },
+    "sample.py": {
+      "bytes": 3141,
+      "sha256": "602a661227b9458fa77d1b6dfb41110bc44e85d6c406acf69fb8c045e5c25ef2"
+    },
+    "sampling.json": {
+      "bytes": 832,
+      "sha256": "488caefe82351b318f58fa6cb6e24522332b54b0a71f74384ecb58c033fb23bb"
+    },
+    "verification.json": {
+      "bytes": 1853,
+      "sha256": "87be018e23d33de3f2fb1fabbc1291e64bfad2a792627611329f54f440642bbd"
+    }
+  }
+}

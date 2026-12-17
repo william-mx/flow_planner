@@ -1,0 +1,15 @@
+{
+  "name": "efficientfull_flow",
+  "method": "flow",
+  "seed": 51,
+  "iterations": 16000,
+  "dimensions": 8,
+  "hidden": [
+    128,
+    128,
+    128
+  ],
+  "validation_mean_ADE_m": 0.1876518279314041,
+  "seconds": 26.070609668968245,
+  "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+}

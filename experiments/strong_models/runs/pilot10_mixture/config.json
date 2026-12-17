@@ -1,0 +1,15 @@
+{
+  "name": "pilot10_mixture",
+  "method": "mixture",
+  "seed": 51,
+  "iterations": 11000,
+  "dimensions": 8,
+  "hidden": [
+    128,
+    128,
+    128
+  ],
+  "validation_mean_ADE_m": 0.19496624171733856,
+  "seconds": 10.011348384898156,
+  "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+}

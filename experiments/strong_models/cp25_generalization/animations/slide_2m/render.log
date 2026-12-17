@@ -1,0 +1,95 @@
+Rendered 1/7: 155 frames
+Rendered 2/7: 308 frames
+Rendered 3/7: 463 frames
+Rendered 4/7: 620 frames
+Rendered 5/7: 778 frames
+Rendered 6/7: 934 frames
+Rendered 7/7: 1091 frames
+{
+  "fps": 30,
+  "video_frames": 1121,
+  "duration_seconds": 37.36666666666667,
+  "recorded_distance_m": 13.943404029650019,
+  "panels": {
+    "camera": [
+      1280,
+      720
+    ],
+    "bev": [
+      640,
+      720
+    ],
+    "combined": [
+      1944,
+      720
+    ]
+  },
+  "phases": [
+    {
+      "plan": 1,
+      "generation_start_frame": 0,
+      "drive_start_frame": 96,
+      "end_frame": 155,
+      "native_planning_frame": 129,
+      "travelled_m": 1.9728309909895083
+    },
+    {
+      "plan": 2,
+      "generation_start_frame": 155,
+      "drive_start_frame": 251,
+      "end_frame": 308,
+      "native_planning_frame": 171,
+      "travelled_m": 1.9079909431253732
+    },
+    {
+      "plan": 3,
+      "generation_start_frame": 308,
+      "drive_start_frame": 404,
+      "end_frame": 463,
+      "native_planning_frame": 204,
+      "travelled_m": 1.9513030588881914
+    },
+    {
+      "plan": 4,
+      "generation_start_frame": 463,
+      "drive_start_frame": 559,
+      "end_frame": 620,
+      "native_planning_frame": 240,
+      "travelled_m": 2.0241726519303374
+    },
+    {
+      "plan": 5,
+      "generation_start_frame": 620,
+      "drive_start_frame": 716,
+      "end_frame": 778,
+      "native_planning_frame": 279,
+      "travelled_m": 2.0740342770584546
+    },
+    {
+      "plan": 6,
+      "generation_start_frame": 778,
+      "drive_start_frame": 874,
+      "end_frame": 934,
+      "native_planning_frame": 318,
+      "travelled_m": 1.9891324686226106
+    },
+    {
+      "plan": 7,
+      "generation_start_frame": 934,
+      "drive_start_frame": 1030,
+      "end_frame": 1091,
+      "native_planning_frame": 360,
+      "travelled_m": 2.023939639035543
+    }
+  ],
+  "no_ground_truth_curve": true,
+  "idealised": true,
+  "samples": 6,
+  "highlighted_sample": 0,
+  "actual_model_states": "flow_states.npz; unchanged explicit 20-step Euler inference",
+  "displayed_model_states": "presentation_states.npz; p_ideal + spatial_blend * (p_raw(t) - p_raw(1))",
+  "correction": "Map-centred from 1.35 m, straight vehicle-aligned first 0.18 m, quintic join between. Recomputed during recorded motion.",
+  "camera": "Real continuous recorded replay. Frozen while convergence is shown, then retimed to 1 m/s by recorded arc. No image synthesis.",
+  "gif": "Full video, 12 fps, half-size panels, looping; not a shortened preview.",
+  "camera_controlled_by_prediction": false
+}

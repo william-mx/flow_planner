@@ -1,0 +1,68 @@
+{
+  "records": [
+    {
+      "recording": "bc_acc_left_cp26_1",
+      "split": "train",
+      "accepted": 323,
+      "source_pose_sha256": "6c1c3c6eca31a216fcbcb52d5dd13f688288b2e5a416887f4a26815a1c1957b8",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp26/bc_acc_left_cp26_1.mcap"
+    },
+    {
+      "recording": "bc_acc_right_cp26_1",
+      "split": "train",
+      "accepted": 293,
+      "source_pose_sha256": "0a7cb91f7dcb91dcab2865bc500f4eb188b71fc5eb4da356dc88d4759ef95c84",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp26/bc_acc_right_cp26_1.mcap"
+    },
+    {
+      "recording": "bc_left_cp26_7",
+      "split": "train",
+      "accepted": 115,
+      "source_pose_sha256": "95f984d028ee5162229b64fe004226912fefa855b9474b64ad241c875ba40411",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp26/bc_left_cp26_7.mcap"
+    },
+    {
+      "recording": "bc_right_cp26_4",
+      "split": "train",
+      "accepted": 318,
+      "source_pose_sha256": "7121277c597cdab0b3264e5bd540d78413cd5a4d4bd8685c73386ac027f41d16",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp26/bc_right_cp26_4.mcap"
+    },
+    {
+      "recording": "bc_right_cp26_9",
+      "split": "train",
+      "accepted": 139,
+      "source_pose_sha256": "4da8a8b0c73e3ac798b42208be5173c698db665d827cbe7248eb16a1d6c772bb",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp26/bc_right_cp26_9.mcap"
+    },
+    {
+      "recording": "bc_left_cp26_6",
+      "split": "fresh",
+      "accepted": 111,
+      "source_pose_sha256": "f4cefd6ac9a7483331b6b22b1d44eb6c963543a370bc6039c304d6fa245212b0",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp26/bc_left_cp26_6.mcap"
+    },
+    {
+      "recording": "bc_right_cp26_8",
+      "split": "fresh",
+      "accepted": 158,
+      "source_pose_sha256": "3ecd899666324f3334db6789975bb9cd7d1bd8befb3726c025a7d126330a3037",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp26/bc_right_cp26_8.mcap"
+    }
+  ],
+  "groups": {
+    "train": [
+      "bc_acc_left_cp26_1",
+      "bc_acc_right_cp26_1",
+      "bc_left_cp26_7",
+      "bc_right_cp26_4",
+      "bc_right_cp26_9"
+    ],
+    "fresh": [
+      "bc_left_cp26_6",
+      "bc_right_cp26_8"
+    ]
+  },
+  "original_sha256": "df5717aa7c12490fc7021055a72ae75ba445d11388db522b96ef4573cee47649",
+  "policy": "Original splits preserved. Fresh recordings must not influence model/step selection. Same geometry/screens/preprocessing as first pilot."
+}

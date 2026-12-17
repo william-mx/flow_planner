@@ -1,0 +1,49 @@
+{
+  "flow_5_steps_K1": {
+    "median_ms": 0.5848580040037632,
+    "p95_ms": 2.28997910162434
+  },
+  "flow_10_steps_K1": {
+    "median_ms": 1.499147154390812,
+    "p95_ms": 4.399207700043917
+  },
+  "flow_20_steps_K1": {
+    "median_ms": 1.3298250269144773,
+    "p95_ms": 2.6302856742404397
+  },
+  "python_eager_20_steps_K1": {
+    "median_ms": 41.505772387608886,
+    "p95_ms": 41.88259004149586
+  },
+  "flow_20_steps_K6": {
+    "median_ms": 2.328360569663346,
+    "p95_ms": 5.129582388326525
+  },
+  "flow_20_steps_K32": {
+    "median_ms": 1.296077505685389,
+    "p95_ms": 2.0409106276929343
+  },
+  "model": {
+    "encoder_parameters": 1981732,
+    "head_parameters": 43528,
+    "encoder_macs": 46426592,
+    "head_macs_per_step_and_sample": 43136,
+    "macs_single_image_single_path_20_steps": 47289312,
+    "encoder_sha256": "d420b64d63e8881851c14ff780bcbfab28b4d18e56d50ff930db443295d34640",
+    "head_sha256": "53ca24d85219cce18fc63a8baafd58349b3e06fad79fcf7ef5c1d93ad9149304"
+  },
+  "environment": {
+    "tensorflow": "2.20.0",
+    "gpu": {
+      "compute_capability": [
+        8,
+        9
+      ],
+      "device_name": "NVIDIA GeForce RTX 4090"
+    },
+    "input_dtype": "float32",
+    "tf32_enabled": true
+  },
+  "protocol": "Batch-one preprocessed 200x66 grayscale image already on GPU; encoder, feature normalization, fresh noise, integration, PCA decode and output .numpy synchronization included. Compiled: 20 warmups and 200 timed calls. Eager: one warmup, ten timed calls. Camera acquisition/decode/calibration/crop/resize/input transfer and visualisation excluded.",
+  "xavier_nx": "Not benchmarked; configured USB Jetson connection timed out. No NX latency claim is measured by this report."
+}

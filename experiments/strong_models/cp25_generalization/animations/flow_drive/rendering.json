@@ -1,0 +1,55 @@
+{
+  "width": 1600,
+  "height": 900,
+  "fps": 30,
+  "video_frames": 1032,
+  "duration_seconds": 34.4,
+  "recorded_distance_m": 15.078464784588455,
+  "phases": [
+    {
+      "plan": 1,
+      "generation_start_frame": 0,
+      "drive_start_frame": 110,
+      "end_frame": 199,
+      "native_planning_frame": 129,
+      "travelled_m": 2.975151867452425
+    },
+    {
+      "plan": 2,
+      "generation_start_frame": 199,
+      "drive_start_frame": 309,
+      "end_frame": 400,
+      "native_planning_frame": 189,
+      "travelled_m": 3.045267821593172
+    },
+    {
+      "plan": 3,
+      "generation_start_frame": 400,
+      "drive_start_frame": 510,
+      "end_frame": 600,
+      "native_planning_frame": 243,
+      "travelled_m": 2.9909117779084218
+    },
+    {
+      "plan": 4,
+      "generation_start_frame": 600,
+      "drive_start_frame": 710,
+      "end_frame": 801,
+      "native_planning_frame": 303,
+      "travelled_m": 3.045762594795214
+    },
+    {
+      "plan": 5,
+      "generation_start_frame": 801,
+      "drive_start_frame": 911,
+      "end_frame": 1002,
+      "native_planning_frame": 363,
+      "travelled_m": 3.0213707228392224
+    }
+  ],
+  "flow_state_interpolation": "Linear between stored Euler states; early steps slowed for visibility.",
+  "camera_replay": "Nearest real camera/pose frame by recorded arc distance; no synthesized camera images.",
+  "samples": 6,
+  "highlighted_sample": 0,
+  "camera_controlled_by_prediction": false
+}

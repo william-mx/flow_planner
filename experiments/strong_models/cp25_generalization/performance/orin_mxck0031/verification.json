@@ -1,0 +1,12 @@
+{
+  "flow_1.fp16.main.json": "passed: timing arrays, engine hash, ONNX hash",
+  "flow_10.fp16.main.json": "passed: timing arrays, engine hash, ONNX hash",
+  "flow_2.fp16.main.json": "passed: timing arrays, engine hash, ONNX hash",
+  "flow_20.fp16.main.json": "passed: timing arrays, engine hash, ONNX hash",
+  "flow_20.fp16.repeat.json": "passed: timing arrays, engine hash, ONNX hash",
+  "flow_20.fp32.main.json": "passed: timing arrays, engine hash, ONNX hash",
+  "flow_20_K6.fp16.main.json": "passed: timing arrays, engine hash, ONNX hash",
+  "flow_5.fp16.main.json": "passed: timing arrays, engine hash, ONNX hash",
+  "paced_10hz.json": "passed: 300 finite requests, zero 100ms latency violations",
+  "source.json": "all original source hashes unchanged"
+}

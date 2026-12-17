@@ -1,0 +1,18 @@
+{
+  "objective": "Add CP25 main-route driving, allowing visible forks but excluding driving into the branch; preserve all earlier experiments.",
+  "cp25_groups": {
+    "train": ["bc_acc_left", "bc_acc_right", "bc_acc_left_lidar", "bc_acc_right_lidar", "bc_fork", "bc_left_vol_II", "bc_left_vol_IV", "bc_right_vol_II", "bc_right_vol_IV"],
+    "val": ["bc_left_vol_III", "bc_right_vol_III", "bc_noise_injection"],
+    "test": ["bc_left_vol_I", "bc_right_vol_I", "bc_left_III_test", "bc_noise_injection_vol_II"]
+  },
+  "sampling": "Every third native camera frame; original integer camera acquisition joins, max tolerance2us.",
+  "targets": "CP25 original closed outer-loop centreline,30 waypoints at0.1..3.0m arc distance; x forward/y left; constant assumed1m/s; no speed/navigation target.",
+  "eligibility": "Current coarse_position_supported, main-centre distance<0.30m and heading cosine>0.90. Require complete3m actual future with the same main-route geometry, no fork/provisional/kinematic rows, at least80% coarse support, no accepted-row clock gap>0.5s, horizon<=12s. Also exclude fork/provisional rows in the previous0.5m. Offline selection only; original global_training_candidate is unchanged.",
+  "image_preprocessing": "Identical static homography normalization to existing CP26 training camera, native preview320x180 -> canonical640x360 -> crop[0,173,640,260] -> grayscale200x66. No pose or map input to the network.",
+  "conditions": ["frozen_cp26", "continued_cp26", "mixed_cp26_cp25"],
+  "architecture": "Unchanged PilotNet Conv24/36/48/64/64 +Dense128/64, three128-unit trajectory-head layers,8-dimensional flow state, original CP26 train-only PCA basis/scale shared across conditions.",
+  "continuation": "Both new conditions start with the exact selected CP26 encoder. Fine-tune encoder with trajectory regression for10000updates, then freeze it and train MSE/velocity-flow heads for20000updates. Identical seeds61/51, augmentations and optimizer schedules. CP26-only control receives no CP25 training gradients; both continuation conditions select on the same pooled CP26+CP25 validation set.",
+  "test_policy": "No CP25 test metrics inspected until both continuation conditions finish. No test-based selection or retuning. Frozen checkpoint is unchanged. CP26 test results are previously inspected diagnostics.",
+  "evaluation": "All eligible CP25 test observations, report pooled and per-recording metrics;32raw flow samples at1/2/5/10/20Euler steps. MSE is deterministic. Fixed seed2026. CP26 test/fresh use all eligible observations as previously revisited diagnostics. No smoothing or rejection of generated paths.",
+  "limits": "Same laboratory, approximate offline map/pose/calibration labels. New recording/layout-version transfer, not proof of unseen-world generalization. No real obstacle truth or collision rate. CP25 test recordings were not used for previous trajectory training, but some may have appeared in earlier vision experiments; no weights are shared with those models. bc_traffic_light has no accessible cameraMCAP/pose export and cannot be included."
+}

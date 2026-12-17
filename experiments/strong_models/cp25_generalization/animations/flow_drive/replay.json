@@ -1,0 +1,27 @@
+{
+  "recording": "bc_left_vol_I",
+  "split": "CP25 trajectory test recording",
+  "native_frames": [
+    129,
+    189,
+    243,
+    303,
+    363
+  ],
+  "replay_start_frame": 129,
+  "replay_end_frame": 427,
+  "segment_distances_m": [
+    2.975151867452425,
+    3.045267821593172,
+    2.9909117779084227,
+    3.045762594795214,
+    3.0213707228392224
+  ],
+  "max_camera_join_error_ns": 225,
+  "selection": "Illustrative previously evaluated recording; first five retained planning views with spacing3m+-0.1m. No per-frame model-error selection.",
+  "motion": "Actual recorded camera/pose replay, retimed by recorded path arc to assumed1m/s; not closed-loop driving or a counterfactual camera simulation.",
+  "visibility": "Fork-free main-route replay. Known static calibration and approximate offline poses supply overlays only.",
+  "source_pose_sha256": "02522369682e304d07ccdd917f80b77da15c4a4c2183094120c4c61bcf2169b0",
+  "source_preparation_sha256": "70f3173288e4f1d766597e6062da48c7f69d69549c5292e96bd0ff0faaa14b9f",
+  "original_weights_and_experiments_unchanged": true
+}

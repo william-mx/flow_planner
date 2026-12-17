@@ -1,0 +1,26 @@
+[
+  {
+    "recording": "bc_left_III_test",
+    "native_frame": 213,
+    "cp25_row": 2375,
+    "prediction_row": 462
+  },
+  {
+    "recording": "bc_left_vol_I",
+    "native_frame": 60,
+    "cp25_row": 1913,
+    "prediction_row": 0
+  },
+  {
+    "recording": "bc_noise_injection_vol_II",
+    "native_frame": 627,
+    "cp25_row": 2439,
+    "prediction_row": 526
+  },
+  {
+    "recording": "bc_right_vol_I",
+    "native_frame": 378,
+    "cp25_row": 2220,
+    "prediction_row": 307
+  }
+]

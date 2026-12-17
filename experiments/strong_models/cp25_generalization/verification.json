@@ -1,0 +1,26 @@
+{
+  "split_counts": {
+    "train": {
+      "recordings": 9,
+      "images": 1499
+    },
+    "val": {
+      "recordings": 3,
+      "images": 414
+    },
+    "test": {
+      "recordings": 4,
+      "images": 755
+    }
+  },
+  "recording_splits_disjoint": true,
+  "raw_image_hash_splits_disjoint": true,
+  "native_camera_joins_unique": true,
+  "all_retained_actual_3m_futures_without_fork_or_provisional_flags": true,
+  "known_reviewed_inside_fork_frames_excluded": true,
+  "original_CP25_labels_unchanged": true,
+  "original_global_training_candidate_still_false": true,
+  "CP25_main_route_same_with_visible_fork": true,
+  "frozen_previous_strong_experiment_files_unchanged": 302,
+  "frozen_original_trajectory_experiment_files_unchanged": 75
+}

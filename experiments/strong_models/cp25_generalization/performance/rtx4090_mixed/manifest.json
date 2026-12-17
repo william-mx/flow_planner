@@ -1,0 +1,14 @@
+{
+  "scope": "Read-only inference timing of the exact mixed CP26/CP25 flow model. No training, original artifacts unchanged.",
+  "parent_manifest_sha256": "b95d1244445cf077cd85095de4a8cb0444c4c20e1bea9587adaffcb45b4e6d90",
+  "files": {
+    "benchmark.py": {
+      "bytes": 4637,
+      "sha256": "6783e17c34479aab15389f2d7991ca4d5aae946ac15d17d6c266ecd264b5c970"
+    },
+    "latency.json": {
+      "bytes": 1709,
+      "sha256": "16260f60a2a228058bbf064064b713f42a56d6ddd83f853cd2e4c8eb637b751a"
+    }
+  }
+}

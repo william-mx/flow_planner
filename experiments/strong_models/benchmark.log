@@ -1,0 +1,28 @@
+2026-12-15 23:27:22.129548: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-15 23:27:22.156734: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-15 23:27:22.996786: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797373643.708587  640512 gpu_device.cc:2020] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 21939 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 4090, pci bus id: 0000:01:00.0, compute capability: 8.9
+2026-12-15 23:27:24.282763: I external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:473] Loaded cuDNN version 92900
+regression_1_steps_K1 {'median_ms': 0.5383294774219394, 'p95_ms': 0.6711089867167175}
+flow_1_steps_K1 {'median_ms': 0.3143629292026162, 'p95_ms': 0.37657765205949545}
+flow_2_steps_K1 {'median_ms': 0.3526429645717144, 'p95_ms': 0.41660245042294264}
+flow_5_steps_K1 {'median_ms': 0.45479799155145884, 'p95_ms': 0.5542137660086155}
+flow_10_steps_K1 {'median_ms': 0.6677400087937713, 'p95_ms': 0.8697834913618855}
+flow_20_steps_K1 {'median_ms': 1.0725179454311728, 'p95_ms': 1.189459371380508}
+flow_1_steps_K32 {'median_ms': 0.3221059450879693, 'p95_ms': 0.3444322734139859}
+flow_2_steps_K32 {'median_ms': 0.3694810438901186, 'p95_ms': 0.4842324065975845}
+flow_5_steps_K32 {'median_ms': 0.489324564114213, 'p95_ms': 0.5873174639418721}
+flow_10_steps_K32 {'median_ms': 0.7739844731986523, 'p95_ms': 0.9178793407045305}
+flow_20_steps_K32 {'median_ms': 1.2115850113332272, 'p95_ms': 1.316056726500392}
+endpoint_flow_1_steps_K1 {'median_ms': 0.2918149111792445, 'p95_ms': 0.30189475510269403}
+endpoint_flow_2_steps_K1 {'median_ms': 0.32166263554245234, 'p95_ms': 0.33131230156868685}
+endpoint_flow_5_steps_K1 {'median_ms': 0.6396734388545156, 'p95_ms': 0.7962225237861276}
+endpoint_flow_10_steps_K1 {'median_ms': 1.5558889135718346, 'p95_ms': 2.5463917409069836}
+endpoint_flow_20_steps_K1 {'median_ms': 1.1310684494674206, 'p95_ms': 1.271149714011699}
+endpoint_flow_1_steps_K32 {'median_ms': 0.3096155123785138, 'p95_ms': 0.3196714795194566}
+endpoint_flow_2_steps_K32 {'median_ms': 0.37245103158056736, 'p95_ms': 0.5171610973775387}
+endpoint_flow_5_steps_K32 {'median_ms': 0.4989819135516882, 'p95_ms': 0.5996319465339184}
+endpoint_flow_10_steps_K32 {'median_ms': 0.7382244803011417, 'p95_ms': 0.8464133483357728}
+endpoint_flow_20_steps_K32 {'median_ms': 1.2204294325783849, 'p95_ms': 1.3718468835577369}

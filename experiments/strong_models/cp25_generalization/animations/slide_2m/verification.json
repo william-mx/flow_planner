@@ -1,0 +1,78 @@
+{
+  "all_mp4_frames_decoded": {
+    "camera_and_bev": 1121,
+    "camera": 1121,
+    "bev": 1121
+  },
+  "duration_seconds": 37.36666666666667,
+  "all_gifs_full_length_and_looping": {
+    "camera_and_bev": {
+      "frames": 448,
+      "seconds": 37.32999999999977,
+      "size": [
+        972,
+        360
+      ]
+    },
+    "camera": {
+      "frames": 448,
+      "seconds": 37.32999999999977,
+      "size": [
+        640,
+        360
+      ]
+    },
+    "bev": {
+      "frames": 448,
+      "seconds": 37.32999999999977,
+      "size": [
+        320,
+        360
+      ]
+    }
+  },
+  "raw_model_endpoint_matches_ordinary_inference": true,
+  "planning_distances_m": [
+    1.9728309909895083,
+    1.9079909431253732,
+    1.9513030588881914,
+    2.0241726519303374,
+    2.0740342770584546,
+    1.9891324686226106,
+    2.023939639035543
+  ],
+  "exact_vehicle_origin_and_initial_forward_tangent": true,
+  "conservative_bonnet_region_contains_no_trajectory_pixels": true,
+  "idealised_center_error_after_135cm_m": 9.155133597044475e-16,
+  "paused_camera_mean_absolute_pixel_changes": [
+    0.013017543859649122,
+    0.558046783625731,
+    0.04041520467836257,
+    0.6297017543859649,
+    0.14695906432748537,
+    0.024555555555555556,
+    0.7563099415204678
+  ],
+  "driving_camera_pixel_changes": [
+    92.40427485380117,
+    82.29801169590644,
+    76.81135087719298,
+    84.38336842105264,
+    71.02071929824561,
+    94.38619298245614,
+    83.45877192982456
+  ],
+  "replan_camera_boundary_pixel_changes": [
+    0.00010526315789473685,
+    0.019994152046783627,
+    0.015596491228070176,
+    0.0,
+    0.0024970760233918128,
+    0.00019298245614035088
+  ],
+  "frozen_parent_files_unchanged": {
+    "CP25 experiment": 63,
+    "previous animation": 16
+  },
+  "note": "Centring verification concerns the deliberately corrected illustration, not raw model accuracy."
+}

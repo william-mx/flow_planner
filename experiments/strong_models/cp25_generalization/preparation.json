@@ -1,0 +1,395 @@
+{
+  "records": [
+    {
+      "recording": "bc_acc_left",
+      "split": "train",
+      "rows": 974,
+      "current_candidates": 288,
+      "accepted": 204,
+      "fork_present": false,
+      "source_fork_rows": 0,
+      "branch_rows_with_leadin": 0,
+      "source_pose_sha256": "f3812ef70c1593514536a733c716da9a371a1d15c87837f7ca1106b43382e77d",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp25/bc_acc_left/bc_acc_left_I.mcap",
+      "bag_sha256": "4e2d3251974ea31224ff6f0ffae1969f939d6278fd685f8f4397233c32ff1b92",
+      "max_camera_join_error_ns": 241,
+      "canonical_crop_source_coverage": 1.0,
+      "assignment_evidence": {
+        "map_id": "cp25",
+        "fork_present": false,
+        "evidence_native_frames": [
+          354,
+          797
+        ],
+        "map_assignment_basis": "Original camera images reviewed: continuous original boundary, no fork at mouth"
+      }
+    },
+    {
+      "recording": "bc_acc_right",
+      "split": "train",
+      "rows": 1216,
+      "current_candidates": 328,
+      "accepted": 229,
+      "fork_present": false,
+      "source_fork_rows": 0,
+      "branch_rows_with_leadin": 0,
+      "source_pose_sha256": "f232da5958502ceac4f5e07099be55c5c311c10b75311f1782e803c0159a3a6a",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp25/bc_acc_right/bc_acc_right_I.mcap",
+      "bag_sha256": "08da3dfa1557e60dcf19d6cb29f27d2880c85733cfae11a1febd08bfed6b99b2",
+      "max_camera_join_error_ns": 235,
+      "canonical_crop_source_coverage": 1.0,
+      "assignment_evidence": {
+        "map_id": "cp25",
+        "fork_present": false,
+        "evidence_native_frames": [
+          331,
+          730
+        ],
+        "map_assignment_basis": "Original camera images reviewed: continuous original boundary, no fork at mouth"
+      }
+    },
+    {
+      "recording": "bc_acc_left_lidar",
+      "split": "train",
+      "rows": 1121,
+      "current_candidates": 345,
+      "accepted": 197,
+      "fork_present": true,
+      "source_fork_rows": 0,
+      "branch_rows_with_leadin": 0,
+      "source_pose_sha256": "b9c9caf071b5aa8eb2727fc29b19ebcecc9d4d3f8639225066ea5d20b899052b",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp25/bc_acc_left_lidar/bc_acc_left_lidar.mcap",
+      "bag_sha256": "e2f3fb15cfeb214b7d103772c798f79a03ca8135a6398e632e2ee7c40a5b74f8",
+      "max_camera_join_error_ns": 113,
+      "canonical_crop_source_coverage": 1.0,
+      "assignment_evidence": {
+        "map_id": "cp25_fork_v2",
+        "fork_present": true,
+        "evidence_native_frames": [
+          1,
+          348
+        ],
+        "map_assignment_basis": "Original camera images reviewed: visible dashed mouth and extra fork boundary"
+      }
+    },
+    {
+      "recording": "bc_acc_right_lidar",
+      "split": "train",
+      "rows": 799,
+      "current_candidates": 169,
+      "accepted": 83,
+      "fork_present": true,
+      "source_fork_rows": 99,
+      "branch_rows_with_leadin": 171,
+      "source_pose_sha256": "cdc197cc7fec7d6b8cdb486a9ab1203a48c072c7832f76067e71a2c17dc40de8",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp25/bc_acc_right_lidar/bc_acc_right_lidar.mcap",
+      "bag_sha256": "ddeb4bfc24a3e950a904fd8e5112c68bba97ec59c726b43bf4185febec230d58",
+      "max_camera_join_error_ns": 105,
+      "canonical_crop_source_coverage": 1.0,
+      "assignment_evidence": {
+        "map_id": "cp25_fork_v2",
+        "fork_present": true,
+        "evidence_native_frames": [
+          652,
+          725
+        ],
+        "map_assignment_basis": "Original camera images reviewed: visible dashed mouth and extra fork boundary"
+      }
+    },
+    {
+      "recording": "bc_fork",
+      "split": "train",
+      "rows": 2057,
+      "current_candidates": 375,
+      "accepted": 119,
+      "fork_present": true,
+      "source_fork_rows": 363,
+      "branch_rows_with_leadin": 649,
+      "source_pose_sha256": "202eecf11408f77df51c9f701a05a27d22544478b46d54470d20bd98da66e9eb",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp25/bc_fork/bc_fork.mcap",
+      "bag_sha256": "77dfd81ed3d6b95b7bcf5661699370c011240c0537ff45feca631e4f173d1c6a",
+      "max_camera_join_error_ns": 112,
+      "canonical_crop_source_coverage": 1.0,
+      "assignment_evidence": {
+        "map_id": "cp25_fork_v2",
+        "fork_present": true,
+        "evidence_native_frames": [
+          168,
+          216
+        ],
+        "map_assignment_basis": "Original camera images reviewed: visible dashed mouth and extra fork boundary"
+      }
+    },
+    {
+      "recording": "bc_left_vol_II",
+      "split": "train",
+      "rows": 671,
+      "current_candidates": 212,
+      "accepted": 139,
+      "fork_present": true,
+      "source_fork_rows": 0,
+      "branch_rows_with_leadin": 0,
+      "source_pose_sha256": "4c319a0a53b303fac71365ecb8bde102fe6ac03861f06272026ff236306df283",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp25/bc_left_vol_II/bc_left_vol_II.mcap",
+      "bag_sha256": "ac0e9541a319cd42bf967ad586dfb86481bb6ac4e860d23331bf60b5026f7dc3",
+      "max_camera_join_error_ns": 216,
+      "canonical_crop_source_coverage": 1.0,
+      "assignment_evidence": {
+        "map_id": "cp25_fork_v2",
+        "fork_present": true,
+        "evidence_native_frames": [
+          297,
+          304
+        ],
+        "map_assignment_basis": "Original camera images reviewed: visible dashed mouth and extra fork boundary"
+      }
+    },
+    {
+      "recording": "bc_left_vol_IV",
+      "split": "train",
+      "rows": 824,
+      "current_candidates": 266,
+      "accepted": 177,
+      "fork_present": true,
+      "source_fork_rows": 0,
+      "branch_rows_with_leadin": 0,
+      "source_pose_sha256": "9f7a3ea4fbae2c3201ea39e260242f9bffee982661577d50be693bb9bea41813",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp25/bc_left_vol_IV/bc_left_vol_IV.mcap",
+      "bag_sha256": "4aa02755b4e7e25e8794eb47eda50f107e3e818b04981e301130cc93cd8d38cb",
+      "max_camera_join_error_ns": 233,
+      "canonical_crop_source_coverage": 1.0,
+      "assignment_evidence": {
+        "map_id": "cp25_fork_v2",
+        "fork_present": true,
+        "evidence_native_frames": [
+          1,
+          39
+        ],
+        "map_assignment_basis": "Original camera images reviewed: visible dashed mouth and extra fork boundary"
+      }
+    },
+    {
+      "recording": "bc_right_vol_II",
+      "split": "train",
+      "rows": 748,
+      "current_candidates": 225,
+      "accepted": 149,
+      "fork_present": true,
+      "source_fork_rows": 0,
+      "branch_rows_with_leadin": 0,
+      "source_pose_sha256": "c3a7cca6432c3c9146d0e301449fe3689c7890f26d9224e964ed098fcfdba54e",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp25/bc_right_vol_II/bc_right_vol_II.mcap",
+      "bag_sha256": "d83fa7161284643b34ca879049c96759d3594363811235f1375f2c068032615b",
+      "max_camera_join_error_ns": 228,
+      "canonical_crop_source_coverage": 1.0,
+      "assignment_evidence": {
+        "map_id": "cp25_fork_v2",
+        "fork_present": true,
+        "evidence_native_frames": [
+          269,
+          354
+        ],
+        "map_assignment_basis": "Original camera images reviewed: visible dashed mouth and extra fork boundary"
+      }
+    },
+    {
+      "recording": "bc_right_vol_IV",
+      "split": "train",
+      "rows": 727,
+      "current_candidates": 239,
+      "accepted": 202,
+      "fork_present": true,
+      "source_fork_rows": 0,
+      "branch_rows_with_leadin": 0,
+      "source_pose_sha256": "e0ee6261ed98ccf6360023d79b6281a0c1f79baafeb1284fc2a84cb8d9254c02",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp25/bc_right_vol_IV/bc_right_vol_IV.mcap",
+      "bag_sha256": "b0e5ec0e47e965deead3b9249563779225249e6a79f9436822a86688cdd9a5cf",
+      "max_camera_join_error_ns": 234,
+      "canonical_crop_source_coverage": 0.9779454022988506,
+      "assignment_evidence": {
+        "map_id": "cp25_fork_v2",
+        "fork_present": true,
+        "evidence_native_frames": [
+          330,
+          440
+        ],
+        "map_assignment_basis": "Original camera images reviewed: visible dashed mouth and extra fork boundary"
+      }
+    },
+    {
+      "recording": "bc_left_vol_III",
+      "split": "val",
+      "rows": 886,
+      "current_candidates": 284,
+      "accepted": 210,
+      "fork_present": true,
+      "source_fork_rows": 0,
+      "branch_rows_with_leadin": 0,
+      "source_pose_sha256": "52a265e091f050cf8cb64e8738225c108e4f5e7146be355188de90e091734e8d",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp25/bc_left_vol_III/bc_left_vol_III.mcap",
+      "bag_sha256": "afa79ba20732f68c3f9da5d28ac2e11931c354761f8847f8acbd214141e02a7e",
+      "max_camera_join_error_ns": 110,
+      "canonical_crop_source_coverage": 1.0,
+      "assignment_evidence": {
+        "map_id": "cp25_fork_v2",
+        "fork_present": true,
+        "evidence_native_frames": [
+          0,
+          482
+        ],
+        "map_assignment_basis": "Original camera images reviewed: visible dashed mouth and extra fork boundary"
+      }
+    },
+    {
+      "recording": "bc_right_vol_III",
+      "split": "val",
+      "rows": 1148,
+      "current_candidates": 331,
+      "accepted": 167,
+      "fork_present": true,
+      "source_fork_rows": 0,
+      "branch_rows_with_leadin": 0,
+      "source_pose_sha256": "64efcdda4d72fa491a9f4b28d0f164d70d148fd63b3b42eeaea58568741d482b",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp25/bc_right_vol_III/bc_right_vol_III.mcap",
+      "bag_sha256": "82865172a5080e4db54ddce2548a9f491d31396e0ab110f8353743a2aded736c",
+      "max_camera_join_error_ns": 121,
+      "canonical_crop_source_coverage": 1.0,
+      "assignment_evidence": {
+        "map_id": "cp25_fork_v2",
+        "fork_present": true,
+        "evidence_native_frames": [
+          418,
+          522
+        ],
+        "map_assignment_basis": "Original camera images reviewed: visible dashed mouth and extra fork boundary"
+      }
+    },
+    {
+      "recording": "bc_noise_injection",
+      "split": "val",
+      "rows": 1652,
+      "current_candidates": 393,
+      "accepted": 37,
+      "fork_present": false,
+      "source_fork_rows": 0,
+      "branch_rows_with_leadin": 0,
+      "source_pose_sha256": "5d6b0afad233057d18845da0a6a3dece37f65269e54db4b99e702762b6512c59",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp25/bc_noise_injection/bc_noise_injection.mcap",
+      "bag_sha256": "de246ef2fe439597b34611a92fba5c9c848f8f1f38a2385c6a77f1992d233a5c",
+      "max_camera_join_error_ns": 193,
+      "canonical_crop_source_coverage": 1.0,
+      "assignment_evidence": {
+        "map_id": "cp25",
+        "fork_present": false,
+        "evidence_native_frames": [
+          750,
+          1500
+        ],
+        "map_assignment_basis": "Original camera images reviewed: continuous original boundary, no fork at mouth"
+      }
+    },
+    {
+      "recording": "bc_left_vol_I",
+      "split": "test",
+      "rows": 991,
+      "current_candidates": 286,
+      "accepted": 191,
+      "fork_present": false,
+      "source_fork_rows": 0,
+      "branch_rows_with_leadin": 0,
+      "source_pose_sha256": "02522369682e304d07ccdd917f80b77da15c4a4c2183094120c4c61bcf2169b0",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp25/bc_left_vol_I/bc_left_vol_I.mcap",
+      "bag_sha256": "4093669421578f97f6e6a1b0439fd07d4d4f488e63550589893b710e05fd12c3",
+      "max_camera_join_error_ns": 218,
+      "canonical_crop_source_coverage": 1.0,
+      "assignment_evidence": {
+        "map_id": "cp25",
+        "fork_present": false,
+        "evidence_native_frames": [
+          371,
+          898
+        ],
+        "map_assignment_basis": "Original camera images reviewed: continuous original boundary, no fork at mouth"
+      }
+    },
+    {
+      "recording": "bc_right_vol_I",
+      "split": "test",
+      "rows": 1077,
+      "current_candidates": 316,
+      "accepted": 226,
+      "fork_present": false,
+      "source_fork_rows": 0,
+      "branch_rows_with_leadin": 0,
+      "source_pose_sha256": "0dec4ca4b0a0b162353bc4eaad64236a740a7b5e6980b153dc6fc8d21a92bf33",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp25/bc_right_vol_I/bc_right_vol_I.mcap",
+      "bag_sha256": "9438d1c07ccb94ed77c92ea17b5c7acfe976713a0f4de099ccf520b364a7763f",
+      "max_camera_join_error_ns": 226,
+      "canonical_crop_source_coverage": 1.0,
+      "assignment_evidence": {
+        "map_id": "cp25",
+        "fork_present": false,
+        "evidence_native_frames": [
+          489,
+          978
+        ],
+        "map_assignment_basis": "Original camera images reviewed: continuous original boundary, no fork at mouth"
+      }
+    },
+    {
+      "recording": "bc_left_III_test",
+      "split": "test",
+      "rows": 526,
+      "current_candidates": 128,
+      "accepted": 84,
+      "fork_present": true,
+      "source_fork_rows": 0,
+      "branch_rows_with_leadin": 0,
+      "source_pose_sha256": "f6577e868bceff2cbfbd8f73d8148e2ae5a5722195dc1063ff5a38b986776b13",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp25/bc_left_III_test/bc_left_III_test_0.mcap",
+      "bag_sha256": "1517313f09d18153fe781606aef4a4dc165ee786b20065b61de5e050808ea69e",
+      "max_camera_join_error_ns": 109,
+      "canonical_crop_source_coverage": 1.0,
+      "assignment_evidence": {
+        "map_id": "cp25_fork_v2",
+        "fork_present": true,
+        "evidence_native_frames": [
+          0,
+          47
+        ],
+        "map_assignment_basis": "Original camera images reviewed: visible dashed mouth and extra fork boundary"
+      }
+    },
+    {
+      "recording": "bc_noise_injection_vol_II",
+      "split": "test",
+      "rows": 2572,
+      "current_candidates": 611,
+      "accepted": 254,
+      "fork_present": true,
+      "source_fork_rows": 178,
+      "branch_rows_with_leadin": 418,
+      "source_pose_sha256": "e152a64af0a5bfa0dce999f41927783e691c7d44ae189363710551621121ce3b",
+      "bag": "/tmp/vayro-bag-audit/recordings/cp25/bc_noise_injection_vol_II/bc_noise_injection_vol_II_0.mcap",
+      "bag_sha256": "75f8fec3fdf3037ab492ea2a526e09a53b211f76facbd660b64b029fb30b0286",
+      "max_camera_join_error_ns": 238,
+      "canonical_crop_source_coverage": 1.0,
+      "assignment_evidence": {
+        "map_id": "cp25_fork_v2",
+        "fork_present": true,
+        "evidence_native_frames": [
+          748,
+          2104
+        ],
+        "map_assignment_basis": "Original camera images reviewed: visible dashed mouth and extra fork boundary"
+      }
+    }
+  ],
+  "protocol_sha256": "7cce5397f22e0a141b82f0b85b2208f5b1b41f5b490200f7192622868375663c",
+  "cp25_map_sha256": "e561f4ab22a90c14bb9a7c43401a559b8a906532de1f4c4c4a5e2e8d09298a82",
+  "source_label_assignments_sha256": "950ac7b6c224134af34d871a0f001e4677ef39eb07fd95ca3249169e97374553",
+  "reference_calibration_sha256": "ca1cf0a0d3ea84ca8fc629f86f3b57f0f0466b3e76f41922a8f77811df68d06f",
+  "split_image_hashes_disjoint": true,
+  "original_label_eligibility_unchanged": true,
+  "data_sha256": "4d1bc0a2e07edbc2fa9722d151b3a0cd859498526117c25702531e6b2a6a5a57"
+}

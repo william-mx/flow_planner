@@ -1,0 +1,16 @@
+{
+  "vehicle_frame_rotation": true,
+  "distance_sampling": true,
+  "zero_length_segments_removed": true,
+  "synthetic_truth_collision_free": true,
+  "averaged_truth_collides": true,
+  "continuous_segment_collision": true,
+  "synthetic_groups_disjoint": true,
+  "real_recordings_disjoint": true,
+  "real_native_joins_unique": true,
+  "real_targets_finite": true,
+  "real_adjacent_chord_min_max_m": [
+    0.09949782490730286,
+    0.10000023990869522
+  ]
+}

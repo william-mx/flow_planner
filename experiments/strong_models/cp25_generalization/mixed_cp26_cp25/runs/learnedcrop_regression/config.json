@@ -1,0 +1,15 @@
+{
+  "name": "learnedcrop_regression",
+  "method": "regression",
+  "seed": 51,
+  "iterations": 20000,
+  "dimensions": 8,
+  "hidden": [
+    128,
+    128,
+    128
+  ],
+  "validation_mean_ADE_m": 0.08132621645927429,
+  "seconds": 15.50612261891365,
+  "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+}

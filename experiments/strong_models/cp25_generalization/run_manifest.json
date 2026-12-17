@@ -1,0 +1,300 @@
+{
+  "objective": "CP25 main-route transfer with visible forks allowed; actual fork/provisional driving and lead-in excluded.",
+  "files": {
+    "README.md": {
+      "bytes": 10401,
+      "sha256": "b57bf39ba27b2c26a166b5a3bbfcb3aaa1b35bbbc9c6393c3188969136b68fd1"
+    },
+    "continued_cp26/encoder.keras": {
+      "bytes": 7965597,
+      "sha256": "b0837cba942fae57fe443ad9f6789a0f6c2e9e3b13fb257de423749c6894ab66"
+    },
+    "continued_cp26/encoder_config.json": {
+      "bytes": 908,
+      "sha256": "5d8733cc455baa578b9f725c5ca12feda14ff63229d3cf27b1f87a6337b73901"
+    },
+    "continued_cp26/encoder_history.json": {
+      "bytes": 9493,
+      "sha256": "11069572d216dbc2a721119067f62e86ee69579da8de4e2991fb8cad27fdda9b"
+    },
+    "continued_cp26/features_learnedcrop.npz": {
+      "bytes": 1511123,
+      "sha256": "40060ef009adcd855f32ad9ab03b9f59590c5535087f7a0aaf7d5f89de4166da"
+    },
+    "continued_cp26/runs/learnedcrop_flow/config.json": {
+      "bytes": 336,
+      "sha256": "37a0ed7beeafbeb27ccb3315c230b6e98f444dacf2e472d6e7091e0e6b823563"
+    },
+    "continued_cp26/runs/learnedcrop_flow/head.keras": {
+      "bytes": 205378,
+      "sha256": "3338df5f85aa6b2b5ae8502cd9bd47129ba82e6fa797ab2a07968086312c0191"
+    },
+    "continued_cp26/runs/learnedcrop_flow/history.json": {
+      "bytes": 6881,
+      "sha256": "21ebebc958e738eef2cf20714f2da75004ad17348d30652b7954eb97c7e44399"
+    },
+    "continued_cp26/runs/learnedcrop_regression/config.json": {
+      "bytes": 347,
+      "sha256": "b1398959887af1631d735e371bc6e139b7a71de793339604d9ef0eb253e7116a"
+    },
+    "continued_cp26/runs/learnedcrop_regression/head.keras": {
+      "bytes": 193808,
+      "sha256": "313ad3d057b8d12cf8ab556058fc5fde45eb91c9d58d6517fbd303c1e8ee108e"
+    },
+    "continued_cp26/runs/learnedcrop_regression/history.json": {
+      "bytes": 4607,
+      "sha256": "e0e394e1440c225fbd643604c6b8684f2926648f8af377b3583ee94a09f540f5"
+    },
+    "continued_cp26/teacher.keras": {
+      "bytes": 7971272,
+      "sha256": "80ef58e2fc5ed59099952d5ee435cca9893c686c360bcda9e9ba62b9092af80f"
+    },
+    "continued_cp26/trajectory_basis.npz": {
+      "bytes": 2938,
+      "sha256": "71ea0658c1e3aff88e877abca4567a3f3cbf8b6af8c34f0c132ac38b3bb324fc"
+    },
+    "cp25.npz": {
+      "bytes": 353794705,
+      "sha256": "4d1bc0a2e07edbc2fa9722d151b3a0cd859498526117c25702531e6b2a6a5a57"
+    },
+    "evaluate.log": {
+      "bytes": 3517,
+      "sha256": "79d884d5167488bd8bdaed69b8325bd9a3eba59fbb6721412af2ed049d3403c2"
+    },
+    "evaluation_selection.json": {
+      "bytes": 576,
+      "sha256": "c5c06b49146ffdab653689c0f3b7463eea64e4c108270c80265548ea32300ae0"
+    },
+    "exclusions/bc_acc_left.npz": {
+      "bytes": 3938,
+      "sha256": "d898d74cdd5b57120c896013e8ef44d892a055847065f748d7c26dc977e7ce8c"
+    },
+    "exclusions/bc_acc_left_lidar.npz": {
+      "bytes": 4461,
+      "sha256": "a044824de6cac69a6cea52346caa56e60ed5ea9d2277110401e1abd0ba708c21"
+    },
+    "exclusions/bc_acc_right.npz": {
+      "bytes": 4626,
+      "sha256": "2a145bd577fe998b66c93b90a452c96664affac1ac2ba962b6ab1a7f51aa9315"
+    },
+    "exclusions/bc_acc_right_lidar.npz": {
+      "bytes": 3470,
+      "sha256": "d4b757a8e7dcb0c9db782f0fa57bc5c880443c48bfce3ddd26a732f50efda328"
+    },
+    "exclusions/bc_fork.npz": {
+      "bytes": 6901,
+      "sha256": "f3a40a371dbe9f113807944e458fc1f42401737f16c28c227d95084bedeb182a"
+    },
+    "exclusions/bc_left_III_test.npz": {
+      "bytes": 2663,
+      "sha256": "e434af7733783b950d50073ce55564d7a1b5ed4d00e9dfecd2c7fc8fe5635d7b"
+    },
+    "exclusions/bc_left_vol_I.npz": {
+      "bytes": 4114,
+      "sha256": "81b75501311ef5bd2b0bbed5156c000823b33d12f2a457026e0caa58fcc162cd"
+    },
+    "exclusions/bc_left_vol_II.npz": {
+      "bytes": 3185,
+      "sha256": "846894122adf459475146fd1064dfa3c54964cc1dc29aa9d2181d369f7f95ddb"
+    },
+    "exclusions/bc_left_vol_III.npz": {
+      "bytes": 3684,
+      "sha256": "efa9abea7dbb8aefeb343b82662e84c0fe839e434459c01b04d1e124a857fd97"
+    },
+    "exclusions/bc_left_vol_IV.npz": {
+      "bytes": 3557,
+      "sha256": "917b7db2e97a3c777fc07bf55bfa15cb8d50d254456806e2e1b4763587bcccf8"
+    },
+    "exclusions/bc_noise_injection.npz": {
+      "bytes": 5562,
+      "sha256": "5a1852ccb04ad75e05ffe37af0dce37b1bdb0c368d0701120d5cf24c6bc7007a"
+    },
+    "exclusions/bc_noise_injection_vol_II.npz": {
+      "bytes": 8103,
+      "sha256": "83ee50e439f96ed174f5588b1e3367a55a97f11a7c5f7212f0f956fe8d273062"
+    },
+    "exclusions/bc_right_vol_I.npz": {
+      "bytes": 4206,
+      "sha256": "0270632a27ee21352a7aa0018300ee45566777f38903728d353cb0efab8c2da3"
+    },
+    "exclusions/bc_right_vol_II.npz": {
+      "bytes": 3467,
+      "sha256": "59e597ed54ebc05f1d87b6f3a0bd4dcd82956fced589204650bf8c8105f4bf9b"
+    },
+    "exclusions/bc_right_vol_III.npz": {
+      "bytes": 4509,
+      "sha256": "f1a8a576212ebeee916c293fe4007237d8f82684e08444bfc841208fc1d72193"
+    },
+    "exclusions/bc_right_vol_IV.npz": {
+      "bytes": 3202,
+      "sha256": "a6d6e4921cabb611b4c556cf96544e0ff5dccea2d40943c9fd778f63229dc661"
+    },
+    "hard_cases.json": {
+      "bytes": 479,
+      "sha256": "549fa399d1887f343b0034bbe1566cd57dabdbd58308d249b921a07b945d6721"
+    },
+    "hard_cases.png": {
+      "bytes": 2142528,
+      "sha256": "9694c43f54fb199b0dcd75a105f8d218d2e586dcaebb3c81d82f84e40e1ec736"
+    },
+    "metrics.json": {
+      "bytes": 98745,
+      "sha256": "cb79803908dc9031cdeb532b250839c0859cf4cdf62ebe250835e57c0f083f7b"
+    },
+    "mixed_cp26_cp25/encoder.keras": {
+      "bytes": 7965599,
+      "sha256": "d420b64d63e8881851c14ff780bcbfab28b4d18e56d50ff930db443295d34640"
+    },
+    "mixed_cp26_cp25/encoder_config.json": {
+      "bytes": 1104,
+      "sha256": "765f63da568a358770bb5e88820aabdb30bea915f51242e669c5bd704c0c7d15"
+    },
+    "mixed_cp26_cp25/encoder_history.json": {
+      "bytes": 9477,
+      "sha256": "b9540ddcce208362e358cb6d2c30a7479d59a26cf6078b75b655df001e10dbf7"
+    },
+    "mixed_cp26_cp25/features_learnedcrop.npz": {
+      "bytes": 1509162,
+      "sha256": "b359d21943ee5aa38c2092116502f0554acf597d00cbdbaeab034ff4d4280710"
+    },
+    "mixed_cp26_cp25/runs/learnedcrop_flow/config.json": {
+      "bytes": 336,
+      "sha256": "d0c35d31d560ed917aed477865218d3a6e1fdd3e7a394879df955b7f1078beef"
+    },
+    "mixed_cp26_cp25/runs/learnedcrop_flow/head.keras": {
+      "bytes": 205396,
+      "sha256": "53ca24d85219cce18fc63a8baafd58349b3e06fad79fcf7ef5c1d93ad9149304"
+    },
+    "mixed_cp26_cp25/runs/learnedcrop_flow/history.json": {
+      "bytes": 6871,
+      "sha256": "16f5e5a30d7b8f10fafe1202b09e18da0dbdb1a4abc925f11e82faf015db77a6"
+    },
+    "mixed_cp26_cp25/runs/learnedcrop_regression/config.json": {
+      "bytes": 347,
+      "sha256": "c93a84bcb57bd17b963ae0514c8e3e4c3691ba66866acd26bf980145ef6c8ae7"
+    },
+    "mixed_cp26_cp25/runs/learnedcrop_regression/head.keras": {
+      "bytes": 193820,
+      "sha256": "96d25f9deadd7bb3078c97cb9780fb779bdc93980f778bbd20a422e71ccfdc43"
+    },
+    "mixed_cp26_cp25/runs/learnedcrop_regression/history.json": {
+      "bytes": 6594,
+      "sha256": "20e3734f9a57f9ae8642fe9fc717481e80e3420bdb633bae0480fa2c43e89a4d"
+    },
+    "mixed_cp26_cp25/teacher.keras": {
+      "bytes": 7971272,
+      "sha256": "5366de8de244983341c8cb93d5eba982e1477e4793f0d58c910b87837134e023"
+    },
+    "mixed_cp26_cp25/trajectory_basis.npz": {
+      "bytes": 2938,
+      "sha256": "71ea0658c1e3aff88e877abca4567a3f3cbf8b6af8c34f0c132ac38b3bb324fc"
+    },
+    "predictions.npz": {
+      "bytes": 159444356,
+      "sha256": "687a7527b8593e79f40f19b6655a76a49049cbf6f6c8b2ef28b39f81ef77f5c8"
+    },
+    "preparation.json": {
+      "bytes": 14850,
+      "sha256": "70f3173288e4f1d766597e6062da48c7f69d69549c5292e96bd0ff0faaa14b9f"
+    },
+    "prepare.log": {
+      "bytes": 11656,
+      "sha256": "bc6c599893ccb346ce39e04cbddaf50c8d076257d1a1c6ce089e10045512268c"
+    },
+    "prepare.py": {
+      "bytes": 8829,
+      "sha256": "55afbc4a8cc891789339e9197f1b34082b83f02f0ffc545843f74fa078671a18"
+    },
+    "prepared_pairs.json": {
+      "bytes": 712,
+      "sha256": "110ef6055ca8e5eb1cda977599138a745264d88c50aafd2ab9f71bd3278f9f5e"
+    },
+    "prepared_pairs.png": {
+      "bytes": 739469,
+      "sha256": "cb4118518603599711d48a1ad8825e78b69a5b04cceb92980aa2365f367104e0"
+    },
+    "protocol.json": {
+      "bytes": 3096,
+      "sha256": "7cce5397f22e0a141b82f0b85b2208f5b1b41f5b490200f7192622868375663c"
+    },
+    "report.py": {
+      "bytes": 7409,
+      "sha256": "38792c756eb3fecb4cbbdec20f57a54886bd5fadcb23f3afa358d6211c0d82ec"
+    },
+    "road_comparison.json": {
+      "bytes": 688,
+      "sha256": "f38e22b0152e4b42ce096c5124a1c09af2b240d01bca0b8a334c10389da1a969"
+    },
+    "road_comparison.png": {
+      "bytes": 2067019,
+      "sha256": "f4f6e1ac12359e4ac6e08c823773753a4189e18c72ae9073aab5e1dfa41e8eef"
+    },
+    "route_filter.png": {
+      "bytes": 210079,
+      "sha256": "37a7178f8d2cb870aeb41a858e7ba3e912186bef2e9e2b43db6a09e2d05b6dbe"
+    },
+    "run_experiment.py": {
+      "bytes": 9463,
+      "sha256": "30c388edffb406db20d0004391313df134080bf146a5302a944664eba578254e"
+    },
+    "train.log": {
+      "bytes": 40095,
+      "sha256": "f1972083615ceaacda5e93bd10ceb0874f0fec9195c6d0b5d75b49f1c1014bbc"
+    },
+    "training_and_steps.png": {
+      "bytes": 162682,
+      "sha256": "bb85c6b2f030901ef1124e158c4124ee5f7655aad88e053e9580c2b7ccdc661a"
+    },
+    "verification.json": {
+      "bytes": 739,
+      "sha256": "ee1659ab67302da24e3e8c5c78838e1de9e30ed410d0c2d05c27e1591d8855b3"
+    },
+    "verify.py": {
+      "bytes": 3914,
+      "sha256": "4a92616c5d18d7a03e31d99c30a73f6191cabcd2b6849a1ebf464fc66e3d3fab"
+    }
+  },
+  "parent_strong_manifest_sha256": "d6cffa07d7bb56acc4b55b4e0db4c652472169e5ab3b164ea8a0a4457e3e7045",
+  "cp26_image_target_source_sha256": "286ddc67c07fb8f74b4f777f8efb77fd90f6c5a140a1d69105f39d8aa2efd6b1",
+  "test_status": "Fixed protocol, new CP25 test recordings excluded from training/validation, no test-based retuning. These results are now inspected evidence.",
+  "selected_checkpoint_sha256": {
+    "frozen_cp26": {
+      "regression": "e09463e22f11d6fac02e7abc5d66db256f75233cfdaa392662904315a0df88a6",
+      "flow": "9514221d9d4447dff0d5c4e2de59a9d1c51ff001c19db7f080a771e2ee8ce8ab"
+    },
+    "continued_cp26": {
+      "regression": "313ad3d057b8d12cf8ab556058fc5fde45eb91c9d58d6517fbd303c1e8ee108e",
+      "flow": "3338df5f85aa6b2b5ae8502cd9bd47129ba82e6fa797ab2a07968086312c0191"
+    },
+    "mixed_cp26_cp25": {
+      "regression": "96d25f9deadd7bb3078c97cb9780fb779bdc93980f778bbd20a422e71ccfdc43",
+      "flow": "53ca24d85219cce18fc63a8baafd58349b3e06fad79fcf7ef5c1d93ad9149304"
+    }
+  },
+  "verification": {
+    "split_counts": {
+      "train": {
+        "recordings": 9,
+        "images": 1499
+      },
+      "val": {
+        "recordings": 3,
+        "images": 414
+      },
+      "test": {
+        "recordings": 4,
+        "images": 755
+      }
+    },
+    "recording_splits_disjoint": true,
+    "raw_image_hash_splits_disjoint": true,
+    "native_camera_joins_unique": true,
+    "all_retained_actual_3m_futures_without_fork_or_provisional_flags": true,
+    "known_reviewed_inside_fork_frames_excluded": true,
+    "original_CP25_labels_unchanged": true,
+    "original_global_training_candidate_still_false": true,
+    "CP25_main_route_same_with_visible_fork": true,
+    "frozen_previous_strong_experiment_files_unchanged": 302,
+    "frozen_original_trajectory_experiment_files_unchanged": 75
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "60": {
+    "train": {
+      "mean_ADE_m": 2.379161978538491e-09,
+      "minADE_K_m": 2.379161978538491e-09,
+      "mean_FDE_m": 3.431740669412875e-09,
+      "acceleration_RMS_m_s2": 0.5312690138816833,
+      "spacing_MAE_m": 4.1614988731453195e-05,
+      "diversity_m": 0.0
+    },
+    "val": {
+      "mean_ADE_m": 2.5301494233076482e-09,
+      "minADE_K_m": 2.5301494233076482e-09,
+      "mean_FDE_m": 3.4657172687246884e-09,
+      "acceleration_RMS_m_s2": 0.5177657008171082,
+      "spacing_MAE_m": 4.451783752301708e-05,
+      "diversity_m": 0.0
+    }
+  },
+  "16": {
+    "train": {
+      "mean_ADE_m": 0.0007075955509208143,
+      "minADE_K_m": 0.0007075955509208143,
+      "mean_FDE_m": 0.0007494234014302492,
+      "acceleration_RMS_m_s2": 0.47683846950531006,
+      "spacing_MAE_m": 0.00024057395057752728,
+      "diversity_m": 0.0
+    },
+    "val": {
+      "mean_ADE_m": 0.0007227655150927603,
+      "minADE_K_m": 0.0007227655150927603,
+      "mean_FDE_m": 0.0007505706162191927,
+      "acceleration_RMS_m_s2": 0.4672355353832245,
+      "spacing_MAE_m": 0.0002517457469366491,
+      "diversity_m": 0.0
+    },
+    "train_explained_variance": 0.9999969005584717
+  },
+  "8": {
+    "train": {
+      "mean_ADE_m": 0.005135779734700918,
+      "minADE_K_m": 0.005135779734700918,
+      "mean_FDE_m": 0.007855639792978764,
+      "acceleration_RMS_m_s2": 0.4575349986553192,
+      "spacing_MAE_m": 0.0010036217281594872,
+      "diversity_m": 0.0
+    },
+    "val": {
+      "mean_ADE_m": 0.005435568746179342,
+      "minADE_K_m": 0.005435568746179342,
+      "mean_FDE_m": 0.007807290181517601,
+      "acceleration_RMS_m_s2": 0.4508081078529358,
+      "spacing_MAE_m": 0.00099087948910892,
+      "diversity_m": 0.0
+    },
+    "train_explained_variance": 0.9998742938041687
+  },
+  "4": {
+    "train": {
+      "mean_ADE_m": 0.03282066434621811,
+      "minADE_K_m": 0.03282066434621811,
+      "mean_FDE_m": 0.047881118953228,
+      "acceleration_RMS_m_s2": 0.40805307030677795,
+      "spacing_MAE_m": 0.0030695097520947456,
+      "diversity_m": 0.0
+    },
+    "val": {
+      "mean_ADE_m": 0.032917991280555725,
+      "minADE_K_m": 0.032917991280555725,
+      "mean_FDE_m": 0.04524394869804382,
+      "acceleration_RMS_m_s2": 0.4073798656463623,
+      "spacing_MAE_m": 0.002901919651776552,
+      "diversity_m": 0.0
+    },
+    "train_explained_variance": 0.9950904846191406
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "Package": "libnvinfer10",
+  "Version": "10.16.2.10-1+cuda13.2",
+  "Filename": "pool/main/t/tensorrt/libnvinfer10_10.16.2.10-1+cuda13.2_arm64.deb",
+  "Size": "2312945538",
+  "SHA256": "d02111e3600d91bef407fe537a4179445cdc73fb259bf1f83dd256804de1897e"
+}

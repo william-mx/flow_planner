@@ -1,0 +1,218 @@
+{
+  "flow_60_seed_51": {
+    "head_sha256": "2568f96b94ee4a5174af9836dc502a970ebb67646dbccf0cd707839eb694b94b",
+    "config": {
+      "name": "seed_51",
+      "method": "flow",
+      "seed": 51,
+      "iterations": 20000,
+      "dimensions": 60,
+      "hidden": [
+        128,
+        128,
+        128
+      ],
+      "validation_mean_ADE_m": 0.08708485215902328,
+      "seconds": 16.390655392082408,
+      "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+    }
+  },
+  "flow_60_seed_73": {
+    "head_sha256": "04945c486451ceec1e62c3bcd44bec51ce7febae3df711cb91291db86c993625",
+    "config": {
+      "name": "seed_73",
+      "method": "flow",
+      "seed": 73,
+      "iterations": 20000,
+      "dimensions": 60,
+      "hidden": [
+        128,
+        128,
+        128
+      ],
+      "validation_mean_ADE_m": 0.08728618174791336,
+      "seconds": 16.18293121107854,
+      "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+    }
+  },
+  "flow_60_seed_97": {
+    "head_sha256": "7f81061ae336a8f79b4420205bf1549102cf895a835c9491f78fd2f79f07c30c",
+    "config": {
+      "name": "seed_97",
+      "method": "flow",
+      "seed": 97,
+      "iterations": 20000,
+      "dimensions": 60,
+      "hidden": [
+        128,
+        128,
+        128
+      ],
+      "validation_mean_ADE_m": 0.0877993032336235,
+      "seconds": 16.416517938952893,
+      "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+    }
+  },
+  "flow_16_seed_51": {
+    "head_sha256": "4bddac3227025978df750a282e125c97bbc9324dd2326f7db734ea06e348972e",
+    "config": {
+      "name": "seed_51",
+      "method": "flow",
+      "seed": 51,
+      "iterations": 20000,
+      "dimensions": 16,
+      "hidden": [
+        128,
+        128,
+        128
+      ],
+      "validation_mean_ADE_m": 0.08274458348751068,
+      "seconds": 15.901984456926584,
+      "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+    }
+  },
+  "flow_16_seed_73": {
+    "head_sha256": "0d410ac3c870400d3cf1d89e6238ddc7db259b6f4eb3508b2891b5972105a926",
+    "config": {
+      "name": "seed_73",
+      "method": "flow",
+      "seed": 73,
+      "iterations": 20000,
+      "dimensions": 16,
+      "hidden": [
+        128,
+        128,
+        128
+      ],
+      "validation_mean_ADE_m": 0.08391032367944717,
+      "seconds": 16.931374265113845,
+      "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+    }
+  },
+  "flow_16_seed_97": {
+    "head_sha256": "54fc3ca0a4e954ce5a68c5a5321fded7d4cf35d48171c9339e173fecbdfb465e",
+    "config": {
+      "name": "seed_97",
+      "method": "flow",
+      "seed": 97,
+      "iterations": 20000,
+      "dimensions": 16,
+      "hidden": [
+        128,
+        128,
+        128
+      ],
+      "validation_mean_ADE_m": 0.08409485220909119,
+      "seconds": 16.25536821782589,
+      "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+    }
+  },
+  "flow_8_seed_51": {
+    "head_sha256": "16de2e1f12486f596eef1a467bc8e74e21ce64b0c022a68dd520f9c883aed307",
+    "config": {
+      "name": "seed_51",
+      "method": "flow",
+      "seed": 51,
+      "iterations": 20000,
+      "dimensions": 8,
+      "hidden": [
+        128,
+        128,
+        128
+      ],
+      "validation_mean_ADE_m": 0.08350393921136856,
+      "seconds": 16.02461881702766,
+      "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+    }
+  },
+  "flow_8_seed_73": {
+    "head_sha256": "258b18f742f7492f3e139fe6be1f568fb7cf5f55a701496ee6e4a994b190d3b4",
+    "config": {
+      "name": "seed_73",
+      "method": "flow",
+      "seed": 73,
+      "iterations": 20000,
+      "dimensions": 8,
+      "hidden": [
+        128,
+        128,
+        128
+      ],
+      "validation_mean_ADE_m": 0.08330147713422775,
+      "seconds": 16.34659519698471,
+      "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+    }
+  },
+  "flow_8_seed_97": {
+    "head_sha256": "94539ea49f0f5ec8d5dd7dbc1d6b4bcb592c4387f26c32d99fb39ce553b02f44",
+    "config": {
+      "name": "seed_97",
+      "method": "flow",
+      "seed": 97,
+      "iterations": 20000,
+      "dimensions": 8,
+      "hidden": [
+        128,
+        128,
+        128
+      ],
+      "validation_mean_ADE_m": 0.08300507068634033,
+      "seconds": 15.998362263897434,
+      "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+    }
+  },
+  "flow_4_seed_51": {
+    "head_sha256": "ebece9bf169e91caa4642f6b215ac36052577b6adac9595428cccaa493b3091f",
+    "config": {
+      "name": "seed_51",
+      "method": "flow",
+      "seed": 51,
+      "iterations": 20000,
+      "dimensions": 4,
+      "hidden": [
+        128,
+        128,
+        128
+      ],
+      "validation_mean_ADE_m": 0.08933912962675095,
+      "seconds": 15.95323339710012,
+      "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+    }
+  },
+  "flow_4_seed_73": {
+    "head_sha256": "65294d4eb33a8c8ee8229f4ee806f08b7b3ad9ac052ce78c4cd7f6375540699f",
+    "config": {
+      "name": "seed_73",
+      "method": "flow",
+      "seed": 73,
+      "iterations": 20000,
+      "dimensions": 4,
+      "hidden": [
+        128,
+        128,
+        128
+      ],
+      "validation_mean_ADE_m": 0.08952174335718155,
+      "seconds": 16.03904906916432,
+      "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+    }
+  },
+  "flow_4_seed_97": {
+    "head_sha256": "00540d1ba9f28471ed2a56975178216dba71c26cee2552d61dda531cc2945683",
+    "config": {
+      "name": "seed_97",
+      "method": "flow",
+      "seed": 97,
+      "iterations": 20000,
+      "dimensions": 4,
+      "hidden": [
+        128,
+        128,
+        128
+      ],
+      "validation_mean_ADE_m": 0.08957214653491974,
+      "seconds": 16.069414647994563,
+      "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+    }
+  }
+}

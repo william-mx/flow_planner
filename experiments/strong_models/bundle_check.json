@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "isolated_extraction": true,
+  "content_hashes_checked": 22,
+  "kernel": "generative_vision",
+  "elapsed_seconds": 5.314981759991497,
+  "archive_sha256": "9ca218e95d108089c374a82cd79c257573d0b8537d4e83e3d7a8058a4a4cbf4c",
+  "notebook": "structured_trajectory_flow.ipynb"
+}

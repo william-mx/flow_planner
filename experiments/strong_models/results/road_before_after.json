@@ -1,0 +1,23 @@
+[
+  {
+    "recording": "bc_left_cp26_3",
+    "frame": 303,
+    "data_row": 1880,
+    "old_prediction_row": 36,
+    "new_prediction_row": 36
+  },
+  {
+    "recording": "bc_right_cp26_3",
+    "frame": 27,
+    "data_row": 2042,
+    "old_prediction_row": 103,
+    "new_prediction_row": 103
+  },
+  {
+    "recording": "bc_right_cp26_3",
+    "frame": 390,
+    "data_row": 2150,
+    "old_prediction_row": 148,
+    "new_prediction_row": 148
+  }
+]

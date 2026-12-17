@@ -1,0 +1,12 @@
+{
+  "iterations": 2500,
+  "best_val_loss": 0.1401427537202835,
+  "training_seconds": 2.1779372510500252,
+  "seed": 41,
+  "batch_size": 128,
+  "initial_learning_rate": 0.001,
+  "flow": false,
+  "joint_encoder": false,
+  "parameters": 42172,
+  "encoder_parameters": 0
+}

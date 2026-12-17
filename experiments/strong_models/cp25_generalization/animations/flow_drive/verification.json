@@ -1,0 +1,37 @@
+{
+  "full_video_decoded": true,
+  "frames": 1032,
+  "duration_seconds": 34.4,
+  "generation_endpoints_equal_ordinary_model_inference": true,
+  "actual_states_shape": [
+    5,
+    21,
+    6,
+    30,
+    2
+  ],
+  "paused_camera_mean_absolute_pixel_changes": [
+    0.017533769063180826,
+    0.9554771241830066,
+    0.6463877995642702,
+    0.1502570806100218,
+    0.05903267973856209
+  ],
+  "driving_camera_pixel_changes": [
+    95.88131590413943,
+    73.06125490196078,
+    73.52713725490196,
+    70.62176906318082,
+    63.83376034858388
+  ],
+  "replan_camera_boundary_pixel_changes": [
+    0.0002091503267973856,
+    0.030326797385620916,
+    0.05043137254901961,
+    0.0009847494553376906
+  ],
+  "continuous_recorded_camera_replay": true,
+  "road_anchored_projection_roundtrip": true,
+  "gif_duration_seconds": 11.999999999999973,
+  "original_CP25_experiment_files_unchanged": 63
+}

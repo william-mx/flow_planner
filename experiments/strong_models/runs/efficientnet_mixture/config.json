@@ -1,0 +1,15 @@
+{
+  "name": "efficientnet_mixture",
+  "method": "mixture",
+  "seed": 51,
+  "iterations": 16000,
+  "dimensions": 8,
+  "hidden": [
+    128,
+    128,
+    128
+  ],
+  "validation_mean_ADE_m": 0.15215829014778137,
+  "seconds": 31.975675878115,
+  "selection": "Mean generated ADE on validation recordings, 8 fixed noise samples, 20 Euler steps."
+}
